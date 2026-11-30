@@ -1,0 +1,1516 @@
+{
+  "name": "agriculture.nexus",
+  "edition": "International",
+  "version": "1.0.0",
+  "checked": "2026-11-30",
+  "domain": {
+    "id": "conditions",
+    "title": "Weather, water & soil",
+    "question": "What the season and the ground are doing"
+  },
+  "count": 47,
+  "sources": [
+    {
+      "id": "fao-aquastat",
+      "name": "AQUASTAT",
+      "custodian": "FAO",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "conditions",
+      "url": "https://www.fao.org/aquastat/en/databases/",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "Country statistics on water resources, water use and agricultural water management, with further databases on irrigated crop calendars, sub-national irrigation areas, dams and water institutions.",
+      "group": "intl",
+      "holds": [
+        "water",
+        "irrigation"
+      ],
+      "grain": "aggregate",
+      "updates": "Not stated",
+      "cadence": "irregular",
+      "covers": "Countries worldwide",
+      "formats": "Web tables, downloads",
+      "licence": "CC BY 4.0",
+      "terms": "open",
+      "status": null,
+      "note": "The licence is read from FAO's database terms, which name AQUASTAT. The page itself states none."
+    },
+    {
+      "id": "fao-wapor",
+      "name": "WaPOR",
+      "custodian": "FAO",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "conditions",
+      "url": "https://www.fao.org/in-action/remote-sensing-for-water-productivity/wapor-data/en",
+      "access": [
+        "API",
+        "Download",
+        "Search"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "Satellite-derived maps of evapotranspiration, biomass production, land cover and water productivity for farming.",
+      "group": "intl",
+      "holds": [
+        "evapotranspiration",
+        "water",
+        "land cover",
+        "satellite imagery"
+      ],
+      "grain": "mapped",
+      "updates": "Every ten days to yearly, by layer",
+      "cadence": "monthly-or-faster",
+      "covers": "Global at 300 m; Africa and the Near East at 100 m; selected irrigation schemes at 20 m",
+      "formats": "Map layers, downloads, API",
+      "licence": "Open access, no licence named",
+      "terms": "free",
+      "status": null,
+      "note": "In April 2026 the 20 m level covered 37 areas in 21 countries, and the page says no more data is being produced for some of them."
+    },
+    {
+      "id": "fao-gaez",
+      "name": "GAEZ v4 Data Portal",
+      "custodian": "FAO and IIASA",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "conditions",
+      "url": "https://gaez.fao.org/",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "Global Agro-Ecological Zones: gridded estimates of land suitability and attainable yield by crop, built from climate, soil and terrain.",
+      "group": "intl",
+      "holds": [
+        "climate",
+        "soil",
+        "yield",
+        "land use"
+      ],
+      "grain": "mapped",
+      "updates": "By version",
+      "cadence": "irregular",
+      "covers": "Global grids",
+      "formats": "Raster layers",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "The page is a script-only application, so this description draws on general knowledge."
+    },
+    {
+      "id": "fao-hwsd",
+      "name": "Harmonized World Soil Database v2.0",
+      "custodian": "FAO and IIASA",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "conditions",
+      "url": "https://www.fao.org/soils-portal/data-hub/soil-maps-and-databases/harmonized-world-soil-database-v20/en/",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "A global soil inventory of 29,538 mapping units with soil chemistry and physical properties by depth layer.",
+      "group": "intl",
+      "holds": [
+        "soil"
+      ],
+      "grain": "mapped",
+      "updates": "By version: 2008, 2013, 2023",
+      "cadence": "irregular",
+      "covers": "Global, at about 1 km, in seven depth layers to 2 m",
+      "formats": "Raster, Access database, viewer",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "Version 2.0 came out in 2023 and a revised 2.01 in September 2023."
+    },
+    {
+      "id": "fao-asis",
+      "name": "GIEWS Earth Observation and the Agricultural Stress Index",
+      "custodian": "FAO",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "conditions",
+      "url": "https://www.fao.org/giews/earthobservation/",
+      "access": [
+        "Download",
+        "Search"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "Maps of the Agricultural Stress Index, drought intensity, vegetation condition, NDVI anomaly and estimated rainfall.",
+      "group": "intl",
+      "holds": [
+        "drought",
+        "weather",
+        "satellite imagery"
+      ],
+      "grain": "mapped",
+      "updates": "Every ten days and monthly",
+      "cadence": "monthly-or-faster",
+      "covers": "Global",
+      "formats": "Map images; rasters through FAO's platform, ArcGIS Online and Earth Engine",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "The latest period listed on the day was the last ten days of October 2026."
+    },
+    {
+      "id": "ecmwf-open-data",
+      "name": "ECMWF open data",
+      "custodian": "ECMWF",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "conditions",
+      "url": "https://www.ecmwf.int/en/forecasts/datasets/open-data",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "A free subset of real-time forecasts from ECMWF's physical and AI weather models.",
+      "group": "intl",
+      "holds": [
+        "weather",
+        "forecasts"
+      ],
+      "grain": "mapped",
+      "updates": "Several runs a day",
+      "cadence": "monthly-or-faster",
+      "covers": "Global at 0.25 degree, and at 0.1 degree for the IFS model since 20 October 2026",
+      "formats": "GRIB2 from ECMWF and three public clouds",
+      "licence": "CC BY 4.0",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "eu-agri4cast",
+      "name": "Agri4Cast Resources Portal",
+      "custodian": "European Commission, JRC",
+      "jurisdiction": "eu",
+      "located_in": null,
+      "domain": "conditions",
+      "url": "https://agri4cast.jrc.ec.europa.eu/DataPortal/Index.aspx",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "Gridded agro-meteorological data and crop model outputs from the JRC's crop yield forecasting work.",
+      "group": "eu",
+      "holds": [
+        "weather",
+        "forecasts",
+        "crop maps"
+      ],
+      "grain": "mapped",
+      "updates": "Not stated",
+      "cadence": "monthly-or-faster",
+      "covers": "Europe and its neighbours",
+      "formats": "Gridded files",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "The page is a script-only application, so this description draws on general knowledge."
+    },
+    {
+      "id": "eu-agera5",
+      "name": "AgERA5 agrometeorological indicators",
+      "custodian": "Copernicus Climate Change Service",
+      "jurisdiction": "eu",
+      "located_in": null,
+      "domain": "conditions",
+      "url": "https://cds.climate.copernicus.eu/datasets/sis-agrometeorological-indicators",
+      "access": [
+        "API",
+        "Download"
+      ],
+      "standards": [
+        "NetCDF"
+      ],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "Daily surface weather variables shaped for crop models: temperature, precipitation, radiation, wind and humidity, from the ERA5 reanalysis.",
+      "group": "eu",
+      "holds": [
+        "weather",
+        "climate"
+      ],
+      "grain": "mapped",
+      "updates": "Daily",
+      "cadence": "monthly-or-faster",
+      "covers": "Global, 0.1 degree, daily from 1979",
+      "formats": "NetCDF-4",
+      "licence": "CC BY",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "eu-clms",
+      "name": "Copernicus Land Monitoring Service",
+      "custodian": "European Environment Agency and JRC",
+      "jurisdiction": "eu",
+      "located_in": null,
+      "domain": "conditions",
+      "url": "https://land.copernicus.eu/en/products",
+      "access": [
+        "Download",
+        "Search"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "Land cover and land use maps such as CORINE Land Cover, vegetation indices, grassland layers and crop types for priority areas.",
+      "group": "eu",
+      "holds": [
+        "land cover",
+        "crop maps",
+        "satellite imagery"
+      ],
+      "grain": "mapped",
+      "updates": "By product",
+      "cadence": "annual",
+      "covers": "Europe and the globe",
+      "formats": "Raster and vector products",
+      "licence": "Full, open and free access; the source must be named",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "eu-esdac",
+      "name": "European Soil Data Centre",
+      "custodian": "European Commission, JRC",
+      "jurisdiction": "eu",
+      "located_in": null,
+      "domain": "conditions",
+      "url": "https://esdac.jrc.ec.europa.eu/resource-type/datasets",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "Europe's soil data in one place: the European Soil Database, maps of soil threats and functions, and point data from surveys.",
+      "group": "eu",
+      "holds": [
+        "soil"
+      ],
+      "grain": "mapped",
+      "updates": "As datasets are added; the list was updated on 28 October 2026",
+      "cadence": "irregular",
+      "covers": "159 datasets, mostly at European scale",
+      "formats": "Raster, vector and tables",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "Some datasets download freely and others ask for a request form."
+    },
+    {
+      "id": "copernicus-data-space",
+      "name": "Copernicus Data Space Ecosystem",
+      "custodian": "European Commission and ESA",
+      "jurisdiction": "eu",
+      "located_in": null,
+      "domain": "conditions",
+      "url": "https://dataspace.copernicus.eu/",
+      "access": [
+        "API",
+        "Download",
+        "Search"
+      ],
+      "standards": [
+        "STAC",
+        "openEO"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "The home of Sentinel satellite data, the raw material of most open crop and field maps.",
+      "group": "eu",
+      "holds": [
+        "satellite imagery"
+      ],
+      "grain": "mapped",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Sentinel missions, global",
+      "formats": "Browser, APIs, notebooks",
+      "licence": "Free access; see publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "Registration is optional and unlocks more."
+    },
+    {
+      "id": "copernicus-drought-observatory",
+      "name": "European and Global Drought Observatories",
+      "custodian": "Copernicus Emergency Management Service and JRC",
+      "jurisdiction": "eu",
+      "located_in": null,
+      "domain": "conditions",
+      "url": "https://drought.emergency.copernicus.eu/",
+      "access": [
+        "API",
+        "Download",
+        "Search"
+      ],
+      "standards": [
+        "WMS",
+        "WCS"
+      ],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "Drought indicators such as the Combined Drought Indicator and SPEI, with heatwave and warm spell forecasts.",
+      "group": "eu",
+      "holds": [
+        "drought",
+        "weather"
+      ],
+      "grain": "mapped",
+      "updates": "Not stated",
+      "cadence": "monthly-or-faster",
+      "covers": "Europe and the globe",
+      "formats": "Maps, downloads, web services",
+      "licence": "Terms and conditions linked; no data licence named",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "fr-meteo-france",
+      "name": "Météo-France open data",
+      "custodian": "Météo-France",
+      "jurisdiction": "fr",
+      "located_in": null,
+      "domain": "conditions",
+      "url": "https://meteo.data.gouv.fr/",
+      "access": [
+        "API",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "Observations, climate records and forecast model output from the French weather service.",
+      "group": "europe",
+      "holds": [
+        "weather",
+        "climate"
+      ],
+      "grain": "site",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "France",
+      "formats": "Files, API",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "General knowledge says the public data became free of charge in January 2024. The page is a script-only application, so this description draws on general knowledge."
+    },
+    {
+      "id": "de-dwd-open-data",
+      "name": "DWD Open Data Server",
+      "custodian": "Deutscher Wetterdienst",
+      "jurisdiction": "de",
+      "located_in": null,
+      "domain": "conditions",
+      "url": "https://opendata.dwd.de/",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "A file server of German weather and climate data. Its Climate Data Center folder holds station observations, grids and regional averages.",
+      "group": "europe",
+      "holds": [
+        "weather",
+        "climate"
+      ],
+      "grain": "site",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Germany, with model output beyond",
+      "formats": "Files in directories: observations, grids and regional averages",
+      "licence": "Terms of use files in each folder",
+      "terms": "free",
+      "status": null,
+      "note": "DWD's page about the server blocks automated readers."
+    },
+    {
+      "id": "es-aemet-opendata",
+      "name": "AEMET OpenData",
+      "custodian": "AEMET",
+      "jurisdiction": "es",
+      "located_in": null,
+      "domain": "conditions",
+      "url": "https://opendata.aemet.es/centrodedescargas/inicio",
+      "access": [
+        "API"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "Observations, forecasts and climate records from the Spanish weather agency.",
+      "group": "europe",
+      "holds": [
+        "weather",
+        "climate"
+      ],
+      "grain": "site",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Spain",
+      "formats": "API",
+      "licence": "Use and reproduction allowed with AEMET named as author",
+      "terms": "open",
+      "status": null,
+      "note": "The page offers an API key on request."
+    },
+    {
+      "id": "ie-soil-information-system",
+      "name": "Irish Soil Information System",
+      "custodian": "Teagasc and the Environmental Protection Agency",
+      "jurisdiction": "ie",
+      "located_in": null,
+      "domain": "conditions",
+      "url": "http://gis.teagasc.ie/soils/",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "A national soil map with a database of the properties of each soil series.",
+      "group": "europe",
+      "holds": [
+        "soil"
+      ],
+      "grain": "mapped",
+      "updates": "Launched on 15 September 2014",
+      "cadence": "irregular",
+      "covers": "Ireland at 1:250,000",
+      "formats": "Map viewer, downloads",
+      "licence": "Terms on the site; no licence named",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "uk-met-office-datahub",
+      "name": "Met Office Weather DataHub",
+      "custodian": "Met Office",
+      "jurisdiction": "gb",
+      "located_in": null,
+      "domain": "conditions",
+      "url": "https://datahub.metoffice.gov.uk/",
+      "access": [
+        "API"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": true,
+      "checked": "2026-11-30",
+      "description": "Forecast model output, site-specific forecasts, warnings, land observations and map images, by subscription to a plan.",
+      "group": "uk",
+      "holds": [
+        "weather",
+        "forecasts"
+      ],
+      "grain": "mapped",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "United Kingdom and the globe",
+      "formats": "GRIB2, GeoJSON, Atom, PNG",
+      "licence": "Weather DataHub terms and conditions",
+      "terms": "free",
+      "status": null,
+      "note": "Registration and a subscription are needed. Plans are priced by the number of API calls."
+    },
+    {
+      "id": "uk-landis",
+      "name": "LandIS, the Land Information System",
+      "custodian": "Cranfield University",
+      "jurisdiction": "gb",
+      "located_in": null,
+      "domain": "conditions",
+      "url": "https://www.landis.org.uk/data/index.cfm",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": true,
+      "checked": "2026-11-30",
+      "description": "The National Soil Map of England and Wales, its simplified Soilscapes version, the National Soil Inventory and soil series data.",
+      "group": "uk",
+      "holds": [
+        "soil"
+      ],
+      "grain": "mapped",
+      "updates": "Not stated",
+      "cadence": "irregular",
+      "covers": "England and Wales at 1:250,000",
+      "formats": "Licensed GIS data",
+      "licence": "Licensed for set periods, for a fee",
+      "terms": "restricted",
+      "status": "not-open",
+      "note": "Crown bodies and researchers pay an administrative fee and others a royalty."
+    },
+    {
+      "id": "us-soil-data-access",
+      "name": "Soil Data Access",
+      "custodian": "USDA NRCS",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "conditions",
+      "url": "https://sdmdataaccess.nrcs.usda.gov/",
+      "access": [
+        "API",
+        "Download"
+      ],
+      "standards": [
+        "REST",
+        "SQL"
+      ],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "Live queries against the national soil survey: soil map units and their properties, by SQL or by shape.",
+      "group": "us",
+      "holds": [
+        "soil"
+      ],
+      "grain": "mapped",
+      "updates": "Not stated",
+      "cadence": "annual",
+      "covers": "Soil survey areas across the United States",
+      "formats": "Web services, tabular and spatial data",
+      "licence": "US government work, public domain",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "us-nws-api",
+      "name": "National Weather Service API",
+      "custodian": "NOAA National Weather Service",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "conditions",
+      "url": "https://www.weather.gov/documentation/services-web-api",
+      "access": [
+        "API"
+      ],
+      "standards": [
+        "REST",
+        "GeoJSON",
+        "CAP"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Forecasts, alerts and observations from the US weather service.",
+      "group": "us",
+      "holds": [
+        "weather",
+        "forecasts",
+        "alerts"
+      ],
+      "grain": "mapped",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "United States",
+      "formats": "GeoJSON, JSON-LD, CAP, Atom",
+      "licence": "Open data, free to use for any purpose",
+      "terms": "open",
+      "status": null,
+      "note": "No key is needed; requests must carry a User-Agent header."
+    },
+    {
+      "id": "us-drought-monitor",
+      "name": "U.S. Drought Monitor",
+      "custodian": "National Drought Mitigation Center with USDA and NOAA",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "conditions",
+      "url": "https://droughtmonitor.unl.edu/DmData/DataDownload.aspx",
+      "access": [
+        "API",
+        "Download"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "The weekly map of drought across the United States, with area and population in each category.",
+      "group": "us",
+      "holds": [
+        "drought"
+      ],
+      "grain": "mapped",
+      "updates": "Weekly, on Thursdays; the latest on the day was 25 November 2026",
+      "cadence": "monthly-or-faster",
+      "covers": "United States",
+      "formats": "Statistics tables, map files, web service",
+      "licence": "Copyright National Drought Mitigation Center",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "us-nasa-power",
+      "name": "NASA POWER",
+      "custodian": "NASA Langley Research Center",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "conditions",
+      "url": "https://power.larc.nasa.gov/",
+      "access": [
+        "API",
+        "Download"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "Solar and weather data from satellites and models, with an agroclimatology set built for crop modelling.",
+      "group": "us",
+      "holds": [
+        "weather",
+        "climate"
+      ],
+      "grain": "mapped",
+      "updates": "Daily",
+      "cadence": "monthly-or-faster",
+      "covers": "Global",
+      "formats": "API, data viewer",
+      "licence": "US government work, public domain",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "us-openet",
+      "name": "OpenET",
+      "custodian": "OpenET consortium",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "conditions",
+      "url": "https://etdata.org/",
+      "access": [
+        "API",
+        "Search"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "Satellite-based estimates of the water that crops and land actually use, field by field.",
+      "group": "us",
+      "holds": [
+        "evapotranspiration",
+        "water"
+      ],
+      "grain": "mapped",
+      "updates": "Daily, monthly and annual",
+      "cadence": "monthly-or-faster",
+      "covers": "Field scale at 30 m, expanding beyond the United States",
+      "formats": "Data Explorer, API",
+      "licence": "All rights reserved",
+      "terms": "free",
+      "status": null,
+      "note": "Run by a consortium that includes NASA and the USGS."
+    },
+    {
+      "id": "us-prism",
+      "name": "PRISM climate data",
+      "custodian": "PRISM Group, Oregon State University",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "conditions",
+      "url": "https://prism.oregonstate.edu/",
+      "access": [
+        "API",
+        "Download"
+      ],
+      "standards": [
+        "NetCDF"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Gridded temperature and precipitation for the United States, as daily and monthly series with 30-year normals.",
+      "group": "us",
+      "holds": [
+        "weather",
+        "climate"
+      ],
+      "grain": "mapped",
+      "updates": "Daily",
+      "cadence": "monthly-or-faster",
+      "covers": "United States at 4 km and 800 m; daily from 1981, monthly from 1895",
+      "formats": "netCDF",
+      "licence": "Free of charge; terms of use linked",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "ca-drought-monitor",
+      "name": "Canadian Drought Monitor",
+      "custodian": "Agriculture and Agri-Food Canada",
+      "jurisdiction": "ca",
+      "located_in": null,
+      "domain": "conditions",
+      "url": "https://agriculture.canada.ca/en/agricultural-production/weather/canadian-drought-monitor",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Monthly maps and regional notes that rate drought across Canada from abnormally dry to exceptional.",
+      "group": "canada",
+      "holds": [
+        "drought"
+      ],
+      "grain": "mapped",
+      "updates": "Monthly; the latest assessment on the day was for 31 October 2026",
+      "cadence": "monthly-or-faster",
+      "covers": "Canada",
+      "formats": "Maps, historic data as open data",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "ca-msc-geomet",
+      "name": "MSC GeoMet",
+      "custodian": "Environment and Climate Change Canada",
+      "jurisdiction": "ca",
+      "located_in": null,
+      "domain": "conditions",
+      "url": "https://eccc-msc.github.io/open-data/msc-geomet/readme_en/",
+      "access": [
+        "API"
+      ],
+      "standards": [
+        "WMS",
+        "WCS",
+        "OGC API",
+        "STAC"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Weather, climate and water data from Canada's weather service through open geospatial web services.",
+      "group": "canada",
+      "holds": [
+        "weather",
+        "climate",
+        "water"
+      ],
+      "grain": "mapped",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Canada, with global model output",
+      "formats": "OGC services",
+      "licence": "Free and anonymous access; see publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "ca-cansis",
+      "name": "Canadian Soil Information Service",
+      "custodian": "Agriculture and Agri-Food Canada",
+      "jurisdiction": "ca",
+      "located_in": null,
+      "domain": "conditions",
+      "url": "https://sis.agr.gc.ca/cansis/",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "The National Soil Database, the Soil Landscapes of Canada and compiled detailed soil surveys.",
+      "group": "canada",
+      "holds": [
+        "soil"
+      ],
+      "grain": "mapped",
+      "updates": "Not stated; the page was modified on 27 November 2024",
+      "cadence": "irregular",
+      "covers": "Canada",
+      "formats": "Soil databases and maps",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "au-bom-climate-data",
+      "name": "Climate Data Online",
+      "custodian": "Bureau of Meteorology",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "conditions",
+      "url": "http://www.bom.gov.au/climate/data/",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Historical rainfall, temperature and solar records by station, found by name or on a map.",
+      "group": "oceania",
+      "holds": [
+        "weather",
+        "climate"
+      ],
+      "grain": "site",
+      "updates": "Daily",
+      "cadence": "monthly-or-faster",
+      "covers": "Weather stations across Australia",
+      "formats": "Tables, files",
+      "licence": "CC BY 4.0 unless otherwise noted",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "au-silo",
+      "name": "SILO",
+      "custodian": "Queensland Government",
+      "jurisdiction": "au-qld",
+      "located_in": "au",
+      "domain": "conditions",
+      "url": "https://www.longpaddock.qld.gov.au/silo/",
+      "access": [
+        "API",
+        "Download"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "Daily climate data for any point in Australia, with gaps filled by interpolation, in formats that crop models read.",
+      "group": "oceania",
+      "holds": [
+        "weather",
+        "climate"
+      ],
+      "grain": "mapped",
+      "updates": "Daily",
+      "cadence": "monthly-or-faster",
+      "covers": "Australia, 1889 to yesterday; more than 18,700 stations and gridded surfaces",
+      "formats": "Point files, gridded surfaces, API",
+      "licence": "CC BY 4.0",
+      "terms": "open",
+      "status": null,
+      "note": "Run by Queensland Treasury's climate services team. Not meant for detecting climate change."
+    },
+    {
+      "id": "au-slga",
+      "name": "Soil and Landscape Grid of Australia",
+      "custodian": "TERN and CSIRO",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "conditions",
+      "url": "https://esoil.io/TERNLandscapes/Public/Pages/SLGA/index.html",
+      "access": [
+        "API",
+        "Download"
+      ],
+      "standards": [
+        "WMS",
+        "WCS"
+      ],
+      "key_required": true,
+      "checked": "2026-11-30",
+      "description": "National maps of soil and landscape attributes by depth.",
+      "group": "oceania",
+      "holds": [
+        "soil"
+      ],
+      "grain": "mapped",
+      "updates": "By version",
+      "cadence": "irregular",
+      "covers": "Australia at about 90 m",
+      "formats": "Cloud-optimised GeoTIFF, web services",
+      "licence": "CC BY",
+      "terms": "open",
+      "status": null,
+      "note": "The API needs a TERN key, and users sign in."
+    },
+    {
+      "id": "au-digital-earth-australia",
+      "name": "Digital Earth Australia",
+      "custodian": "Geoscience Australia",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "conditions",
+      "url": "https://www.ga.gov.au/scientific-topics/dea",
+      "access": [
+        "API",
+        "Download",
+        "Search"
+      ],
+      "standards": [
+        "WMS",
+        "STAC"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Analysis-ready satellite imagery of Australia and the products built on it.",
+      "group": "oceania",
+      "holds": [
+        "satellite imagery",
+        "land cover",
+        "water"
+      ],
+      "grain": "mapped",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Australia, over more than 30 years",
+      "formats": "Maps, web services, downloads",
+      "licence": "CC BY 4.0",
+      "terms": "open",
+      "status": null,
+      "note": "The former dea.ga.gov.au address redirects to this page. Its land cover product gives a class for every 30 m of Australia in each year from 1988 to 2025."
+    },
+    {
+      "id": "au-wa-dpird-apis",
+      "name": "DPIRD Weather, Radar and Science APIs",
+      "custodian": "Western Australia DPIRD",
+      "jurisdiction": "au-wa",
+      "located_in": "au",
+      "domain": "conditions",
+      "url": "https://www.dpird.wa.gov.au/online-tools/apis/",
+      "access": [
+        "API"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": true,
+      "checked": "2026-11-30",
+      "description": "Readings from Western Australia's network of farm weather stations, with radar and derived science measures.",
+      "group": "oceania",
+      "holds": [
+        "weather"
+      ],
+      "grain": "site",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Western Australia",
+      "formats": "API",
+      "licence": "Free under the department's terms",
+      "terms": "free",
+      "status": null,
+      "note": "A key is issued after registration and approval."
+    },
+    {
+      "id": "nz-lris",
+      "name": "LRIS Portal",
+      "custodian": "Manaaki Whenua Landcare Research",
+      "jurisdiction": "nz",
+      "located_in": null,
+      "domain": "conditions",
+      "url": "https://lris.scinfo.org.nz/",
+      "access": [
+        "API",
+        "Download"
+      ],
+      "standards": [
+        "WMS",
+        "WFS"
+      ],
+      "key_required": true,
+      "checked": "2026-11-30",
+      "description": "New Zealand's land resource data: S-map soils, the Land Cover Database, land use capability and a 2023/24 land cover snapshot.",
+      "group": "oceania",
+      "holds": [
+        "soil",
+        "land cover",
+        "land use"
+      ],
+      "grain": "mapped",
+      "updates": "By dataset",
+      "cadence": "irregular",
+      "covers": "New Zealand",
+      "formats": "GIS, CAD, PDF and CSV exports, API",
+      "licence": "Set per dataset",
+      "terms": "free",
+      "status": null,
+      "note": "A login is needed to export."
+    },
+    {
+      "id": "nz-datahub",
+      "name": "DataHub",
+      "custodian": "Earth Sciences New Zealand",
+      "jurisdiction": "nz",
+      "located_in": null,
+      "domain": "conditions",
+      "url": "https://data.niwa.co.nz/",
+      "access": [
+        "API",
+        "Download",
+        "Search"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "Climate, freshwater, marine and land data, with daily records from climate stations.",
+      "group": "oceania",
+      "holds": [
+        "weather",
+        "climate",
+        "water"
+      ],
+      "grain": "site",
+      "updates": "Daily for the climate station product",
+      "cadence": "monthly-or-faster",
+      "covers": "New Zealand",
+      "formats": "Data products, API",
+      "licence": "Licences explained on the site",
+      "terms": "free",
+      "status": null,
+      "note": "NIWA merged with GNS Science on 1 July 2025 to form Earth Sciences New Zealand; the site keeps the former address. Frequent users must register."
+    },
+    {
+      "id": "au-forage",
+      "name": "FORAGE",
+      "custodian": "Queensland Government",
+      "jurisdiction": "au-qld",
+      "located_in": "au",
+      "domain": "conditions",
+      "url": "https://www.longpaddock.qld.gov.au/forage/",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "Reports for any Queensland property on rainfall, pasture growth, ground cover and drought, drawn from climate and satellite data.",
+      "group": "oceania",
+      "holds": [
+        "weather",
+        "drought",
+        "land cover"
+      ],
+      "grain": "site",
+      "updates": "The page was updated on 10 July 2026",
+      "cadence": "monthly-or-faster",
+      "covers": "Queensland, by lot and plan",
+      "formats": "Reports, map",
+      "licence": "CC BY 4.0",
+      "terms": "open",
+      "status": null,
+      "note": "The page read on the day said little, so part of this description is from general knowledge."
+    },
+    {
+      "id": "au-ansis",
+      "name": "Australian National Soil Information System",
+      "custodian": "CSIRO",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "conditions",
+      "url": "https://ansis.net/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "One doorway to soil site and laboratory data held by governments, research bodies and industry, in a common form.",
+      "group": "oceania",
+      "holds": [
+        "soil"
+      ],
+      "grain": "site",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Australia",
+      "formats": "Portal, site reports, visualiser",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "Led by CSIRO with state and territory agencies and funded by the Australian Government."
+    },
+    {
+      "id": "au-nsw-seed",
+      "name": "SEED",
+      "custodian": "NSW Government",
+      "jurisdiction": "au-nsw",
+      "located_in": "au",
+      "domain": "conditions",
+      "url": "https://www.seed.nsw.gov.au/",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "The NSW environmental data portal, which carries the state's soil and land mapping.",
+      "group": "oceania",
+      "holds": [
+        "soil",
+        "land use"
+      ],
+      "grain": "catalogue",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "New South Wales",
+      "formats": "Catalogue, map viewer, downloads",
+      "licence": "Set per dataset",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "ke-kaop",
+      "name": "Kenya Agricultural Observatory Platform",
+      "custodian": "KALRO",
+      "jurisdiction": "ke",
+      "located_in": null,
+      "domain": "conditions",
+      "url": "https://www.kaop.co.ke/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "Current and historical weather records and short-term forecasts for Kenyan farming areas.",
+      "group": "africa",
+      "holds": [
+        "weather",
+        "forecasts"
+      ],
+      "grain": "site",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Kenya",
+      "formats": "Web platform",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "The page read on the day said little, so part of this description is from general knowledge."
+    },
+    {
+      "id": "isdasoil",
+      "name": "iSDAsoil",
+      "custodian": "iSDA",
+      "jurisdiction": "multi",
+      "located_in": null,
+      "domain": "conditions",
+      "url": "https://www.isda-africa.com/isdasoil/",
+      "access": [
+        "API",
+        "Download"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "More than 20 soil properties predicted for every 30 m of Africa from over 130,000 soil samples.",
+      "group": "africa",
+      "holds": [
+        "soil"
+      ],
+      "grain": "mapped",
+      "updates": "By version",
+      "cadence": "irregular",
+      "covers": "The whole of Africa at 30 m",
+      "formats": "API, open data on AWS, map",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "digital-earth-africa",
+      "name": "Digital Earth Africa",
+      "custodian": "Digital Earth Africa",
+      "jurisdiction": "multi",
+      "located_in": null,
+      "domain": "conditions",
+      "url": "https://www.digitalearthafrica.org/",
+      "access": [
+        "API",
+        "Download",
+        "Search"
+      ],
+      "standards": [
+        "WMS",
+        "WCS"
+      ],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "Analysis-ready Landsat and Sentinel data for Africa with continental products such as cropland extent and water bodies.",
+      "group": "africa",
+      "holds": [
+        "satellite imagery",
+        "crop maps",
+        "water"
+      ],
+      "grain": "mapped",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Africa",
+      "formats": "Map, sandbox, notebooks, web services",
+      "licence": "All rights reserved",
+      "terms": "free",
+      "status": null,
+      "note": "Described on the site as a programme of icipe. Its provisional 10 m cropland extent map, for 2019, carries CC BY 4.0."
+    },
+    {
+      "id": "afsis-soil-chemistry",
+      "name": "AfSIS soil chemistry",
+      "custodian": "Africa Soil Information Service",
+      "jurisdiction": "multi",
+      "located_in": null,
+      "domain": "conditions",
+      "url": "https://registry.opendata.aws/afsis/",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Infrared spectra and matching laboratory measurements for georeferenced soil samples.",
+      "group": "africa",
+      "holds": [
+        "soil"
+      ],
+      "grain": "site",
+      "updates": "Collected from 2009 to 2013",
+      "cadence": "irregular",
+      "covers": "19 countries south of the Sahara",
+      "formats": "CSV, OPUS",
+      "licence": "ODbL v1.0",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "icpac-hazards-watch",
+      "name": "East Africa Hazards Watch",
+      "custodian": "ICPAC",
+      "jurisdiction": "multi",
+      "located_in": null,
+      "domain": "conditions",
+      "url": "https://eahazardswatch.icpac.net/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "A map of drought, heavy rain, floods, cyclones, desert locust and crop failure in East Africa, with forecast and exposure layers.",
+      "group": "africa",
+      "holds": [
+        "drought",
+        "weather",
+        "pests",
+        "alerts"
+      ],
+      "grain": "mapped",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "East Africa",
+      "formats": "Map viewer",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "The publisher is not named on the page. It is taken from the address and the linked sites of the IGAD climate centre."
+    },
+    {
+      "id": "isric-soilgrids",
+      "name": "SoilGrids",
+      "custodian": "ISRIC World Soil Information",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "conditions",
+      "url": "https://www.isric.org/explore/soilgrids",
+      "access": [
+        "Download"
+      ],
+      "standards": [
+        "WMS",
+        "WCS"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Global maps of soil properties predicted by machine learning from soil profiles and environmental layers.",
+      "group": "cross",
+      "holds": [
+        "soil"
+      ],
+      "grain": "mapped",
+      "updates": "Latest release May 2020",
+      "cadence": "irregular",
+      "covers": "Global at 250 m, fourteen soil properties at six depths",
+      "formats": "WMS, WCS, WebDAV, Earth Engine",
+      "licence": "CC BY 4.0",
+      "terms": "open",
+      "status": null,
+      "note": "On the day ISRIC said the REST API was paused with no date for its return, and pointed to other ways of access."
+    },
+    {
+      "id": "isric-wosis",
+      "name": "WoSIS",
+      "custodian": "ISRIC World Soil Information",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "conditions",
+      "url": "https://www.isric.org/explore/wosis",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [
+        "WFS"
+      ],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "Standardised soil profile data from around the world: chemical and physical properties, classifications and horizons.",
+      "group": "cross",
+      "holds": [
+        "soil"
+      ],
+      "grain": "site",
+      "updates": "By snapshot",
+      "cadence": "irregular",
+      "covers": "More than 230,000 soil profiles from 174 countries by mid-2025",
+      "formats": "Dashboard, files",
+      "licence": "Set by each data provider",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "open-meteo",
+      "name": "Open-Meteo",
+      "custodian": "Open-Meteo",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "conditions",
+      "url": "https://open-meteo.com/",
+      "access": [
+        "API"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Weather forecasts and historical weather from national weather models through one API.",
+      "group": "cross",
+      "holds": [
+        "weather",
+        "forecasts",
+        "climate"
+      ],
+      "grain": "mapped",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Global",
+      "formats": "JSON",
+      "licence": "CC BY 4.0",
+      "terms": "open",
+      "status": null,
+      "note": "No key is needed. Non-commercial use is free up to 10,000 calls a day; commercial use is by subscription."
+    },
+    {
+      "id": "tamsat",
+      "name": "TAMSAT",
+      "custodian": "University of Reading",
+      "jurisdiction": "gb",
+      "located_in": null,
+      "domain": "conditions",
+      "url": "https://ourresearch.reading.ac.uk/tamsat/",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Satellite rainfall estimates and soil moisture estimates and forecasts for Africa.",
+      "group": "cross",
+      "holds": [
+        "weather",
+        "drought"
+      ],
+      "grain": "mapped",
+      "updates": "Daily",
+      "cadence": "monthly-or-faster",
+      "covers": "Africa; rainfall at about 4 km from 1983, soil moisture at 0.25 degree",
+      "formats": "Files",
+      "licence": "Creative Commons, variant not named on the page read",
+      "terms": "free",
+      "status": null,
+      "note": "tamsat.org.uk redirects to this address."
+    },
+    {
+      "id": "chirps",
+      "name": "CHIRPS",
+      "custodian": "Climate Hazards Center, UC Santa Barbara",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "conditions",
+      "url": "https://www.chc.ucsb.edu/data/chirps",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Rainfall estimates that blend satellite data with station records, built for drought monitoring where stations are few.",
+      "group": "cross",
+      "holds": [
+        "weather",
+        "drought"
+      ],
+      "grain": "mapped",
+      "updates": "Daily",
+      "cadence": "monthly-or-faster",
+      "covers": "50 degrees south to 50 degrees north at 0.05 degree, from 1981",
+      "formats": "Files over HTTPS",
+      "licence": "Public domain",
+      "terms": "open",
+      "status": null,
+      "note": "Version 2 stops being produced after December 2026; version 3 is available."
+    }
+  ]
+}

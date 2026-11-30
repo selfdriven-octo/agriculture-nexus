@@ -1,0 +1,772 @@
+{
+  "name": "agriculture.nexus",
+  "edition": "International",
+  "version": "1.0.0",
+  "checked": "2026-11-30",
+  "group": {
+    "id": "oceania",
+    "name": "Oceania",
+    "includes": "Australia, with New South Wales, Queensland and Western Australia, and New Zealand."
+  },
+  "count": 24,
+  "sources": [
+    {
+      "id": "au-abares-farm-data-portal",
+      "name": "ABARES Farm Data Portal",
+      "custodian": "ABARES",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "production",
+      "url": "https://www.agriculture.gov.au/abares/data/farm-data-portal",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Estimates from ABARES farm surveys: income, costs, debt and physical performance.",
+      "group": "oceania",
+      "holds": [
+        "farm accounts"
+      ],
+      "grain": "aggregate",
+      "updates": "Annual; 2024-25 was added in June 2026",
+      "cadence": "annual",
+      "covers": "Australian farms, by state, region, size and performance",
+      "formats": "Power BI dashboard, CSV",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "Marked as a public beta."
+    },
+    {
+      "id": "au-abares-land-use",
+      "name": "Land use of Australia",
+      "custodian": "ABARES",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "production",
+      "url": "https://www.agriculture.gov.au/abares/aclump/land-use/data-download",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "National and catchment-scale maps of how land is used, classified to a common Australian scheme.",
+      "group": "oceania",
+      "holds": [
+        "land use"
+      ],
+      "grain": "mapped",
+      "updates": "National series 2010-11 to 2020-21; catchment scale updated December 2023",
+      "cadence": "irregular",
+      "covers": "Australia; catchment scale at 50 m",
+      "formats": "Raster, shapefile, geodatabase",
+      "licence": "CC BY 4.0 for the catchment scale update",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "au-abs-agriculture",
+      "name": "ABS agriculture statistics",
+      "custodian": "Australian Bureau of Statistics",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "production",
+      "url": "https://www.abs.gov.au/statistics/industry/agriculture",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [
+        "SDMX"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Official statistics on broadacre crops, horticulture, livestock and livestock products.",
+      "group": "oceania",
+      "holds": [
+        "production",
+        "area",
+        "livestock"
+      ],
+      "grain": "aggregate",
+      "updates": "Annual, with quarterly livestock products",
+      "cadence": "annual",
+      "covers": "Australia",
+      "formats": "Releases, Data Explorer",
+      "licence": "CC BY 4.0",
+      "terms": "open",
+      "status": null,
+      "note": "The ABS last collected from farmers in 2022. Its census and surveys gave way to satellite crop mapping, levy payer records and livestock movement data, and its paper of October 2024 lists what is still missing, cotton, sheep and pig numbers and land and water use among them."
+    },
+    {
+      "id": "nz-stats-agriculture",
+      "name": "Stats NZ agriculture",
+      "custodian": "Stats NZ",
+      "jurisdiction": "nz",
+      "located_in": null,
+      "domain": "production",
+      "url": "https://www.stats.govt.nz/topics/agriculture",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "New Zealand's official farm statistics: livestock numbers, land use and the agricultural production survey and census.",
+      "group": "oceania",
+      "holds": [
+        "production",
+        "area",
+        "livestock",
+        "census"
+      ],
+      "grain": "aggregate",
+      "updates": "Annual",
+      "cadence": "annual",
+      "covers": "New Zealand",
+      "formats": "Releases, data tools",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "The page read on the day said little, so part of this description is from general knowledge."
+    },
+    {
+      "id": "au-nlis",
+      "name": "National Livestock Identification System database",
+      "custodian": "Integrity Systems Company",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "production",
+      "url": "https://www.integritysystems.com.au/identification--traceability/national-livestock-identification-system/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": true,
+      "checked": "2026-11-30",
+      "description": "The record of where cattle, sheep and goats are kept and of each movement between properties.",
+      "group": "oceania",
+      "holds": [
+        "livestock"
+      ],
+      "grain": "farm",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Cattle, sheep and goats in Australia",
+      "formats": "A database for account holders",
+      "licence": "Approved NLIS account",
+      "terms": "restricted",
+      "status": "not-open",
+      "note": "No public data or API is mentioned. The ABS now draws on these movement records for its livestock statistics."
+    },
+    {
+      "id": "au-bom-climate-data",
+      "name": "Climate Data Online",
+      "custodian": "Bureau of Meteorology",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "conditions",
+      "url": "http://www.bom.gov.au/climate/data/",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Historical rainfall, temperature and solar records by station, found by name or on a map.",
+      "group": "oceania",
+      "holds": [
+        "weather",
+        "climate"
+      ],
+      "grain": "site",
+      "updates": "Daily",
+      "cadence": "monthly-or-faster",
+      "covers": "Weather stations across Australia",
+      "formats": "Tables, files",
+      "licence": "CC BY 4.0 unless otherwise noted",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "au-silo",
+      "name": "SILO",
+      "custodian": "Queensland Government",
+      "jurisdiction": "au-qld",
+      "located_in": "au",
+      "domain": "conditions",
+      "url": "https://www.longpaddock.qld.gov.au/silo/",
+      "access": [
+        "API",
+        "Download"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "Daily climate data for any point in Australia, with gaps filled by interpolation, in formats that crop models read.",
+      "group": "oceania",
+      "holds": [
+        "weather",
+        "climate"
+      ],
+      "grain": "mapped",
+      "updates": "Daily",
+      "cadence": "monthly-or-faster",
+      "covers": "Australia, 1889 to yesterday; more than 18,700 stations and gridded surfaces",
+      "formats": "Point files, gridded surfaces, API",
+      "licence": "CC BY 4.0",
+      "terms": "open",
+      "status": null,
+      "note": "Run by Queensland Treasury's climate services team. Not meant for detecting climate change."
+    },
+    {
+      "id": "au-slga",
+      "name": "Soil and Landscape Grid of Australia",
+      "custodian": "TERN and CSIRO",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "conditions",
+      "url": "https://esoil.io/TERNLandscapes/Public/Pages/SLGA/index.html",
+      "access": [
+        "API",
+        "Download"
+      ],
+      "standards": [
+        "WMS",
+        "WCS"
+      ],
+      "key_required": true,
+      "checked": "2026-11-30",
+      "description": "National maps of soil and landscape attributes by depth.",
+      "group": "oceania",
+      "holds": [
+        "soil"
+      ],
+      "grain": "mapped",
+      "updates": "By version",
+      "cadence": "irregular",
+      "covers": "Australia at about 90 m",
+      "formats": "Cloud-optimised GeoTIFF, web services",
+      "licence": "CC BY",
+      "terms": "open",
+      "status": null,
+      "note": "The API needs a TERN key, and users sign in."
+    },
+    {
+      "id": "au-digital-earth-australia",
+      "name": "Digital Earth Australia",
+      "custodian": "Geoscience Australia",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "conditions",
+      "url": "https://www.ga.gov.au/scientific-topics/dea",
+      "access": [
+        "API",
+        "Download",
+        "Search"
+      ],
+      "standards": [
+        "WMS",
+        "STAC"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Analysis-ready satellite imagery of Australia and the products built on it.",
+      "group": "oceania",
+      "holds": [
+        "satellite imagery",
+        "land cover",
+        "water"
+      ],
+      "grain": "mapped",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Australia, over more than 30 years",
+      "formats": "Maps, web services, downloads",
+      "licence": "CC BY 4.0",
+      "terms": "open",
+      "status": null,
+      "note": "The former dea.ga.gov.au address redirects to this page. Its land cover product gives a class for every 30 m of Australia in each year from 1988 to 2025."
+    },
+    {
+      "id": "au-wa-dpird-apis",
+      "name": "DPIRD Weather, Radar and Science APIs",
+      "custodian": "Western Australia DPIRD",
+      "jurisdiction": "au-wa",
+      "located_in": "au",
+      "domain": "conditions",
+      "url": "https://www.dpird.wa.gov.au/online-tools/apis/",
+      "access": [
+        "API"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": true,
+      "checked": "2026-11-30",
+      "description": "Readings from Western Australia's network of farm weather stations, with radar and derived science measures.",
+      "group": "oceania",
+      "holds": [
+        "weather"
+      ],
+      "grain": "site",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Western Australia",
+      "formats": "API",
+      "licence": "Free under the department's terms",
+      "terms": "free",
+      "status": null,
+      "note": "A key is issued after registration and approval."
+    },
+    {
+      "id": "nz-lris",
+      "name": "LRIS Portal",
+      "custodian": "Manaaki Whenua Landcare Research",
+      "jurisdiction": "nz",
+      "located_in": null,
+      "domain": "conditions",
+      "url": "https://lris.scinfo.org.nz/",
+      "access": [
+        "API",
+        "Download"
+      ],
+      "standards": [
+        "WMS",
+        "WFS"
+      ],
+      "key_required": true,
+      "checked": "2026-11-30",
+      "description": "New Zealand's land resource data: S-map soils, the Land Cover Database, land use capability and a 2023/24 land cover snapshot.",
+      "group": "oceania",
+      "holds": [
+        "soil",
+        "land cover",
+        "land use"
+      ],
+      "grain": "mapped",
+      "updates": "By dataset",
+      "cadence": "irregular",
+      "covers": "New Zealand",
+      "formats": "GIS, CAD, PDF and CSV exports, API",
+      "licence": "Set per dataset",
+      "terms": "free",
+      "status": null,
+      "note": "A login is needed to export."
+    },
+    {
+      "id": "nz-datahub",
+      "name": "DataHub",
+      "custodian": "Earth Sciences New Zealand",
+      "jurisdiction": "nz",
+      "located_in": null,
+      "domain": "conditions",
+      "url": "https://data.niwa.co.nz/",
+      "access": [
+        "API",
+        "Download",
+        "Search"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "Climate, freshwater, marine and land data, with daily records from climate stations.",
+      "group": "oceania",
+      "holds": [
+        "weather",
+        "climate",
+        "water"
+      ],
+      "grain": "site",
+      "updates": "Daily for the climate station product",
+      "cadence": "monthly-or-faster",
+      "covers": "New Zealand",
+      "formats": "Data products, API",
+      "licence": "Licences explained on the site",
+      "terms": "free",
+      "status": null,
+      "note": "NIWA merged with GNS Science on 1 July 2025 to form Earth Sciences New Zealand; the site keeps the former address. Frequent users must register."
+    },
+    {
+      "id": "au-forage",
+      "name": "FORAGE",
+      "custodian": "Queensland Government",
+      "jurisdiction": "au-qld",
+      "located_in": "au",
+      "domain": "conditions",
+      "url": "https://www.longpaddock.qld.gov.au/forage/",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "Reports for any Queensland property on rainfall, pasture growth, ground cover and drought, drawn from climate and satellite data.",
+      "group": "oceania",
+      "holds": [
+        "weather",
+        "drought",
+        "land cover"
+      ],
+      "grain": "site",
+      "updates": "The page was updated on 10 July 2026",
+      "cadence": "monthly-or-faster",
+      "covers": "Queensland, by lot and plan",
+      "formats": "Reports, map",
+      "licence": "CC BY 4.0",
+      "terms": "open",
+      "status": null,
+      "note": "The page read on the day said little, so part of this description is from general knowledge."
+    },
+    {
+      "id": "au-ansis",
+      "name": "Australian National Soil Information System",
+      "custodian": "CSIRO",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "conditions",
+      "url": "https://ansis.net/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "One doorway to soil site and laboratory data held by governments, research bodies and industry, in a common form.",
+      "group": "oceania",
+      "holds": [
+        "soil"
+      ],
+      "grain": "site",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Australia",
+      "formats": "Portal, site reports, visualiser",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "Led by CSIRO with state and territory agencies and funded by the Australian Government."
+    },
+    {
+      "id": "au-nsw-seed",
+      "name": "SEED",
+      "custodian": "NSW Government",
+      "jurisdiction": "au-nsw",
+      "located_in": "au",
+      "domain": "conditions",
+      "url": "https://www.seed.nsw.gov.au/",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "The NSW environmental data portal, which carries the state's soil and land mapping.",
+      "group": "oceania",
+      "holds": [
+        "soil",
+        "land use"
+      ],
+      "grain": "catalogue",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "New South Wales",
+      "formats": "Catalogue, map viewer, downloads",
+      "licence": "Set per dataset",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "au-abares-data",
+      "name": "ABARES data",
+      "custodian": "ABARES",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "markets",
+      "url": "https://www.agriculture.gov.au/abares/data",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "The Australian government's agricultural economics data: commodity forecasts and trade, weekly prices, productivity, water, fisheries and forests.",
+      "group": "oceania",
+      "holds": [
+        "prices",
+        "forecasts",
+        "trade",
+        "production",
+        "water"
+      ],
+      "grain": "aggregate",
+      "updates": "Weekly commodity prices on Thursdays; other sets by release",
+      "cadence": "monthly-or-faster",
+      "covers": "Australia",
+      "formats": "Data files, dashboards",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "au-mla-statistics",
+      "name": "MLA prices and markets",
+      "custodian": "Meat & Livestock Australia",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "markets",
+      "url": "https://www.mla.com.au/prices-markets/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "Saleyard and over-the-hooks prices, slaughter and export figures for Australian red meat.",
+      "group": "oceania",
+      "holds": [
+        "prices",
+        "livestock",
+        "trade"
+      ],
+      "grain": "aggregate",
+      "updates": "Daily and weekly",
+      "cadence": "monthly-or-faster",
+      "covers": "Australian cattle, sheep and goat markets",
+      "formats": "Reports, statistics tool",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "The statistics page itself would not open on the day. The page read on the day said little, so part of this description is from general knowledge."
+    },
+    {
+      "id": "nz-global-dairy-trade",
+      "name": "Global Dairy Trade event results",
+      "custodian": "Global Dairy Trade",
+      "jurisdiction": "nz",
+      "located_in": null,
+      "domain": "markets",
+      "url": "https://www.globaldairytrade.info/en/product-results/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Results of each dairy auction by product: price index change, average winning price, quantity sold and bidders.",
+      "group": "oceania",
+      "holds": [
+        "prices"
+      ],
+      "grain": "aggregate",
+      "updates": "After each trading event",
+      "cadence": "monthly-or-faster",
+      "covers": "World dairy trade",
+      "formats": "Web pages",
+      "licence": "Reproduction allowed with the source named",
+      "terms": "free",
+      "status": null,
+      "note": "Historical data needs a subscription."
+    },
+    {
+      "id": "au-apvma-pubcris",
+      "name": "PubCRIS",
+      "custodian": "APVMA",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "inputs",
+      "url": "https://portal.apvma.gov.au/pubcris",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "The public register of agricultural and veterinary chemical products in Australia: name, registrant, active constituents and category, with stopped, cancelled and expired registrations.",
+      "group": "oceania",
+      "holds": [
+        "pesticides",
+        "veterinary medicines"
+      ],
+      "grain": "entry",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Agricultural and veterinary chemical products registered in Australia",
+      "formats": "Web search",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "A copy of the register on data.gov.au would not open on the day."
+    },
+    {
+      "id": "au-nvt",
+      "name": "National Variety Trials",
+      "custodian": "GRDC",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "inputs",
+      "url": "https://nvt.grdc.com.au/",
+      "access": [
+        "Search",
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Independent trial results for grain varieties across Australia: yield, quality and disease ratings.",
+      "group": "oceania",
+      "holds": [
+        "varieties",
+        "trials",
+        "yield"
+      ],
+      "grain": "site",
+      "updates": "Annual",
+      "cadence": "annual",
+      "covers": "More than 650 trials a year at over 300 sites, 10 crop species",
+      "formats": "Harvest reports, yield and disease tools",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "au-bicon",
+      "name": "BICON",
+      "custodian": "Australian Department of Agriculture, Fisheries and Forestry",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "inputs",
+      "url": "https://bicon.agriculture.gov.au/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Australia's biosecurity import conditions: what may be brought in and on what terms, by commodity, scientific name or tariff code.",
+      "group": "oceania",
+      "holds": [
+        "import conditions"
+      ],
+      "grain": "entry",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "More than 20,000 plants, animals, minerals and biological products",
+      "formats": "Web search",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "nz-acvm-register",
+      "name": "ACVM register",
+      "custodian": "New Zealand Ministry for Primary Industries",
+      "jurisdiction": "nz",
+      "located_in": null,
+      "domain": "inputs",
+      "url": "https://eatsafe.nzfsa.govt.nz/web/public/acvm-register",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "The register of agricultural compounds and veterinary medicines, searchable and downloadable as CSV.",
+      "group": "oceania",
+      "holds": [
+        "pesticides",
+        "veterinary medicines"
+      ],
+      "grain": "entry",
+      "updates": "Not stated",
+      "cadence": "monthly-or-faster",
+      "covers": "Veterinary medicines, agricultural chemicals and vertebrate toxic agents registered in New Zealand",
+      "formats": "Web search, CSV",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "au-farm-data-code",
+      "name": "Australian Farm Data Code",
+      "custodian": "National Farmers' Federation",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "models",
+      "url": "https://nff.org.au/programs/australian-farm-data-code/",
+      "access": [
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "A voluntary code on how providers should collect, use and share farm data, with certification for those that comply.",
+      "group": "oceania",
+      "holds": [
+        "certification",
+        "machine data"
+      ],
+      "grain": "reference",
+      "updates": "Edition 2, May 2023",
+      "cadence": "irregular",
+      "covers": "Providers that hold Australian farm data",
+      "formats": "Document",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "The first edition dates from February 2020."
+    },
+    {
+      "id": "nz-datalinker",
+      "name": "DataLinker Farm Data Standards",
+      "custodian": "DataLinker",
+      "jurisdiction": "nz",
+      "located_in": null,
+      "domain": "models",
+      "url": "https://www.datalinker.org/",
+      "access": [
+        "Documents",
+        "Repository"
+      ],
+      "standards": [
+        "JSON Schema"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Glossaries, data dictionaries and JSON schemas for exchanging farm data, first written in New Zealand.",
+      "group": "oceania",
+      "holds": [
+        "schema",
+        "vocabulary"
+      ],
+      "grain": "reference",
+      "updates": "Largely superseded",
+      "cadence": "irregular",
+      "covers": "Farm data exchange",
+      "formats": "JSON Schema, documents",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "The site says much of the work is superseded but still available. The livestock schemas now form part of ICAR's Animal Data Exchange."
+    }
+  ]
+}

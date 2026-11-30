@@ -1,0 +1,628 @@
+{
+  "name": "agriculture.nexus",
+  "edition": "International",
+  "version": "1.0.0",
+  "checked": "2026-11-30",
+  "group": {
+    "id": "eu",
+    "name": "European Union",
+    "includes": "The European Commission, Eurostat, the JRC, Copernicus, EFSA, the EMA, the CPVO and the EU open data portal."
+  },
+  "count": 19,
+  "sources": [
+    {
+      "id": "eurostat-agriculture",
+      "name": "Eurostat agriculture statistics",
+      "custodian": "Eurostat",
+      "jurisdiction": "eu",
+      "located_in": null,
+      "domain": "production",
+      "url": "https://ec.europa.eu/eurostat/web/agriculture/database",
+      "access": [
+        "API",
+        "Download",
+        "Search"
+      ],
+      "standards": [
+        "SDMX",
+        "REST"
+      ],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "Harmonised EU statistics on crops, livestock, farm structure, agricultural prices and the economic accounts for agriculture.",
+      "group": "eu",
+      "holds": [
+        "production",
+        "area",
+        "livestock",
+        "prices",
+        "census",
+        "farm accounts"
+      ],
+      "grain": "aggregate",
+      "updates": "By dataset, from monthly to every few years",
+      "cadence": "annual",
+      "covers": "EU member states and neighbours, by country and region",
+      "formats": "Data browser, TSV, SDMX, JSON",
+      "licence": "Free reuse with the source named, under Eurostat's notice",
+      "terms": "open",
+      "status": null,
+      "note": "The page read on the day said little, so part of this description is from general knowledge."
+    },
+    {
+      "id": "eu-fsdn",
+      "name": "Farm Sustainability Data Network",
+      "custodian": "European Commission, DG AGRI",
+      "jurisdiction": "eu",
+      "located_in": null,
+      "domain": "production",
+      "url": "https://agriculture.ec.europa.eu/data-and-analysis/farm-structures-and-economics/fsdn_en",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "The EU farm survey, formerly the Farm Accountancy Data Network: income, costs, yields and subsidies, with environmental and social measures added from 2025.",
+      "group": "eu",
+      "holds": [
+        "farm accounts",
+        "payments"
+      ],
+      "grain": "aggregate",
+      "updates": "Annual",
+      "cadence": "annual",
+      "covers": "About 75,000 farms sampled across the EU",
+      "formats": "Aggregates on the Agri-food Data Portal",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "Only aggregates are public. Researchers can ask for farm-level data, and farmers can opt out. Set up by Regulation (EU) 2024/2499."
+    },
+    {
+      "id": "eurostat-lucas",
+      "name": "LUCAS land use and cover survey",
+      "custodian": "Eurostat",
+      "jurisdiction": "eu",
+      "located_in": null,
+      "domain": "production",
+      "url": "https://ec.europa.eu/eurostat/web/lucas",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "Field observations of land cover and land use at sample points, with photographs in four directions and a soil module.",
+      "group": "eu",
+      "holds": [
+        "land use",
+        "land cover",
+        "soil"
+      ],
+      "grain": "site",
+      "updates": "Surveys in 2006, 2009, 2012, 2015, 2018 and 2022",
+      "cadence": "irregular",
+      "covers": "More than 270,000 points across the EU",
+      "formats": "Point records, photographs",
+      "licence": "Free reuse with the source named, under Eurostat's notice",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "eu-farm-parcels-hvd",
+      "name": "Farm parcel data as EU high-value datasets",
+      "custodian": "Publications Office of the EU, with member state paying agencies",
+      "jurisdiction": "eu",
+      "located_in": null,
+      "domain": "production",
+      "url": "https://data.europa.eu/",
+      "access": [
+        "API",
+        "Search"
+      ],
+      "standards": [
+        "SPARQL",
+        "INSPIRE"
+      ],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "The EU open data portal, with a search for high-value datasets. The parcel layers that member states keep to run farm payments are meant to be found through it.",
+      "group": "eu",
+      "holds": [
+        "parcels",
+        "crop maps"
+      ],
+      "grain": "catalogue",
+      "updates": "By member state, most once a year",
+      "cadence": "annual",
+      "covers": "EU member states, unevenly",
+      "formats": "Catalogue with SPARQL and API; the data stays on national services",
+      "licence": "Set by each member state",
+      "terms": "free",
+      "status": null,
+      "note": "EU rules required open access to anonymised parcel data by June 2024. In April 2023 the Commission counted 16 states sharing reference parcels and 11 sharing farmers' declared parcels. The INSPIRE Geoportal address redirected here on the day."
+    },
+    {
+      "id": "eu-agri4cast",
+      "name": "Agri4Cast Resources Portal",
+      "custodian": "European Commission, JRC",
+      "jurisdiction": "eu",
+      "located_in": null,
+      "domain": "conditions",
+      "url": "https://agri4cast.jrc.ec.europa.eu/DataPortal/Index.aspx",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "Gridded agro-meteorological data and crop model outputs from the JRC's crop yield forecasting work.",
+      "group": "eu",
+      "holds": [
+        "weather",
+        "forecasts",
+        "crop maps"
+      ],
+      "grain": "mapped",
+      "updates": "Not stated",
+      "cadence": "monthly-or-faster",
+      "covers": "Europe and its neighbours",
+      "formats": "Gridded files",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "The page is a script-only application, so this description draws on general knowledge."
+    },
+    {
+      "id": "eu-agera5",
+      "name": "AgERA5 agrometeorological indicators",
+      "custodian": "Copernicus Climate Change Service",
+      "jurisdiction": "eu",
+      "located_in": null,
+      "domain": "conditions",
+      "url": "https://cds.climate.copernicus.eu/datasets/sis-agrometeorological-indicators",
+      "access": [
+        "API",
+        "Download"
+      ],
+      "standards": [
+        "NetCDF"
+      ],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "Daily surface weather variables shaped for crop models: temperature, precipitation, radiation, wind and humidity, from the ERA5 reanalysis.",
+      "group": "eu",
+      "holds": [
+        "weather",
+        "climate"
+      ],
+      "grain": "mapped",
+      "updates": "Daily",
+      "cadence": "monthly-or-faster",
+      "covers": "Global, 0.1 degree, daily from 1979",
+      "formats": "NetCDF-4",
+      "licence": "CC BY",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "eu-clms",
+      "name": "Copernicus Land Monitoring Service",
+      "custodian": "European Environment Agency and JRC",
+      "jurisdiction": "eu",
+      "located_in": null,
+      "domain": "conditions",
+      "url": "https://land.copernicus.eu/en/products",
+      "access": [
+        "Download",
+        "Search"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "Land cover and land use maps such as CORINE Land Cover, vegetation indices, grassland layers and crop types for priority areas.",
+      "group": "eu",
+      "holds": [
+        "land cover",
+        "crop maps",
+        "satellite imagery"
+      ],
+      "grain": "mapped",
+      "updates": "By product",
+      "cadence": "annual",
+      "covers": "Europe and the globe",
+      "formats": "Raster and vector products",
+      "licence": "Full, open and free access; the source must be named",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "eu-esdac",
+      "name": "European Soil Data Centre",
+      "custodian": "European Commission, JRC",
+      "jurisdiction": "eu",
+      "located_in": null,
+      "domain": "conditions",
+      "url": "https://esdac.jrc.ec.europa.eu/resource-type/datasets",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "Europe's soil data in one place: the European Soil Database, maps of soil threats and functions, and point data from surveys.",
+      "group": "eu",
+      "holds": [
+        "soil"
+      ],
+      "grain": "mapped",
+      "updates": "As datasets are added; the list was updated on 28 October 2026",
+      "cadence": "irregular",
+      "covers": "159 datasets, mostly at European scale",
+      "formats": "Raster, vector and tables",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "Some datasets download freely and others ask for a request form."
+    },
+    {
+      "id": "copernicus-data-space",
+      "name": "Copernicus Data Space Ecosystem",
+      "custodian": "European Commission and ESA",
+      "jurisdiction": "eu",
+      "located_in": null,
+      "domain": "conditions",
+      "url": "https://dataspace.copernicus.eu/",
+      "access": [
+        "API",
+        "Download",
+        "Search"
+      ],
+      "standards": [
+        "STAC",
+        "openEO"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "The home of Sentinel satellite data, the raw material of most open crop and field maps.",
+      "group": "eu",
+      "holds": [
+        "satellite imagery"
+      ],
+      "grain": "mapped",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Sentinel missions, global",
+      "formats": "Browser, APIs, notebooks",
+      "licence": "Free access; see publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "Registration is optional and unlocks more."
+    },
+    {
+      "id": "copernicus-drought-observatory",
+      "name": "European and Global Drought Observatories",
+      "custodian": "Copernicus Emergency Management Service and JRC",
+      "jurisdiction": "eu",
+      "located_in": null,
+      "domain": "conditions",
+      "url": "https://drought.emergency.copernicus.eu/",
+      "access": [
+        "API",
+        "Download",
+        "Search"
+      ],
+      "standards": [
+        "WMS",
+        "WCS"
+      ],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "Drought indicators such as the Combined Drought Indicator and SPEI, with heatwave and warm spell forecasts.",
+      "group": "eu",
+      "holds": [
+        "drought",
+        "weather"
+      ],
+      "grain": "mapped",
+      "updates": "Not stated",
+      "cadence": "monthly-or-faster",
+      "covers": "Europe and the globe",
+      "formats": "Maps, downloads, web services",
+      "licence": "Terms and conditions linked; no data licence named",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "eu-agri-food-data-portal",
+      "name": "Agri-food Data Portal",
+      "custodian": "European Commission, DG AGRI",
+      "jurisdiction": "eu",
+      "located_in": null,
+      "domain": "markets",
+      "url": "https://agridata.ec.europa.eu/extensions/DataPortal/API_Documentation.html",
+      "access": [
+        "API",
+        "Download",
+        "Search"
+      ],
+      "standards": [
+        "REST",
+        "OpenAPI"
+      ],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "The Commission's market data: prices, production and trade by sector, with common agricultural policy indicators, readable by machine.",
+      "group": "eu",
+      "holds": [
+        "prices",
+        "production",
+        "trade",
+        "fertiliser",
+        "payments"
+      ],
+      "grain": "aggregate",
+      "updates": "Weekly to yearly, by section",
+      "cadence": "monthly-or-faster",
+      "covers": "EU markets in 17 sections, among them beef, dairy, cereals, wine and fertiliser",
+      "formats": "API, dashboards, downloads",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "This address is the API documentation, with a guide and a Swagger page."
+    },
+    {
+      "id": "eu-pesticides-database",
+      "name": "EU Pesticides Database",
+      "custodian": "European Commission, DG SANTE",
+      "jurisdiction": "eu",
+      "located_in": null,
+      "domain": "inputs",
+      "url": "https://food.ec.europa.eu/plants/pesticides/eu-pesticides-database_en",
+      "access": [
+        "API",
+        "Download",
+        "Search"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "The status of every pesticide active substance in the EU and the residue limits set for each food.",
+      "group": "eu",
+      "holds": [
+        "pesticides",
+        "residues"
+      ],
+      "grain": "entry",
+      "updates": "Not stated",
+      "cadence": "monthly-or-faster",
+      "covers": "Active substances, maximum residue levels in food, and emergency authorisations by member states from June 2016",
+      "formats": "Web search, downloads, APIs through data.europa.eu",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "The Commission says the database is for information and has no legal value."
+    },
+    {
+      "id": "efsa-knowledge-junction",
+      "name": "EFSA Knowledge Junction",
+      "custodian": "European Food Safety Authority",
+      "jurisdiction": "eu",
+      "located_in": null,
+      "domain": "inputs",
+      "url": "https://zenodo.org/communities/efsa-kj",
+      "access": [
+        "Download",
+        "Search"
+      ],
+      "standards": [
+        "OAI-PMH",
+        "REST"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "EFSA's open repository on Zenodo for evidence and supporting data, including monitoring data on pesticide residues and its chemical hazards database.",
+      "group": "eu",
+      "holds": [
+        "residues",
+        "research data"
+      ],
+      "grain": "catalogue",
+      "updates": "As EFSA deposits",
+      "cadence": "irregular",
+      "covers": "Datasets and models behind EFSA's risk assessments",
+      "formats": "Files on Zenodo",
+      "licence": "Set per record",
+      "terms": "free",
+      "status": null,
+      "note": "EFSA's own data page would not open on the day. The page read on the day said little, so part of this description is from general knowledge."
+    },
+    {
+      "id": "eu-plant-variety-catalogues",
+      "name": "EU plant variety catalogues",
+      "custodian": "European Commission, DG SANTE",
+      "jurisdiction": "eu",
+      "located_in": null,
+      "domain": "inputs",
+      "url": "https://food.ec.europa.eu/plants/plant-reproductive-material/plant-variety-catalogues-databases-information-systems_en",
+      "access": [
+        "Search",
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "The common catalogues of varieties that may be sold across the EU, searchable through the EU Plant Variety Portal.",
+      "group": "eu",
+      "holds": [
+        "varieties"
+      ],
+      "grain": "entry",
+      "updates": "Supplements published in the Official Journal",
+      "cadence": "irregular",
+      "covers": "Agricultural and vegetable varieties, fruit, vine and forest material that may be marketed in the EU",
+      "formats": "Web search, PDF",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "cpvo-variety-finder",
+      "name": "CPVO Variety Finder",
+      "custodian": "Community Plant Variety Office",
+      "jurisdiction": "eu",
+      "located_in": null,
+      "domain": "inputs",
+      "url": "https://cpvo.europa.eu/en/applications-and-examinations/cpvo-variety-finder",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "Plant variety rights, national listings, some commercial registers and related trade marks, with a tool that tests a proposed variety name for similarity.",
+      "group": "eu",
+      "holds": [
+        "varieties"
+      ],
+      "grain": "entry",
+      "updates": "As soon as data is officially published",
+      "cadence": "monthly-or-faster",
+      "covers": "Variety registers from more than 70 countries",
+      "formats": "Web search",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "eu-rasff-window",
+      "name": "RASFF Window",
+      "custodian": "European Commission, DG SANTE",
+      "jurisdiction": "eu",
+      "located_in": null,
+      "domain": "inputs",
+      "url": "https://food.ec.europa.eu/food-safety/rasff_en",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "Notifications exchanged between European food safety authorities about risks found in food and feed.",
+      "group": "eu",
+      "holds": [
+        "alerts",
+        "residues"
+      ],
+      "grain": "event",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Food and feed safety notifications from 2020",
+      "formats": "Web search",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "Brands and business names are left out of the public notifications."
+    },
+    {
+      "id": "eu-adis",
+      "name": "Animal Disease Information System",
+      "custodian": "European Commission, DG SANTE",
+      "jurisdiction": "eu",
+      "located_in": null,
+      "domain": "inputs",
+      "url": "https://food.ec.europa.eu/animals/animal-diseases/animal-disease-information-system-adis_en",
+      "access": [
+        "Search",
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Outbreak notifications for the main infectious animal diseases. The public sees a table for the year so far and a weekly map.",
+      "group": "eu",
+      "holds": [
+        "animal disease",
+        "alerts"
+      ],
+      "grain": "aggregate",
+      "updates": "Weekly",
+      "cadence": "monthly-or-faster",
+      "covers": "Outbreaks of listed animal diseases notified by EU and associated countries",
+      "formats": "Summary table, weekly map",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "The full system is for veterinary authorities."
+    },
+    {
+      "id": "ema-veterinary-medicines",
+      "name": "Veterinary Medicines information website",
+      "custodian": "European Medicines Agency",
+      "jurisdiction": "eu",
+      "located_in": null,
+      "domain": "inputs",
+      "url": "https://medicines.health.europa.eu/veterinary/en",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "The public face of the Union Product Database: every veterinary medicine authorised in the EU and EEA, by product and by substance.",
+      "group": "eu",
+      "holds": [
+        "veterinary medicines"
+      ],
+      "grain": "entry",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Medicines authorised for animals in the EU and EEA",
+      "formats": "Web search",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "eu-cap-beneficiaries",
+      "name": "CAP beneficiaries: national publication sites",
+      "custodian": "European Commission and member states",
+      "jurisdiction": "eu",
+      "located_in": null,
+      "domain": "policy",
+      "url": "https://agriculture.ec.europa.eu/common-agricultural-policy/financing-cap/beneficiaries_en",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Who received EU farm payments: name, municipality, measure and amount, published by each member state on its own site.",
+      "group": "eu",
+      "holds": [
+        "payments"
+      ],
+      "grain": "farm",
+      "updates": "By 31 May each year",
+      "cadence": "annual",
+      "covers": "Recipients of common agricultural policy payments in each member state",
+      "formats": "National websites",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "Names are withheld for payments of EUR 1,250 or less, and each year stays public for two years. The page names no single EU-wide database."
+    }
+  ]
+}

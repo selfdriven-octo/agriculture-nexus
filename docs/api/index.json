@@ -1,0 +1,142 @@
+{
+  "name": "agriculture.nexus",
+  "tagline": "A Nexus for Intelligent Agricultural Decisions",
+  "version": "1.0.0",
+  "checked": "2026-11-30",
+  "description": "Read-only JSON index of open data sources about agriculture. Static files; no key, no rate limit beyond GitHub Pages. It gives no farming advice.",
+  "editions": [
+    {
+      "id": "international",
+      "name": "International",
+      "count": 225,
+      "page": "https://agriculture.nexus/international/",
+      "sources": "https://agriculture.nexus/api/international/sources.json",
+      "apis": "https://agriculture.nexus/api/international/apis.json",
+      "standards": "https://agriculture.nexus/api/international/standards.json",
+      "groups": [
+        {
+          "id": "intl",
+          "name": "International bodies",
+          "url": "https://agriculture.nexus/api/international/groups/intl.json"
+        },
+        {
+          "id": "eu",
+          "name": "European Union",
+          "url": "https://agriculture.nexus/api/international/groups/eu.json"
+        },
+        {
+          "id": "europe",
+          "name": "European countries",
+          "url": "https://agriculture.nexus/api/international/groups/europe.json"
+        },
+        {
+          "id": "uk",
+          "name": "United Kingdom",
+          "url": "https://agriculture.nexus/api/international/groups/uk.json"
+        },
+        {
+          "id": "us",
+          "name": "United States",
+          "url": "https://agriculture.nexus/api/international/groups/us.json"
+        },
+        {
+          "id": "canada",
+          "name": "Canada",
+          "url": "https://agriculture.nexus/api/international/groups/canada.json"
+        },
+        {
+          "id": "oceania",
+          "name": "Oceania",
+          "url": "https://agriculture.nexus/api/international/groups/oceania.json"
+        },
+        {
+          "id": "asia",
+          "name": "Asia",
+          "url": "https://agriculture.nexus/api/international/groups/asia.json"
+        },
+        {
+          "id": "latam",
+          "name": "Latin America",
+          "url": "https://agriculture.nexus/api/international/groups/latam.json"
+        },
+        {
+          "id": "africa",
+          "name": "Africa",
+          "url": "https://agriculture.nexus/api/international/groups/africa.json"
+        },
+        {
+          "id": "cross",
+          "name": "Cross-border sources",
+          "url": "https://agriculture.nexus/api/international/groups/cross.json"
+        }
+      ],
+      "domains": [
+        {
+          "id": "production",
+          "name": "Crops, livestock & land use",
+          "url": "https://agriculture.nexus/api/international/domains/production.json"
+        },
+        {
+          "id": "conditions",
+          "name": "Weather, water & soil",
+          "url": "https://agriculture.nexus/api/international/domains/conditions.json"
+        },
+        {
+          "id": "markets",
+          "name": "Prices, trade & food security",
+          "url": "https://agriculture.nexus/api/international/domains/markets.json"
+        },
+        {
+          "id": "inputs",
+          "name": "Seeds, inputs & biosecurity",
+          "url": "https://agriculture.nexus/api/international/domains/inputs.json"
+        },
+        {
+          "id": "models",
+          "name": "Codes, vocabularies & schemas",
+          "url": "https://agriculture.nexus/api/international/domains/models.json"
+        },
+        {
+          "id": "policy",
+          "name": "Support, rules & research",
+          "url": "https://agriculture.nexus/api/international/domains/policy.json"
+        }
+      ]
+    }
+  ],
+  "record_fields": {
+    "id": "stable slug",
+    "name": "source name",
+    "custodian": "publisher responsible for the source",
+    "jurisdiction": "lower-case ISO 3166 code such as au, au-qld or gb-eng; eu; int for international bodies; multi for several countries",
+    "located_in": "parent country of a state or home nation, else null",
+    "domain": "one of the six domain ids",
+    "url": "publisher's own address",
+    "access": "API|Download|Repository|Search|Documents",
+    "standards": "interface and data standards the source uses, e.g. REST, SDMX, WMS, SKOS, ISO 11783; may be empty",
+    "key_required": "true if a key, login or registration is needed, false if not, null where the publisher does not say",
+    "checked": "ISO date the address was opened, null if it would not open",
+    "description": "one or two sentence summary",
+    "group": "intl|eu|europe|uk|us|canada|oceania|asia|latam|africa|cross",
+    "holds": "kinds of material from a fixed list, e.g. prices, parcels, soil, pesticides",
+    "grain": "aggregate|reference|mapped|site|entry|event|farm|catalogue: the unit of a record",
+    "updates": "how often the publisher updates it, in words",
+    "cadence": "monthly-or-faster|quarterly|twice-yearly|annual|irregular",
+    "covers": "what the source spans",
+    "formats": "file formats or interface",
+    "licence": "licence as the publisher states it, or a pointer to its terms",
+    "terms": "open|free|restricted: open licence, public domain or a plain statement that reuse is allowed; free of charge with rights reserved or no licence named; paid, members only or by agreement",
+    "status": "null if current and usable, else not-open|stale|ended|paused|ending|planned",
+    "note": "a caveat worth knowing, or null"
+  },
+  "related": [
+    "https://dsociety.io/",
+    "https://government.nexus/",
+    "https://housing.nexus/",
+    "https://standards.nexus/",
+    "https://legal.nexus/",
+    "https://engineering.nexus/",
+    "https://healthcare.nexus/",
+    "https://financial.nexus/"
+  ]
+}

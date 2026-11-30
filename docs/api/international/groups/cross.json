@@ -1,0 +1,1191 @@
+{
+  "name": "agriculture.nexus",
+  "edition": "International",
+  "version": "1.0.0",
+  "checked": "2026-11-30",
+  "group": {
+    "id": "cross",
+    "name": "Cross-border sources",
+    "includes": "CGIAR centres, research institutes, standards and industry bodies, and open projects that span countries."
+  },
+  "count": 37,
+  "sources": [
+    {
+      "id": "ifpri-mapspam",
+      "name": "SPAM crop production maps",
+      "custodian": "IFPRI",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "production",
+      "url": "https://www.mapspam.info/data/",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "Gridded estimates of where each crop is grown and how much it yields, made by spreading national and sub-national statistics over a map.",
+      "group": "cross",
+      "holds": [
+        "production",
+        "area",
+        "yield",
+        "crop maps"
+      ],
+      "grain": "mapped",
+      "updates": "By version; SPAM 2020 v2.2 was updated on 5 May 2026",
+      "cadence": "irregular",
+      "covers": "Global grids for more than 40 crops; reference year 2020",
+      "formats": "CSV, DBF, GeoTIFF",
+      "licence": "Terms of use on the site",
+      "terms": "free",
+      "status": null,
+      "note": "Earlier releases cover 2000, 2005, 2010 and sub-Saharan Africa in 2017."
+    },
+    {
+      "id": "fields-of-the-world",
+      "name": "Fields of The World",
+      "custodian": "Taylor Geospatial",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "production",
+      "url": "https://fieldsofthe.world/",
+      "access": [
+        "Download",
+        "Search"
+      ],
+      "standards": [
+        "GeoParquet"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "A global set of field boundaries predicted by machine learning from satellite imagery, with a labelled benchmark of 1.6 million parcels in 24 countries.",
+      "group": "cross",
+      "holds": [
+        "parcels"
+      ],
+      "grain": "site",
+      "updates": "By release",
+      "cadence": "irregular",
+      "covers": "3.17 billion field polygons across 241 countries and territories",
+      "formats": "Downloads on Source Cooperative, explorer, models",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "Co-developed with Microsoft's AI for Good Lab. The paper on the global set is a preprint."
+    },
+    {
+      "id": "yield-gap-atlas",
+      "name": "Yield Potential and Yield Gap Atlas",
+      "custodian": "University of Nebraska-Lincoln and Wageningen University",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "production",
+      "url": "https://yieldgap.com/",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "Estimates of what each cropping region could yield and how far farms fall short, with the weather and soil data behind them.",
+      "group": "cross",
+      "holds": [
+        "yield",
+        "weather",
+        "soil",
+        "water"
+      ],
+      "grain": "aggregate",
+      "updates": "By country study",
+      "cadence": "irregular",
+      "covers": "83 countries; staple and vegetable oil crops",
+      "formats": "Map, downloads",
+      "licence": "CC BY-NC-SA 4.0",
+      "terms": "free",
+      "status": null,
+      "note": "The atlas took this name in March 2026, continuing the Global Yield Gap Atlas of 2011 to 2025. yieldgap.org redirects here."
+    },
+    {
+      "id": "glad-cropland",
+      "name": "GLAD global cropland",
+      "custodian": "University of Maryland",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "production",
+      "url": "https://glad.umd.edu/dataset/croplands",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Maps of cropland extent built from Landsat, with net change between epochs.",
+      "group": "cross",
+      "holds": [
+        "crop maps",
+        "land cover"
+      ],
+      "grain": "mapped",
+      "updates": "Layers for 2003, 2007, 2011, 2015 and 2019",
+      "cadence": "irregular",
+      "covers": "Global at 30 m",
+      "formats": "GeoTIFF, Earth Engine collections",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "eurocrops",
+      "name": "EuroCrops",
+      "custodian": "Technical University of Munich",
+      "jurisdiction": "eu",
+      "located_in": null,
+      "domain": "production",
+      "url": "https://www.eurocrops.tum.de/",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "National parcel datasets from farmers' self-declared crops, combined and mapped to one crop classification.",
+      "group": "cross",
+      "holds": [
+        "parcels",
+        "crop maps"
+      ],
+      "grain": "site",
+      "updates": "By release",
+      "cadence": "irregular",
+      "covers": "EU countries that publish farmers' crop declarations",
+      "formats": "Vector files",
+      "licence": "CC BY 4.0",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "harveststat-africa",
+      "name": "HarvestStat Africa",
+      "custodian": "HarvestStat",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "production",
+      "url": "https://github.com/HarvestStat/HarvestStat-Africa",
+      "access": [
+        "Repository",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Harmonised crop area, production and yield below the national level, drawn from FEWS NET, FAO and national agencies.",
+      "group": "cross",
+      "holds": [
+        "production",
+        "area",
+        "yield"
+      ],
+      "grain": "aggregate",
+      "updates": "Release 1.2",
+      "cadence": "irregular",
+      "covers": "33 African countries, 18 at the first and 15 at the second administrative level",
+      "formats": "CSV, Parquet, GeoPackage, shapefile",
+      "licence": "MIT",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "owid-agriculture",
+      "name": "Our World in Data: agricultural production",
+      "custodian": "Our World in Data",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "production",
+      "url": "https://ourworldindata.org/agricultural-production",
+      "access": [
+        "Download",
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "111 charts on farmland, yields, fertiliser, farm size and crops, drawn from FAO, the World Bank and research datasets.",
+      "group": "cross",
+      "holds": [
+        "production",
+        "yield",
+        "land use",
+        "fertiliser"
+      ],
+      "grain": "aggregate",
+      "updates": "As sources update",
+      "cadence": "annual",
+      "covers": "World",
+      "formats": "Charts with data downloads",
+      "licence": "CC BY 4.0 for its own material",
+      "terms": "open",
+      "status": null,
+      "note": "Data from third parties keeps its original licence."
+    },
+    {
+      "id": "isric-soilgrids",
+      "name": "SoilGrids",
+      "custodian": "ISRIC World Soil Information",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "conditions",
+      "url": "https://www.isric.org/explore/soilgrids",
+      "access": [
+        "Download"
+      ],
+      "standards": [
+        "WMS",
+        "WCS"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Global maps of soil properties predicted by machine learning from soil profiles and environmental layers.",
+      "group": "cross",
+      "holds": [
+        "soil"
+      ],
+      "grain": "mapped",
+      "updates": "Latest release May 2020",
+      "cadence": "irregular",
+      "covers": "Global at 250 m, fourteen soil properties at six depths",
+      "formats": "WMS, WCS, WebDAV, Earth Engine",
+      "licence": "CC BY 4.0",
+      "terms": "open",
+      "status": null,
+      "note": "On the day ISRIC said the REST API was paused with no date for its return, and pointed to other ways of access."
+    },
+    {
+      "id": "isric-wosis",
+      "name": "WoSIS",
+      "custodian": "ISRIC World Soil Information",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "conditions",
+      "url": "https://www.isric.org/explore/wosis",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [
+        "WFS"
+      ],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "Standardised soil profile data from around the world: chemical and physical properties, classifications and horizons.",
+      "group": "cross",
+      "holds": [
+        "soil"
+      ],
+      "grain": "site",
+      "updates": "By snapshot",
+      "cadence": "irregular",
+      "covers": "More than 230,000 soil profiles from 174 countries by mid-2025",
+      "formats": "Dashboard, files",
+      "licence": "Set by each data provider",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "open-meteo",
+      "name": "Open-Meteo",
+      "custodian": "Open-Meteo",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "conditions",
+      "url": "https://open-meteo.com/",
+      "access": [
+        "API"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Weather forecasts and historical weather from national weather models through one API.",
+      "group": "cross",
+      "holds": [
+        "weather",
+        "forecasts",
+        "climate"
+      ],
+      "grain": "mapped",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Global",
+      "formats": "JSON",
+      "licence": "CC BY 4.0",
+      "terms": "open",
+      "status": null,
+      "note": "No key is needed. Non-commercial use is free up to 10,000 calls a day; commercial use is by subscription."
+    },
+    {
+      "id": "tamsat",
+      "name": "TAMSAT",
+      "custodian": "University of Reading",
+      "jurisdiction": "gb",
+      "located_in": null,
+      "domain": "conditions",
+      "url": "https://ourresearch.reading.ac.uk/tamsat/",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Satellite rainfall estimates and soil moisture estimates and forecasts for Africa.",
+      "group": "cross",
+      "holds": [
+        "weather",
+        "drought"
+      ],
+      "grain": "mapped",
+      "updates": "Daily",
+      "cadence": "monthly-or-faster",
+      "covers": "Africa; rainfall at about 4 km from 1983, soil moisture at 0.25 degree",
+      "formats": "Files",
+      "licence": "Creative Commons, variant not named on the page read",
+      "terms": "free",
+      "status": null,
+      "note": "tamsat.org.uk redirects to this address."
+    },
+    {
+      "id": "chirps",
+      "name": "CHIRPS",
+      "custodian": "Climate Hazards Center, UC Santa Barbara",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "conditions",
+      "url": "https://www.chc.ucsb.edu/data/chirps",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Rainfall estimates that blend satellite data with station records, built for drought monitoring where stations are few.",
+      "group": "cross",
+      "holds": [
+        "weather",
+        "drought"
+      ],
+      "grain": "mapped",
+      "updates": "Daily",
+      "cadence": "monthly-or-faster",
+      "covers": "50 degrees south to 50 degrees north at 0.05 degree, from 1981",
+      "formats": "Files over HTTPS",
+      "licence": "Public domain",
+      "terms": "open",
+      "status": null,
+      "note": "Version 2 stops being produced after December 2026; version 3 is available."
+    },
+    {
+      "id": "trase",
+      "name": "Trase",
+      "custodian": "Trase",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "markets",
+      "url": "https://trase.earth/",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Maps of who trades which commodity from which producing region, and how exposed each trader is to deforestation.",
+      "group": "cross",
+      "holds": [
+        "trade",
+        "deforestation"
+      ],
+      "grain": "aggregate",
+      "updates": "Not stated",
+      "cadence": "annual",
+      "covers": "Commodity supply chains such as soy, beef and palm oil from Brazil and Indonesia",
+      "formats": "Explorer, downloads",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "genesys",
+      "name": "Genesys",
+      "custodian": "Crop Trust",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "inputs",
+      "url": "https://www.genesys-pgr.org/",
+      "access": [
+        "API",
+        "Search"
+      ],
+      "standards": [
+        "MCPD",
+        "REST"
+      ],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "The global portal to plant material in genebanks: passport data for each accession, characterisation datasets and crop descriptor lists.",
+      "group": "cross",
+      "holds": [
+        "genetic resources"
+      ],
+      "grain": "entry",
+      "updates": "As genebanks send data",
+      "cadence": "monthly-or-faster",
+      "covers": "4,546,285 accessions held in genebanks worldwide, with 474 subsets and 577 datasets",
+      "formats": "Web search, API",
+      "licence": "Any lawful purpose with credit; no redistribution of the data",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "plantwiseplus-knowledge-bank",
+      "name": "PlantwisePlus Knowledge Bank",
+      "custodian": "CABI",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "inputs",
+      "url": "https://plantwiseplusknowledgebank.org/",
+      "access": [
+        "Search",
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Pest management decision guides, factsheets and pest distribution notes written for advisers and farmers.",
+      "group": "cross",
+      "holds": [
+        "pests",
+        "alerts"
+      ],
+      "grain": "catalogue",
+      "updates": "Monthly pest alerts",
+      "cadence": "monthly-or-faster",
+      "covers": "Crop pests and diseases, by country",
+      "formats": "Factsheets, decision guides",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "The page read on the day said little, so part of this description is from general knowledge."
+    },
+    {
+      "id": "herts-ppdb",
+      "name": "Pesticide Properties DataBase",
+      "custodian": "University of Hertfordshire",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "inputs",
+      "url": "https://sitem.herts.ac.uk/aeru/ppdb/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Chemical, environmental fate, human health and ecotoxicology data for pesticide substances.",
+      "group": "cross",
+      "holds": [
+        "pesticides"
+      ],
+      "grain": "entry",
+      "updates": "Not stated",
+      "cadence": "monthly-or-faster",
+      "covers": "Pesticide active substances, with adjuvants and biostimulants",
+      "formats": "Web pages",
+      "licence": "Licensing page on the site",
+      "terms": "free",
+      "status": null,
+      "note": "Free to read online. The site says unlicensed copies are not supported."
+    },
+    {
+      "id": "ifastat",
+      "name": "IFASTAT",
+      "custodian": "International Fertilizer Association",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "inputs",
+      "url": "https://www.ifastat.org/",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "The fertiliser industry's own statistics on supply, trade and use by country and product.",
+      "group": "cross",
+      "holds": [
+        "fertiliser",
+        "trade",
+        "production"
+      ],
+      "grain": "aggregate",
+      "updates": "Last updated 26 November 2026",
+      "cadence": "irregular",
+      "covers": "Fertiliser capacity, production and trade from 2000, consumption from 1961",
+      "formats": "Excel, charts",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "Membership unlocks further services."
+    },
+    {
+      "id": "crop-ontology",
+      "name": "Crop Ontology",
+      "custodian": "Alliance of Bioversity International and CIAT",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "models",
+      "url": "https://cropontology.org/",
+      "access": [
+        "API",
+        "Download"
+      ],
+      "standards": [
+        "REST",
+        "RDF",
+        "OBO"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Standard names for crop traits and the variables used to measure them, so that breeding trials can be compared.",
+      "group": "cross",
+      "holds": [
+        "ontology"
+      ],
+      "grain": "reference",
+      "updates": "Per crop",
+      "cadence": "irregular",
+      "covers": "40 ontologies, 39 of them trait dictionaries for single crops",
+      "formats": "RDF, API",
+      "licence": "CC BY 4.0",
+      "terms": "open",
+      "status": null,
+      "note": "Every crop ontology now carries a Zenodo DOI."
+    },
+    {
+      "id": "agroportal",
+      "name": "AgroPortal",
+      "custodian": "AgroPortal",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "models",
+      "url": "https://agroportal.lirmm.fr/",
+      "access": [
+        "API",
+        "Search"
+      ],
+      "standards": [
+        "REST",
+        "SPARQL"
+      ],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "A repository of ontologies and other semantic resources for agri-food, built on the OntoPortal software.",
+      "group": "cross",
+      "holds": [
+        "ontology",
+        "vocabulary"
+      ],
+      "grain": "catalogue",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Ontologies and vocabularies for agriculture, food and related fields",
+      "formats": "Web repository, API",
+      "licence": "Set per ontology",
+      "terms": "free",
+      "status": null,
+      "note": "The page read on the day said little, so part of this description is from general knowledge."
+    },
+    {
+      "id": "brapi",
+      "name": "BrAPI",
+      "custodian": "BrAPI community",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "models",
+      "url": "https://github.com/plantbreeding/BrAPI",
+      "access": [
+        "Repository",
+        "Documents"
+      ],
+      "standards": [
+        "BrAPI",
+        "REST",
+        "OpenAPI"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "The Breeding API: a shared specification for exchanging germplasm, trial, phenotype and genotype data between breeding systems.",
+      "group": "cross",
+      "holds": [
+        "schema"
+      ],
+      "grain": "reference",
+      "updates": "Version 2.1 is dated 1 July 2022",
+      "cadence": "irregular",
+      "covers": "Plant breeding databases",
+      "formats": "OpenAPI v3 specification",
+      "licence": "MIT",
+      "terms": "open",
+      "status": null,
+      "note": "brapi.org blocks automated readers, so this address is the project repository. Versions 1.0 to 1.3 are archived."
+    },
+    {
+      "id": "miappe",
+      "name": "MIAPPE",
+      "custodian": "MIAPPE community, hosted by EMBL-EBI",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "models",
+      "url": "https://www.miappe.org/",
+      "access": [
+        "Documents",
+        "Download"
+      ],
+      "standards": [
+        "MIAPPE"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "A minimum set of information for describing a plant phenotyping experiment, with a data model and mappings to ISA and BrAPI.",
+      "group": "cross",
+      "holds": [
+        "schema"
+      ],
+      "grain": "reference",
+      "updates": "By version",
+      "cadence": "irregular",
+      "covers": "Plant phenotyping experiments",
+      "formats": "Checklist, data model, field lists",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "dssat-icasa",
+      "name": "DSSAT and the ICASA data standards",
+      "custodian": "DSSAT Foundation",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "models",
+      "url": "https://dssat.net/",
+      "access": [
+        "Download"
+      ],
+      "standards": [
+        "ICASA"
+      ],
+      "key_required": true,
+      "checked": "2026-11-30",
+      "description": "A long-established suite of crop growth models, with the data standards used to describe field experiments to them.",
+      "group": "cross",
+      "holds": [
+        "model",
+        "schema"
+      ],
+      "grain": "reference",
+      "updates": "By version; 4.8.6 is dated July 2026",
+      "cadence": "irregular",
+      "covers": "Crop simulation models for more than 45 crops",
+      "formats": "Windows software",
+      "licence": "Free of charge on request",
+      "terms": "free",
+      "status": null,
+      "note": "A download is requested through a form."
+    },
+    {
+      "id": "aggateway-adapt",
+      "name": "ADAPT",
+      "custodian": "AgGateway",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "models",
+      "url": "https://adaptframework.org/",
+      "access": [
+        "Repository"
+      ],
+      "standards": [
+        "ADAPT"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "A common data model, with conversion plugins, for moving field operations data between machines and farm software of different makes.",
+      "group": "cross",
+      "holds": [
+        "schema",
+        "machine data"
+      ],
+      "grain": "reference",
+      "updates": "By release",
+      "cadence": "irregular",
+      "covers": "Farm machinery and farm management software",
+      "formats": "Code and standard on GitHub",
+      "licence": "Open source, free to use and modify",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "isobus-data-dictionary",
+      "name": "ISOBUS Data Dictionary",
+      "custodian": "VDMA",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "models",
+      "url": "https://www.isobus.net/isobus/",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [
+        "ISO 11783"
+      ],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "The live data dictionary of the tractor-implement standard: process data identifiers, parameter groups, manufacturer codes and device classes.",
+      "group": "cross",
+      "holds": [
+        "classification",
+        "machine data"
+      ],
+      "grain": "reference",
+      "updates": "Versioned; the version on the day was 2026101901",
+      "cadence": "monthly-or-faster",
+      "covers": "The tractor-implement network standard",
+      "formats": "PDF, TXT, ZIP, XLSX, CSV",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "aef-isobus-database",
+      "name": "AEF ISOBUS Database",
+      "custodian": "Agricultural Industry Electronics Foundation",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "models",
+      "url": "https://www.aef-isobus-database.org/",
+      "access": [
+        "Search"
+      ],
+      "standards": [
+        "ISO 11783"
+      ],
+      "key_required": true,
+      "checked": "2026-11-30",
+      "description": "Which tractor, terminal and implement combinations are certified to work together.",
+      "group": "cross",
+      "holds": [
+        "certification",
+        "machine data"
+      ],
+      "grain": "entry",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Certified tractors, terminals and implements",
+      "formats": "Web application",
+      "licence": "Login only",
+      "terms": "restricted",
+      "status": "not-open",
+      "note": "Dealers get credentials from a contract partner and manufacturers from their own administrator."
+    },
+    {
+      "id": "icar-animal-data-exchange",
+      "name": "ICAR Animal Data Exchange",
+      "custodian": "ICAR",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "models",
+      "url": "https://github.com/adewg/ICAR",
+      "access": [
+        "Repository"
+      ],
+      "standards": [
+        "JSON Schema",
+        "OpenAPI"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "A JSON standard for exchanging animal data between farm equipment, herd software and recording organisations.",
+      "group": "cross",
+      "holds": [
+        "schema"
+      ],
+      "grain": "reference",
+      "updates": "By release; version 1.5 on the day",
+      "cadence": "irregular",
+      "covers": "Livestock recording: animals, milking, weights, health, movements",
+      "formats": "JSON Schema 2020-12, OpenAPI 3.1",
+      "licence": "Apache 2.0",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "fiboa",
+      "name": "fiboa",
+      "custodian": "fiboa project",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "models",
+      "url": "https://fiboa.org/",
+      "access": [
+        "Repository",
+        "Documents"
+      ],
+      "standards": [
+        "GeoParquet",
+        "GeoJSON"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Field Boundaries for Agriculture: a schema and tools that make field boundary datasets from different sources line up.",
+      "group": "cross",
+      "holds": [
+        "schema",
+        "parcels"
+      ],
+      "grain": "reference",
+      "updates": "By release",
+      "cadence": "irregular",
+      "covers": "Field boundary data",
+      "formats": "Specification, tools",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "Backed by Taylor Geospatial Engine."
+    },
+    {
+      "id": "irac-mode-of-action",
+      "name": "IRAC Mode of Action Classification",
+      "custodian": "IRAC",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "models",
+      "url": "https://irac-online.org/mode-of-action/",
+      "access": [
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "The grouping of insecticides by how they act, which resistance management rotates between.",
+      "group": "cross",
+      "holds": [
+        "classification",
+        "pesticides"
+      ],
+      "grain": "reference",
+      "updates": "By version; the page was modified on 16 September 2026",
+      "cadence": "irregular",
+      "covers": "Insecticides and nematicides",
+      "formats": "Scheme document, posters, app",
+      "licence": "All rights reserved",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "deere-operations-center-api",
+      "name": "John Deere Operations Center APIs",
+      "custodian": "Deere & Company",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "models",
+      "url": "https://developer.deere.com/",
+      "access": [
+        "API"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": true,
+      "checked": "2026-11-30",
+      "description": "Field boundaries, machine records and operations data from one manufacturer's farm platform, reachable by approved applications when the farmer agrees.",
+      "group": "cross",
+      "holds": [
+        "machine data",
+        "parcels",
+        "yield"
+      ],
+      "grain": "farm",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Farms that use John Deere equipment",
+      "formats": "API",
+      "licence": "Developer agreement",
+      "terms": "restricted",
+      "status": "not-open",
+      "note": "Listed as an example of data held by machinery makers. The page read on the day said little, so part of this description is from general knowledge."
+    },
+    {
+      "id": "cab-thesaurus",
+      "name": "CAB Thesaurus",
+      "custodian": "CABI",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "models",
+      "url": "https://www.cabi.org/cabithesaurus/",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [
+        "SKOS"
+      ],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "A controlled vocabulary for agriculture and the applied life sciences.",
+      "group": "cross",
+      "holds": [
+        "vocabulary"
+      ],
+      "grain": "reference",
+      "updates": "The current version dates from June 2022",
+      "cadence": "irregular",
+      "covers": "Agriculture and the applied life sciences; more than 3.1 million terms",
+      "formats": "Web search; sample files as text, XML and SKOS",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "Only sample data can be downloaded. CABI asks users to write for more."
+    },
+    {
+      "id": "cgiar-asti",
+      "name": "ASTI",
+      "custodian": "CGIAR and IFPRI",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "policy",
+      "url": "https://www.asti.cgiar.org/data",
+      "access": [
+        "Download",
+        "Search"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "What countries spend on public agricultural research and how many researchers they employ.",
+      "group": "cross",
+      "holds": [
+        "research data",
+        "support estimates"
+      ],
+      "grain": "aggregate",
+      "updates": "Not stated",
+      "cadence": "irregular",
+      "covers": "National agricultural research systems, by country and region",
+      "formats": "Charts, maps, data sheets",
+      "licence": "Copyright ASTI 2023",
+      "terms": "free",
+      "status": null,
+      "note": "The newest copyright date on the page was 2023."
+    },
+    {
+      "id": "cgiar-gardian",
+      "name": "GARDIAN",
+      "custodian": "CGIAR",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "policy",
+      "url": "https://gardian.cgiar.org/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "A search engine over the research data and publications of the CGIAR centres.",
+      "group": "cross",
+      "holds": [
+        "research data",
+        "publications"
+      ],
+      "grain": "catalogue",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Datasets and publications from CGIAR centres",
+      "formats": "Web search",
+      "licence": "Set per record",
+      "terms": "free",
+      "status": null,
+      "note": "The page is a script-only application, so this description draws on general knowledge."
+    },
+    {
+      "id": "cimmyt-research-data",
+      "name": "CIMMYT Research Data",
+      "custodian": "CIMMYT",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "policy",
+      "url": "https://data.cimmyt.org/",
+      "access": [
+        "Download",
+        "Search"
+      ],
+      "standards": [
+        "Dataverse"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "CIMMYT's research data repository: maize and wheat breeding data, trial datasets and software.",
+      "group": "cross",
+      "holds": [
+        "research data",
+        "trials",
+        "genetic resources"
+      ],
+      "grain": "catalogue",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Maize and wheat research worldwide; 718 datasets and software items",
+      "formats": "Dataverse repository",
+      "licence": "Set per dataset",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "globalgap-certificates",
+      "name": "GLOBALG.A.P. certificate search",
+      "custodian": "GLOBALG.A.P.",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "policy",
+      "url": "https://database.globalgap.org/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": null,
+      "description": "A lookup that checks one producer's farm assurance certificate at a time.",
+      "group": "cross",
+      "holds": [
+        "certification"
+      ],
+      "grain": "entry",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Producers certified to GLOBALG.A.P. standards",
+      "formats": "Web lookup",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "The address redirects to a portal on another host, which was not read. The address would not open to a reader on the day; the description is from general knowledge."
+    },
+    {
+      "id": "ag-data-transparent",
+      "name": "Ag Data Transparent",
+      "custodian": "Ag Data Transparent",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "policy",
+      "url": "https://www.agdatatransparent.com/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "A register of farm technology companies whose data contracts have been checked against eleven questions on ownership, use, portability and security.",
+      "group": "cross",
+      "holds": [
+        "certification",
+        "machine data"
+      ],
+      "grain": "entry",
+      "updates": "As companies are certified",
+      "cadence": "irregular",
+      "covers": "Farm technology providers, mostly in North America",
+      "formats": "Company evaluations on the web",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "The home page listed 27 certified companies on the day."
+    },
+    {
+      "id": "global-nature-watch",
+      "name": "Global Nature Watch",
+      "custodian": "World Resources Institute",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "policy",
+      "url": "https://globalnaturewatch.org/",
+      "access": [
+        "Search",
+        "Download",
+        "API"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "Forest and nature monitoring from satellites: tree cover loss and alerts, used to check whether farm commodities come from cleared land.",
+      "group": "cross",
+      "holds": [
+        "deforestation",
+        "land cover"
+      ],
+      "grain": "mapped",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Global",
+      "formats": "Map, applications",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "Global Forest Watch now carries this name, and its address redirects here. The page read on the day said little, so part of this description is from general knowledge."
+    },
+    {
+      "id": "farmsubsidy",
+      "name": "FarmSubsidy.org",
+      "custodian": "FragDenStaat",
+      "jurisdiction": "eu",
+      "located_in": null,
+      "domain": "policy",
+      "url": "https://farmsubsidy.org/",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": true,
+      "checked": "2026-11-30",
+      "description": "EU farm payment data gathered from each country's publication site into one searchable place.",
+      "group": "cross",
+      "holds": [
+        "payments"
+      ],
+      "grain": "farm",
+      "updates": "Regular",
+      "cadence": "annual",
+      "covers": "Recipients of EU farm payments in the 27 member states and the UK",
+      "formats": "Web search, raw data",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "The full dataset needs a login, and the site says legal limits restrict detailed payment data."
+    }
+  ]
+}

@@ -1,0 +1,520 @@
+{
+  "name": "agriculture.nexus",
+  "edition": "International",
+  "version": "1.0.0",
+  "checked": "2026-11-30",
+  "group": {
+    "id": "africa",
+    "name": "Africa",
+    "includes": "South Africa, Kenya, Rwanda, Tanzania and Ghana, with regional bodies and projects."
+  },
+  "count": 16,
+  "sources": [
+    {
+      "id": "ke-kilimostat",
+      "name": "KilimoSTAT",
+      "custodian": "Kenya, Ministry of Agriculture and Livestock Development",
+      "jurisdiction": "ke",
+      "located_in": null,
+      "domain": "production",
+      "url": "https://statistics.kilimo.go.ke/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "Kenya's agricultural statistics portal: crops, livestock, fisheries, climate and food and nutrition.",
+      "group": "africa",
+      "holds": [
+        "production",
+        "livestock",
+        "food security"
+      ],
+      "grain": "aggregate",
+      "updates": "Not stated",
+      "cadence": "irregular",
+      "covers": "Kenya",
+      "formats": "Dashboards, datasets",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "rw-seasonal-agricultural-survey",
+      "name": "Seasonal Agricultural Survey",
+      "custodian": "National Institute of Statistics of Rwanda",
+      "jurisdiction": "rw",
+      "located_in": null,
+      "domain": "production",
+      "url": "https://www.statistics.gov.rw/",
+      "access": [
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Rwanda's survey of area, yield, production and farming practices for each of its three seasons.",
+      "group": "africa",
+      "holds": [
+        "production",
+        "area",
+        "yield",
+        "irrigation"
+      ],
+      "grain": "aggregate",
+      "updates": "Each season, with an annual report",
+      "cadence": "annual",
+      "covers": "Rwanda",
+      "formats": "Reports",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "The 2025 annual report was on the home page on the day."
+    },
+    {
+      "id": "tz-annual-agriculture-survey",
+      "name": "Annual Agriculture Sample Survey",
+      "custodian": "Tanzania National Bureau of Statistics",
+      "jurisdiction": "tz",
+      "located_in": null,
+      "domain": "production",
+      "url": "https://www.nbs.go.tz/",
+      "access": [
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Tanzania's yearly survey of crops and livestock.",
+      "group": "africa",
+      "holds": [
+        "production",
+        "area",
+        "livestock"
+      ],
+      "grain": "aggregate",
+      "updates": "Annual",
+      "cadence": "annual",
+      "covers": "Tanzania",
+      "formats": "Reports; microdata on a separate portal",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "On the day the latest release was a module of the 2023/24 survey."
+    },
+    {
+      "id": "gh-srid",
+      "name": "SRID",
+      "custodian": "Ghana, Ministry of Food and Agriculture",
+      "jurisdiction": "gh",
+      "located_in": null,
+      "domain": "production",
+      "url": "https://srid.mofa.gov.gh/",
+      "access": [
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Crop production estimates, market prices in selected markets, grain stock bulletins and the yearly facts and figures.",
+      "group": "africa",
+      "holds": [
+        "production",
+        "area",
+        "yield",
+        "prices",
+        "stocks"
+      ],
+      "grain": "aggregate",
+      "updates": "Not stated",
+      "cadence": "annual",
+      "covers": "Ghana",
+      "formats": "PDF",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "rw-nisr-microdata",
+      "name": "NISR microdata catalogue",
+      "custodian": "National Institute of Statistics of Rwanda",
+      "jurisdiction": "rw",
+      "located_in": null,
+      "domain": "production",
+      "url": "https://microdata.statistics.gov.rw/index.php/catalog",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [
+        "DDI"
+      ],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "76 surveys with their documentation, among them the Agriculture Household Survey 2024 and food security surveys.",
+      "group": "africa",
+      "holds": [
+        "census",
+        "farm accounts",
+        "food security"
+      ],
+      "grain": "farm",
+      "updates": "As surveys are released",
+      "cadence": "irregular",
+      "covers": "Rwanda",
+      "formats": "Survey files with documentation",
+      "licence": "Set per survey: public use or licensed",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "aagwa",
+      "name": "Africa Agriculture Watch",
+      "custodian": "AKADEMIYA2063",
+      "jurisdiction": "multi",
+      "located_in": null,
+      "domain": "production",
+      "url": "https://www.aagwa.org/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "Crop production forecasts made from satellite data and machine learning, with predictions for 2026.",
+      "group": "africa",
+      "holds": [
+        "forecasts",
+        "yield",
+        "production"
+      ],
+      "grain": "aggregate",
+      "updates": "Each season",
+      "cadence": "irregular",
+      "covers": "47 African countries, 11 crops",
+      "formats": "Web maps",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "A login form is shown. Whether the data can be downloaded is not stated."
+    },
+    {
+      "id": "ke-kaop",
+      "name": "Kenya Agricultural Observatory Platform",
+      "custodian": "KALRO",
+      "jurisdiction": "ke",
+      "located_in": null,
+      "domain": "conditions",
+      "url": "https://www.kaop.co.ke/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "Current and historical weather records and short-term forecasts for Kenyan farming areas.",
+      "group": "africa",
+      "holds": [
+        "weather",
+        "forecasts"
+      ],
+      "grain": "site",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Kenya",
+      "formats": "Web platform",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "The page read on the day said little, so part of this description is from general knowledge."
+    },
+    {
+      "id": "isdasoil",
+      "name": "iSDAsoil",
+      "custodian": "iSDA",
+      "jurisdiction": "multi",
+      "located_in": null,
+      "domain": "conditions",
+      "url": "https://www.isda-africa.com/isdasoil/",
+      "access": [
+        "API",
+        "Download"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "More than 20 soil properties predicted for every 30 m of Africa from over 130,000 soil samples.",
+      "group": "africa",
+      "holds": [
+        "soil"
+      ],
+      "grain": "mapped",
+      "updates": "By version",
+      "cadence": "irregular",
+      "covers": "The whole of Africa at 30 m",
+      "formats": "API, open data on AWS, map",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "digital-earth-africa",
+      "name": "Digital Earth Africa",
+      "custodian": "Digital Earth Africa",
+      "jurisdiction": "multi",
+      "located_in": null,
+      "domain": "conditions",
+      "url": "https://www.digitalearthafrica.org/",
+      "access": [
+        "API",
+        "Download",
+        "Search"
+      ],
+      "standards": [
+        "WMS",
+        "WCS"
+      ],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "Analysis-ready Landsat and Sentinel data for Africa with continental products such as cropland extent and water bodies.",
+      "group": "africa",
+      "holds": [
+        "satellite imagery",
+        "crop maps",
+        "water"
+      ],
+      "grain": "mapped",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Africa",
+      "formats": "Map, sandbox, notebooks, web services",
+      "licence": "All rights reserved",
+      "terms": "free",
+      "status": null,
+      "note": "Described on the site as a programme of icipe. Its provisional 10 m cropland extent map, for 2019, carries CC BY 4.0."
+    },
+    {
+      "id": "afsis-soil-chemistry",
+      "name": "AfSIS soil chemistry",
+      "custodian": "Africa Soil Information Service",
+      "jurisdiction": "multi",
+      "located_in": null,
+      "domain": "conditions",
+      "url": "https://registry.opendata.aws/afsis/",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Infrared spectra and matching laboratory measurements for georeferenced soil samples.",
+      "group": "africa",
+      "holds": [
+        "soil"
+      ],
+      "grain": "site",
+      "updates": "Collected from 2009 to 2013",
+      "cadence": "irregular",
+      "covers": "19 countries south of the Sahara",
+      "formats": "CSV, OPUS",
+      "licence": "ODbL v1.0",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "icpac-hazards-watch",
+      "name": "East Africa Hazards Watch",
+      "custodian": "ICPAC",
+      "jurisdiction": "multi",
+      "located_in": null,
+      "domain": "conditions",
+      "url": "https://eahazardswatch.icpac.net/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "A map of drought, heavy rain, floods, cyclones, desert locust and crop failure in East Africa, with forecast and exposure layers.",
+      "group": "africa",
+      "holds": [
+        "drought",
+        "weather",
+        "pests",
+        "alerts"
+      ],
+      "grain": "mapped",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "East Africa",
+      "formats": "Map viewer",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "The publisher is not named on the page. It is taken from the address and the linked sites of the IGAD climate centre."
+    },
+    {
+      "id": "za-sagis",
+      "name": "SAGIS",
+      "custodian": "South African Grain Information Service",
+      "jurisdiction": "za",
+      "located_in": null,
+      "domain": "markets",
+      "url": "https://www.sagis.org.za/",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Producer deliveries, imports and exports, monthly balances, parity prices and import tariffs for South African grains and oilseeds.",
+      "group": "africa",
+      "holds": [
+        "stocks",
+        "trade",
+        "prices"
+      ],
+      "grain": "aggregate",
+      "updates": "Weekly and monthly",
+      "cadence": "monthly-or-faster",
+      "covers": "Grains and oilseeds in South Africa",
+      "formats": "Web tables",
+      "licence": "May be reproduced with the source acknowledged",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "ratin",
+      "name": "RATIN",
+      "custodian": "Eastern Africa Grain Council",
+      "jurisdiction": "multi",
+      "located_in": null,
+      "domain": "markets",
+      "url": "https://ratin.net/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "Grain prices and cross-border trade volumes for eastern African markets.",
+      "group": "africa",
+      "holds": [
+        "prices",
+        "trade"
+      ],
+      "grain": "aggregate",
+      "updates": "Daily",
+      "cadence": "monthly-or-faster",
+      "covers": "Grain markets in eastern Africa",
+      "formats": "Web tables",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "The page is a script-only application, so this description draws on general knowledge."
+    },
+    {
+      "id": "africafertilizer",
+      "name": "AfricaFertilizer",
+      "custodian": "IFDC and partners",
+      "jurisdiction": "multi",
+      "located_in": null,
+      "domain": "inputs",
+      "url": "https://africafertilizer.org/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "Fertiliser production, trade, use and prices from port to farm across Africa, with a directory of plants.",
+      "group": "africa",
+      "holds": [
+        "fertiliser",
+        "prices",
+        "trade"
+      ],
+      "grain": "aggregate",
+      "updates": "Not stated",
+      "cadence": "monthly-or-faster",
+      "covers": "Countries across Africa",
+      "formats": "Dashboards, directories",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "The page read on the day said little, so part of this description is from general knowledge."
+    },
+    {
+      "id": "tasai",
+      "name": "The African Seed Access Index",
+      "custodian": "TASAI",
+      "jurisdiction": "multi",
+      "located_in": null,
+      "domain": "inputs",
+      "url": "https://www.tasai.org/",
+      "access": [
+        "Search",
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Country studies that score how well the formal seed sector serves smallholders, with a dashboard by country and year.",
+      "group": "africa",
+      "holds": [
+        "varieties"
+      ],
+      "grain": "aggregate",
+      "updates": "Every two years by country",
+      "cadence": "irregular",
+      "covers": "Seed sectors of African countries",
+      "formats": "Country reports, dashboard",
+      "licence": "All rights reserved",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "resakss",
+      "name": "ReSAKSS",
+      "custodian": "AKADEMIYA2063",
+      "jurisdiction": "multi",
+      "located_in": null,
+      "domain": "policy",
+      "url": "https://www.resakss.org/",
+      "access": [
+        "Search",
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Indicators that track Africa's shared agricultural development commitments, with material from the biennial reviews.",
+      "group": "africa",
+      "holds": [
+        "support estimates",
+        "production",
+        "food security"
+      ],
+      "grain": "aggregate",
+      "updates": "With each review cycle",
+      "cadence": "irregular",
+      "covers": "African Union member states",
+      "formats": "Maps, PDF",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": null
+    }
+  ]
+}

@@ -1,0 +1,2209 @@
+{
+  "name": "agriculture.nexus",
+  "edition": "International",
+  "version": "1.0.0",
+  "checked": "2026-11-30",
+  "domain": {
+    "id": "production",
+    "title": "Crops, livestock & land use",
+    "question": "What is grown and raised, and where"
+  },
+  "count": 67,
+  "sources": [
+    {
+      "id": "faostat",
+      "name": "FAOSTAT",
+      "custodian": "FAO",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "production",
+      "url": "https://www.fao.org/faostat/en/#data",
+      "access": [
+        "API",
+        "Download",
+        "Search"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "The reference set of national food and agriculture statistics: crop and livestock production, trade, producer prices, land use, inputs and emissions, country by country.",
+      "group": "intl",
+      "holds": [
+        "production",
+        "area",
+        "yield",
+        "livestock",
+        "trade",
+        "prices",
+        "land use",
+        "fertiliser",
+        "pesticides",
+        "emissions"
+      ],
+      "grain": "aggregate",
+      "updates": "Each domain on its own schedule, most once a year",
+      "cadence": "annual",
+      "covers": "More than 245 countries and territories, 1961 to the latest year",
+      "formats": "CSV, bulk ZIP files, web tables",
+      "licence": "CC BY 4.0",
+      "terms": "open",
+      "status": null,
+      "note": "FAO's database terms, last modified 23 November 2026, apply CC BY 4.0 to its corporate statistical databases and bar use to promote a company or product. FAO opened an API developer portal on 13 April 2026; its link led to a sign-in page. The page is a script-only application, so this description draws on general knowledge."
+    },
+    {
+      "id": "fao-microdata",
+      "name": "Food and Agriculture Microdata Catalogue",
+      "custodian": "FAO",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "production",
+      "url": "https://microdata.fao.org/index.php/catalog",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [
+        "DDI"
+      ],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "A catalogue of survey and census microdata on farms and households. Some files are public, some are licensed and some sit in outside repositories.",
+      "group": "intl",
+      "holds": [
+        "census",
+        "farm accounts",
+        "food security"
+      ],
+      "grain": "farm",
+      "updates": "As studies are added",
+      "cadence": "irregular",
+      "covers": "1,765 studies: agricultural censuses and surveys, food security and nutrition surveys",
+      "formats": "Survey files and documentation",
+      "licence": "Set per study",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "geoglam-crop-monitor",
+      "name": "GEOGLAM Crop Monitor",
+      "custodian": "GEOGLAM",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "production",
+      "url": "https://www.cropmonitor.org/",
+      "access": [
+        "Search",
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Monthly assessments of crop conditions built from satellite indicators and national reports, with crop calendars and cropland masks.",
+      "group": "intl",
+      "holds": [
+        "forecasts",
+        "crop maps",
+        "weather"
+      ],
+      "grain": "aggregate",
+      "updates": "Monthly",
+      "cadence": "monthly-or-faster",
+      "covers": "Crop conditions in the main producing and food-insecure countries",
+      "formats": "Bulletins, dashboards, map tools",
+      "licence": "All rights reserved",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "wb-lsms-isa",
+      "name": "LSMS Integrated Surveys on Agriculture",
+      "custodian": "World Bank",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "production",
+      "url": "https://www.worldbank.org/en/programs/lsms/initiatives/lsms-ISA",
+      "access": [
+        "Download"
+      ],
+      "standards": [
+        "DDI"
+      ],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "Panel household surveys that follow the same farms and families over time, with plot-level detail on crops, inputs, livestock and income.",
+      "group": "intl",
+      "holds": [
+        "farm accounts",
+        "census",
+        "food security"
+      ],
+      "grain": "farm",
+      "updates": "Within a year of each survey wave",
+      "cadence": "irregular",
+      "covers": "Burkina Faso, Ethiopia, Malawi, Mali, Niger, Nigeria, Tanzania and Uganda",
+      "formats": "Survey files through the Microdata Catalog",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "esa-worldcereal",
+      "name": "WorldCereal",
+      "custodian": "European Space Agency",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "production",
+      "url": "https://esa-worldcereal.org/en",
+      "access": [
+        "Download",
+        "Search"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "Global maps of temporary crops, crop types and irrigation at field scale, with a reference module of more than 100 ground-truth datasets.",
+      "group": "intl",
+      "holds": [
+        "crop maps",
+        "satellite imagery"
+      ],
+      "grain": "mapped",
+      "updates": "By product release",
+      "cadence": "irregular",
+      "covers": "Global, at 10 m",
+      "formats": "Maps, reference data, cloud processing system",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "Run for ESA by a consortium led by VITO."
+    },
+    {
+      "id": "fao-census-of-agriculture",
+      "name": "World Programme for the Census of Agriculture",
+      "custodian": "FAO",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "production",
+      "url": "https://www.fao.org/world-census-agriculture/en/",
+      "access": [
+        "Documents",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "Country census reports, questionnaires and comparable results on holdings, tenure, land use, irrigation, livestock and labour.",
+      "group": "intl",
+      "holds": [
+        "census",
+        "land use",
+        "livestock",
+        "irrigation"
+      ],
+      "grain": "aggregate",
+      "updates": "Ten-year rounds; the 2030 round runs from 2026 to 2035",
+      "cadence": "irregular",
+      "covers": "Countries that take an agricultural census",
+      "formats": "Reports; a census domain in FAOSTAT",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "fao-gridded-livestock",
+      "name": "Gridded Livestock of the World",
+      "custodian": "FAO",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "production",
+      "url": "https://www.fao.org/livestock-systems/global-distributions/en/",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "Modelled maps of where the main livestock species are kept, and how many.",
+      "group": "intl",
+      "holds": [
+        "livestock"
+      ],
+      "grain": "mapped",
+      "updates": "The fourth version came out in 2024, matched to FAOSTAT figures for 2020",
+      "cadence": "irregular",
+      "covers": "Global",
+      "formats": "Raster",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "eurostat-agriculture",
+      "name": "Eurostat agriculture statistics",
+      "custodian": "Eurostat",
+      "jurisdiction": "eu",
+      "located_in": null,
+      "domain": "production",
+      "url": "https://ec.europa.eu/eurostat/web/agriculture/database",
+      "access": [
+        "API",
+        "Download",
+        "Search"
+      ],
+      "standards": [
+        "SDMX",
+        "REST"
+      ],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "Harmonised EU statistics on crops, livestock, farm structure, agricultural prices and the economic accounts for agriculture.",
+      "group": "eu",
+      "holds": [
+        "production",
+        "area",
+        "livestock",
+        "prices",
+        "census",
+        "farm accounts"
+      ],
+      "grain": "aggregate",
+      "updates": "By dataset, from monthly to every few years",
+      "cadence": "annual",
+      "covers": "EU member states and neighbours, by country and region",
+      "formats": "Data browser, TSV, SDMX, JSON",
+      "licence": "Free reuse with the source named, under Eurostat's notice",
+      "terms": "open",
+      "status": null,
+      "note": "The page read on the day said little, so part of this description is from general knowledge."
+    },
+    {
+      "id": "eu-fsdn",
+      "name": "Farm Sustainability Data Network",
+      "custodian": "European Commission, DG AGRI",
+      "jurisdiction": "eu",
+      "located_in": null,
+      "domain": "production",
+      "url": "https://agriculture.ec.europa.eu/data-and-analysis/farm-structures-and-economics/fsdn_en",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "The EU farm survey, formerly the Farm Accountancy Data Network: income, costs, yields and subsidies, with environmental and social measures added from 2025.",
+      "group": "eu",
+      "holds": [
+        "farm accounts",
+        "payments"
+      ],
+      "grain": "aggregate",
+      "updates": "Annual",
+      "cadence": "annual",
+      "covers": "About 75,000 farms sampled across the EU",
+      "formats": "Aggregates on the Agri-food Data Portal",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "Only aggregates are public. Researchers can ask for farm-level data, and farmers can opt out. Set up by Regulation (EU) 2024/2499."
+    },
+    {
+      "id": "eurostat-lucas",
+      "name": "LUCAS land use and cover survey",
+      "custodian": "Eurostat",
+      "jurisdiction": "eu",
+      "located_in": null,
+      "domain": "production",
+      "url": "https://ec.europa.eu/eurostat/web/lucas",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "Field observations of land cover and land use at sample points, with photographs in four directions and a soil module.",
+      "group": "eu",
+      "holds": [
+        "land use",
+        "land cover",
+        "soil"
+      ],
+      "grain": "site",
+      "updates": "Surveys in 2006, 2009, 2012, 2015, 2018 and 2022",
+      "cadence": "irregular",
+      "covers": "More than 270,000 points across the EU",
+      "formats": "Point records, photographs",
+      "licence": "Free reuse with the source named, under Eurostat's notice",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "eu-farm-parcels-hvd",
+      "name": "Farm parcel data as EU high-value datasets",
+      "custodian": "Publications Office of the EU, with member state paying agencies",
+      "jurisdiction": "eu",
+      "located_in": null,
+      "domain": "production",
+      "url": "https://data.europa.eu/",
+      "access": [
+        "API",
+        "Search"
+      ],
+      "standards": [
+        "SPARQL",
+        "INSPIRE"
+      ],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "The EU open data portal, with a search for high-value datasets. The parcel layers that member states keep to run farm payments are meant to be found through it.",
+      "group": "eu",
+      "holds": [
+        "parcels",
+        "crop maps"
+      ],
+      "grain": "catalogue",
+      "updates": "By member state, most once a year",
+      "cadence": "annual",
+      "covers": "EU member states, unevenly",
+      "formats": "Catalogue with SPARQL and API; the data stays on national services",
+      "licence": "Set by each member state",
+      "terms": "free",
+      "status": null,
+      "note": "EU rules required open access to anonymised parcel data by June 2024. In April 2023 the Commission counted 16 states sharing reference parcels and 11 sharing farmers' declared parcels. The INSPIRE Geoportal address redirected here on the day."
+    },
+    {
+      "id": "fr-rpg",
+      "name": "Registre parcellaire graphique",
+      "custodian": "IGN and ASP",
+      "jurisdiction": "fr",
+      "located_in": null,
+      "domain": "production",
+      "url": "https://cartes.gouv.fr/rechercher-une-donnee/dataset/IGNF_RPG",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "The outline of every declared farm parcel in France and what was grown on it, drawn from farmers' aid declarations.",
+      "group": "europe",
+      "holds": [
+        "parcels",
+        "crop maps"
+      ],
+      "grain": "site",
+      "updates": "Annual",
+      "cadence": "annual",
+      "covers": "Farm parcels declared for aid in France, with the main crop group",
+      "formats": "Vector files",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "The former geoservices address now redirects to cartes.gouv.fr. General knowledge says the data carries France's Licence Ouverte. The page is a script-only application, so this description draws on general knowledge."
+    },
+    {
+      "id": "fr-agreste",
+      "name": "Agreste",
+      "custodian": "French Ministry of Agriculture, statistics service",
+      "jurisdiction": "fr",
+      "located_in": null,
+      "domain": "production",
+      "url": "https://agreste.agriculture.gouv.fr/agreste-web/",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "French agricultural statistics: short-term series, the yearly farm statistics, farm accounts and the 2020 census.",
+      "group": "europe",
+      "holds": [
+        "production",
+        "area",
+        "livestock",
+        "census",
+        "farm accounts",
+        "prices"
+      ],
+      "grain": "aggregate",
+      "updates": "Continuous; latest release 27 November 2026",
+      "cadence": "monthly-or-faster",
+      "covers": "France, by region and department",
+      "formats": "Interactive tables, long series, maps",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "de-genesis",
+      "name": "GENESIS-Online",
+      "custodian": "Destatis",
+      "jurisdiction": "de",
+      "located_in": null,
+      "domain": "production",
+      "url": "https://www-genesis.destatis.de/datenbank/online",
+      "access": [
+        "API",
+        "Download",
+        "Search"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": null,
+      "checked": null,
+      "description": "Germany's official statistics database, with the agricultural census and the crop and livestock statistics.",
+      "group": "europe",
+      "holds": [
+        "production",
+        "area",
+        "livestock",
+        "census"
+      ],
+      "grain": "aggregate",
+      "updates": "By statistic",
+      "cadence": "annual",
+      "covers": "Germany, by state",
+      "formats": "Tables, API",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "The address would not open to a reader on the day; the description is from general knowledge."
+    },
+    {
+      "id": "nl-brp",
+      "name": "Basisregistratie Gewaspercelen",
+      "custodian": "RVO, served by PDOK",
+      "jurisdiction": "nl",
+      "located_in": null,
+      "domain": "production",
+      "url": "https://www.pdok.nl/introductie/-/article/basisregistratie-gewaspercelen-brp-",
+      "access": [
+        "API",
+        "Download"
+      ],
+      "standards": [
+        "WMS",
+        "WFS",
+        "OGC API"
+      ],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "The Dutch register of crop parcels: where each parcel lies and what grows on it.",
+      "group": "europe",
+      "holds": [
+        "parcels",
+        "crop maps"
+      ],
+      "grain": "site",
+      "updates": "Annual, as at 15 May",
+      "cadence": "annual",
+      "covers": "Every farm parcel in the Netherlands, with its crop",
+      "formats": "Map services, ATOM download",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "nl-cbs-open-data",
+      "name": "CBS open data",
+      "custodian": "Statistics Netherlands",
+      "jurisdiction": "nl",
+      "located_in": null,
+      "domain": "production",
+      "url": "https://www.cbs.nl/en-gb/our-services/open-data",
+      "access": [
+        "API",
+        "Download"
+      ],
+      "standards": [
+        "OData"
+      ],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "Every StatLine table as a machine-readable dataset, including the yearly agricultural census.",
+      "group": "europe",
+      "holds": [
+        "production",
+        "area",
+        "livestock",
+        "census"
+      ],
+      "grain": "aggregate",
+      "updates": "By table",
+      "cadence": "annual",
+      "covers": "The Netherlands",
+      "formats": "OData feeds",
+      "licence": "CC BY 4.0",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "dk-fields",
+      "name": "Marker og markblokke",
+      "custodian": "Danish Agricultural Agency",
+      "jurisdiction": "dk",
+      "located_in": null,
+      "domain": "production",
+      "url": "https://landbrugsgeodata.fvm.dk/",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Denmark's declared fields and the reference blocks they sit in, one file per year.",
+      "group": "europe",
+      "holds": [
+        "parcels",
+        "crop maps"
+      ],
+      "grain": "site",
+      "updates": "Annual",
+      "cadence": "annual",
+      "covers": "Fields from 2008 to 2026 and field blocks from 2005 to 2027",
+      "formats": "ZIP files",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "se-jordbruksverket",
+      "name": "Jordbruksverket statistics database",
+      "custodian": "Swedish Board of Agriculture",
+      "jurisdiction": "se",
+      "located_in": null,
+      "domain": "production",
+      "url": "https://jordbruksverket.se/om-jordbruksverket/jordbruksverkets-officiella-statistik",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "Sweden's official statistics on agriculture, horticulture and aquaculture.",
+      "group": "europe",
+      "holds": [
+        "production",
+        "area",
+        "livestock",
+        "prices"
+      ],
+      "grain": "aggregate",
+      "updates": "By statistic",
+      "cadence": "annual",
+      "covers": "Sweden",
+      "formats": "Statistical database",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "fi-luke",
+      "name": "Luke statistics",
+      "custodian": "Natural Resources Institute Finland",
+      "jurisdiction": "fi",
+      "located_in": null,
+      "domain": "production",
+      "url": "https://www.luke.fi/en/statistics",
+      "access": [
+        "API",
+        "Search",
+        "Download"
+      ],
+      "standards": [
+        "PxWeb"
+      ],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "Finland's food and natural resource statistics from farming, forestry, fishing and game.",
+      "group": "europe",
+      "holds": [
+        "production",
+        "area",
+        "livestock",
+        "prices",
+        "farm accounts"
+      ],
+      "grain": "aggregate",
+      "updates": "By statistic",
+      "cadence": "annual",
+      "covers": "Finland",
+      "formats": "Statistics database",
+      "licence": "Terms of use on the site",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "ch-foag-open-data",
+      "name": "FOAG on opendata.swiss",
+      "custodian": "Swiss Federal Office for Agriculture",
+      "jurisdiction": "ch",
+      "located_in": null,
+      "domain": "production",
+      "url": "https://opendata.swiss/en/organization/bundesamt-fur-landwirtschaft-blw",
+      "access": [
+        "API",
+        "Download"
+      ],
+      "standards": [
+        "WMS",
+        "WMTS"
+      ],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "The Swiss agriculture office's catalogue on the national open data portal, from agricultural zone boundaries onward.",
+      "group": "europe",
+      "holds": [
+        "land use",
+        "prices",
+        "payments"
+      ],
+      "grain": "catalogue",
+      "updates": "By dataset",
+      "cadence": "irregular",
+      "covers": "122 datasets about Swiss agriculture",
+      "formats": "Map services, API, JSON",
+      "licence": "Set per dataset",
+      "terms": "free",
+      "status": null,
+      "note": "The address of the Swiss agricultural report would not open on the day."
+    },
+    {
+      "id": "es-sigpac",
+      "name": "SIGPAC",
+      "custodian": "Spanish Ministry of Agriculture and FEGA",
+      "jurisdiction": "es",
+      "located_in": null,
+      "domain": "production",
+      "url": "https://www.mapa.gob.es/es/agricultura/temas/sistema-de-informacion-geografica-de-parcelas-agricolas-sigpac-/default.aspx",
+      "access": [
+        "Search"
+      ],
+      "standards": [
+        "WMS"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Spain's geographic register of farm parcels, used to check aid declarations.",
+      "group": "europe",
+      "holds": [
+        "parcels",
+        "land use"
+      ],
+      "grain": "site",
+      "updates": "Not stated",
+      "cadence": "annual",
+      "covers": "Parcels declared for area-based aid in Spain",
+      "formats": "National and regional viewers, WMS",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "ie-cso-agriculture",
+      "name": "CSO agriculture statistics",
+      "custodian": "Central Statistics Office, Ireland",
+      "jurisdiction": "ie",
+      "located_in": null,
+      "domain": "production",
+      "url": "https://www.cso.ie/en/statistics/agriculture/",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "Irish statistics on crops and livestock, farm structure, agricultural prices, meat and milk, and the economic accounts.",
+      "group": "europe",
+      "holds": [
+        "production",
+        "area",
+        "livestock",
+        "prices",
+        "census"
+      ],
+      "grain": "aggregate",
+      "updates": "By release",
+      "cadence": "annual",
+      "covers": "Ireland",
+      "formats": "Statistics database",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "uk-agriculture-in-the-uk",
+      "name": "Agriculture in the United Kingdom",
+      "custodian": "Defra",
+      "jurisdiction": "gb",
+      "located_in": null,
+      "domain": "production",
+      "url": "https://www.gov.uk/government/collections/agriculture-in-the-united-kingdom",
+      "access": [
+        "Download",
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "The yearly statistical account of UK farming: incomes, land use, livestock, prices, commodity production, trade and organic farming.",
+      "group": "uk",
+      "holds": [
+        "production",
+        "area",
+        "livestock",
+        "prices",
+        "trade",
+        "farm accounts"
+      ],
+      "grain": "aggregate",
+      "updates": "Annual; the 2025 edition is dated 3 September 2026",
+      "cadence": "annual",
+      "covers": "United Kingdom",
+      "formats": "Report and data tables",
+      "licence": "Open Government Licence v3.0",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "uk-crome",
+      "name": "Crop Map of England (CROME)",
+      "custodian": "Rural Payments Agency",
+      "jurisdiction": "gb-eng",
+      "located_in": "gb",
+      "domain": "production",
+      "url": "https://www.data.gov.uk/dataset/0f52fe52-80f6-4aa7-bee2-afb9a320f631/crop-map-of-england-crome-2024",
+      "access": [
+        "Download"
+      ],
+      "standards": [
+        "WMS",
+        "WFS",
+        "OGC API"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "A yearly map of England in some 32 million hexagonal cells, each classified from satellite data as one of more than 15 crop types, grass or non-agricultural land.",
+      "group": "uk",
+      "holds": [
+        "crop maps"
+      ],
+      "grain": "mapped",
+      "updates": "Annual; editions for 2016 to 2024",
+      "cadence": "annual",
+      "covers": "England",
+      "formats": "Shapefile, GeoJSON, web services",
+      "licence": "Open Government Licence v3.0",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "uk-farm-business-survey",
+      "name": "Farm Business Survey",
+      "custodian": "Defra",
+      "jurisdiction": "gb-eng",
+      "located_in": "gb",
+      "domain": "production",
+      "url": "https://www.farmbusinesssurvey.co.uk/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "Farm business income, costs and performance from a yearly sample of farms, made anonymous and offered for benchmarking.",
+      "group": "uk",
+      "holds": [
+        "farm accounts"
+      ],
+      "grain": "aggregate",
+      "updates": "Annual",
+      "cadence": "annual",
+      "covers": "More than 1,500 farms in England each year",
+      "formats": "Dashboards, benchmarking tool",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "Funded by Defra and delivered by Promar."
+    },
+    {
+      "id": "uk-ukceh-crops",
+      "name": "UKCEH Land Cover plus: Crops",
+      "custodian": "UK Centre for Ecology & Hydrology",
+      "jurisdiction": "gb",
+      "located_in": null,
+      "domain": "production",
+      "url": "https://www.ceh.ac.uk/data/ceh-land-cover-plus-crops-2015",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": true,
+      "checked": "2026-11-30",
+      "description": "The crop grown in every field in Great Britain each year, classified from satellite data.",
+      "group": "uk",
+      "holds": [
+        "crop maps",
+        "parcels"
+      ],
+      "grain": "site",
+      "updates": "Annual",
+      "cadence": "annual",
+      "covers": "Great Britain: part of 2015, then 2016 to 2025",
+      "formats": "Licensed GIS data",
+      "licence": "Commercial licence",
+      "terms": "restricted",
+      "status": "not-open",
+      "note": "Free for academic research and teaching through EDINA."
+    },
+    {
+      "id": "us-nass-quick-stats",
+      "name": "NASS Quick Stats",
+      "custodian": "USDA NASS",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "production",
+      "url": "https://www.nass.usda.gov/Quick_Stats/",
+      "access": [
+        "API",
+        "Download",
+        "Search"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "The database behind USDA's official crop, livestock and farm economics statistics, with every survey and census estimate.",
+      "group": "us",
+      "holds": [
+        "production",
+        "area",
+        "yield",
+        "livestock",
+        "prices",
+        "census"
+      ],
+      "grain": "aggregate",
+      "updates": "With each report",
+      "cadence": "monthly-or-faster",
+      "covers": "United States, national to county",
+      "formats": "Query tool, exports, API",
+      "licence": "US government work, public domain",
+      "terms": "open",
+      "status": null,
+      "note": "The API documentation page blocks automated readers; general knowledge says the API asks for a free key. NASS announced on 28 August 2025 that it was discontinuing select surveys and reports."
+    },
+    {
+      "id": "us-cropland-data-layer",
+      "name": "Cropland Data Layer",
+      "custodian": "USDA NASS",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "production",
+      "url": "https://www.nass.usda.gov/Research_and_Science/Cropland/SARS1a.php",
+      "access": [
+        "Download",
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "A yearly map of the crop grown on every field in the United States, classified from satellite imagery.",
+      "group": "us",
+      "holds": [
+        "crop maps"
+      ],
+      "grain": "mapped",
+      "updates": "Annual; the 2025 layer was released on 27 February 2026",
+      "cadence": "annual",
+      "covers": "United States at 10 m from 2024, with a 30 m version",
+      "formats": "Raster, CroplandCROS viewer",
+      "licence": "US government work, public domain",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "us-census-of-agriculture",
+      "name": "Census of Agriculture",
+      "custodian": "USDA NASS",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "production",
+      "url": "https://www.nass.usda.gov/AgCensus/",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "The five-yearly count of US farms: land, operators, production, sales and expenses.",
+      "group": "us",
+      "holds": [
+        "census",
+        "production",
+        "livestock",
+        "farm accounts"
+      ],
+      "grain": "aggregate",
+      "updates": "Every five years",
+      "cadence": "irregular",
+      "covers": "Every US farm and ranch, published to county level",
+      "formats": "Query tool, tables",
+      "licence": "US government work, public domain",
+      "terms": "open",
+      "status": null,
+      "note": "The page read on the day said little, so part of this description is from general knowledge."
+    },
+    {
+      "id": "us-ers-data-products",
+      "name": "ERS data products",
+      "custodian": "USDA Economic Research Service",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "production",
+      "url": "https://www.ers.usda.gov/data-products",
+      "access": [
+        "API",
+        "Download",
+        "Search"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Economic data on farm income, costs, trade, food prices and rural America, including the farm survey that asks about finances and practices.",
+      "group": "us",
+      "holds": [
+        "farm accounts",
+        "prices",
+        "trade",
+        "food security",
+        "fertiliser"
+      ],
+      "grain": "aggregate",
+      "updates": "By product; the latest update on the day was 24 November 2026",
+      "cadence": "irregular",
+      "covers": "United States",
+      "formats": "Data files, charts, maps, query tools",
+      "licence": "US government work, public domain",
+      "terms": "open",
+      "status": null,
+      "note": "The page lists 99 products and marks many as discontinued. The crop practices part of the farm survey data was last updated in 2015. The two APIs need a key from api.data.gov."
+    },
+    {
+      "id": "us-crop-explorer",
+      "name": "Crop Explorer",
+      "custodian": "USDA Foreign Agricultural Service",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "production",
+      "url": "https://ipad.fas.usda.gov/cropexplorer/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Maps and charts of crop conditions around the world, by region and by commodity.",
+      "group": "us",
+      "holds": [
+        "crop maps",
+        "weather",
+        "forecasts"
+      ],
+      "grain": "mapped",
+      "updates": "Not stated",
+      "cadence": "monthly-or-faster",
+      "covers": "Major crop regions on every continent",
+      "formats": "Maps, charts",
+      "licence": "US government work, public domain",
+      "terms": "open",
+      "status": null,
+      "note": "The page read on the day said little, so part of this description is from general knowledge."
+    },
+    {
+      "id": "us-fsa-crop-acreage",
+      "name": "FSA crop acreage data",
+      "custodian": "USDA Farm Service Agency",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "production",
+      "url": "https://www.fsa.usda.gov/tools/informational/freedom-information-act-foia/electronic-reading-room/frequently-requested/crop-acreage-data",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "The acreage that producers report to FSA as planted, prevented from planting or failed, by county and crop.",
+      "group": "us",
+      "holds": [
+        "area"
+      ],
+      "grain": "aggregate",
+      "updates": "Monthly from August to December, then a final file",
+      "cadence": "monthly-or-faster",
+      "covers": "United States counties",
+      "formats": "ZIP files",
+      "licence": "US government work, public domain",
+      "terms": "open",
+      "status": null,
+      "note": "The October and November 2025 reports were not released because of the government shutdown."
+    },
+    {
+      "id": "ca-statcan-wds",
+      "name": "Statistics Canada Web Data Service",
+      "custodian": "Statistics Canada",
+      "jurisdiction": "ca",
+      "located_in": null,
+      "domain": "production",
+      "url": "https://www.statcan.gc.ca/en/developers/wds",
+      "access": [
+        "API",
+        "Download"
+      ],
+      "standards": [
+        "SDMX",
+        "REST"
+      ],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "Programmatic access to every Statistics Canada table, the Census of Agriculture and the crop and livestock surveys among them.",
+      "group": "canada",
+      "holds": [
+        "production",
+        "area",
+        "livestock",
+        "census",
+        "prices",
+        "farm accounts"
+      ],
+      "grain": "aggregate",
+      "updates": "Each business day",
+      "cadence": "monthly-or-faster",
+      "covers": "Canada",
+      "formats": "CSV, SDMX",
+      "licence": "Statistics Canada Open Licence",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "ca-annual-crop-inventory",
+      "name": "Annual Crop Inventory",
+      "custodian": "Agriculture and Agri-Food Canada",
+      "jurisdiction": "ca",
+      "located_in": null,
+      "domain": "production",
+      "url": "https://open.canada.ca/data/en/dataset/ba2645d5-4458-414d-b196-6303ac06c1c9",
+      "access": [
+        "API",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "A yearly map of crop types across Canada's farmland, with a stated target accuracy of at least 85 per cent.",
+      "group": "canada",
+      "holds": [
+        "crop maps"
+      ],
+      "grain": "mapped",
+      "updates": "Annual; last modified 21 August 2026",
+      "cadence": "annual",
+      "covers": "Canada at 30 m, 2009 to 2025",
+      "formats": "GeoTIFF, map service",
+      "licence": "Open Government Licence - Canada",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "au-abares-farm-data-portal",
+      "name": "ABARES Farm Data Portal",
+      "custodian": "ABARES",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "production",
+      "url": "https://www.agriculture.gov.au/abares/data/farm-data-portal",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Estimates from ABARES farm surveys: income, costs, debt and physical performance.",
+      "group": "oceania",
+      "holds": [
+        "farm accounts"
+      ],
+      "grain": "aggregate",
+      "updates": "Annual; 2024-25 was added in June 2026",
+      "cadence": "annual",
+      "covers": "Australian farms, by state, region, size and performance",
+      "formats": "Power BI dashboard, CSV",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "Marked as a public beta."
+    },
+    {
+      "id": "au-abares-land-use",
+      "name": "Land use of Australia",
+      "custodian": "ABARES",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "production",
+      "url": "https://www.agriculture.gov.au/abares/aclump/land-use/data-download",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "National and catchment-scale maps of how land is used, classified to a common Australian scheme.",
+      "group": "oceania",
+      "holds": [
+        "land use"
+      ],
+      "grain": "mapped",
+      "updates": "National series 2010-11 to 2020-21; catchment scale updated December 2023",
+      "cadence": "irregular",
+      "covers": "Australia; catchment scale at 50 m",
+      "formats": "Raster, shapefile, geodatabase",
+      "licence": "CC BY 4.0 for the catchment scale update",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "au-abs-agriculture",
+      "name": "ABS agriculture statistics",
+      "custodian": "Australian Bureau of Statistics",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "production",
+      "url": "https://www.abs.gov.au/statistics/industry/agriculture",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [
+        "SDMX"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Official statistics on broadacre crops, horticulture, livestock and livestock products.",
+      "group": "oceania",
+      "holds": [
+        "production",
+        "area",
+        "livestock"
+      ],
+      "grain": "aggregate",
+      "updates": "Annual, with quarterly livestock products",
+      "cadence": "annual",
+      "covers": "Australia",
+      "formats": "Releases, Data Explorer",
+      "licence": "CC BY 4.0",
+      "terms": "open",
+      "status": null,
+      "note": "The ABS last collected from farmers in 2022. Its census and surveys gave way to satellite crop mapping, levy payer records and livestock movement data, and its paper of October 2024 lists what is still missing, cotton, sheep and pig numbers and land and water use among them."
+    },
+    {
+      "id": "nz-stats-agriculture",
+      "name": "Stats NZ agriculture",
+      "custodian": "Stats NZ",
+      "jurisdiction": "nz",
+      "located_in": null,
+      "domain": "production",
+      "url": "https://www.stats.govt.nz/topics/agriculture",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "New Zealand's official farm statistics: livestock numbers, land use and the agricultural production survey and census.",
+      "group": "oceania",
+      "holds": [
+        "production",
+        "area",
+        "livestock",
+        "census"
+      ],
+      "grain": "aggregate",
+      "updates": "Annual",
+      "cadence": "annual",
+      "covers": "New Zealand",
+      "formats": "Releases, data tools",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "The page read on the day said little, so part of this description is from general knowledge."
+    },
+    {
+      "id": "au-nlis",
+      "name": "National Livestock Identification System database",
+      "custodian": "Integrity Systems Company",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "production",
+      "url": "https://www.integritysystems.com.au/identification--traceability/national-livestock-identification-system/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": true,
+      "checked": "2026-11-30",
+      "description": "The record of where cattle, sheep and goats are kept and of each movement between properties.",
+      "group": "oceania",
+      "holds": [
+        "livestock"
+      ],
+      "grain": "farm",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Cattle, sheep and goats in Australia",
+      "formats": "A database for account holders",
+      "licence": "Approved NLIS account",
+      "terms": "restricted",
+      "status": "not-open",
+      "note": "No public data or API is mentioned. The ABS now draws on these movement records for its livestock statistics."
+    },
+    {
+      "id": "jp-e-stat-api",
+      "name": "e-Stat API",
+      "custodian": "Statistics Bureau of Japan",
+      "jurisdiction": "jp",
+      "located_in": null,
+      "domain": "production",
+      "url": "https://www.e-stat.go.jp/api/en",
+      "access": [
+        "API"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": true,
+      "checked": "2026-11-30",
+      "description": "Japan's government statistics portal as an API, which carries the farm ministry's surveys and the agriculture census.",
+      "group": "asia",
+      "holds": [
+        "production",
+        "area",
+        "livestock",
+        "census"
+      ],
+      "grain": "aggregate",
+      "updates": "By statistic",
+      "cadence": "irregular",
+      "covers": "Japan",
+      "formats": "API",
+      "licence": "Terms of use on the site",
+      "terms": "free",
+      "status": null,
+      "note": "Registration is required."
+    },
+    {
+      "id": "jp-fude-polygon",
+      "name": "Fude Polygon",
+      "custodian": "Japan MAFF, Statistics Department",
+      "jurisdiction": "jp",
+      "located_in": null,
+      "domain": "production",
+      "url": "https://www.maff.go.jp/j/tokei/porigon/",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Outlines of the individual parcels of farmland in Japan, for use in GIS.",
+      "group": "asia",
+      "holds": [
+        "parcels"
+      ],
+      "grain": "site",
+      "updates": "Annual; fiscal 2026 data was added on 26 May 2026",
+      "cadence": "annual",
+      "covers": "Farmland across Japan",
+      "formats": "GIS files",
+      "licence": "Ministry terms of use for the data",
+      "terms": "free",
+      "status": null,
+      "note": "No registration is needed. The terms were revised on 29 September 2026. The page is in Japanese."
+    },
+    {
+      "id": "in-upag",
+      "name": "UPAg",
+      "custodian": "India, Department of Agriculture and Farmers Welfare",
+      "jurisdiction": "in",
+      "located_in": null,
+      "domain": "production",
+      "url": "https://upag.gov.in/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "The Unified Portal for Agricultural Statistics, which brings crop estimates, prices and trade from several Indian agencies together.",
+      "group": "asia",
+      "holds": [
+        "production",
+        "area",
+        "yield",
+        "prices",
+        "trade"
+      ],
+      "grain": "aggregate",
+      "updates": "Not stated",
+      "cadence": "monthly-or-faster",
+      "covers": "India",
+      "formats": "Dashboards",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "The page is a script-only application, so this description draws on general knowledge."
+    },
+    {
+      "id": "in-icrisat-district-data",
+      "name": "District Level Database",
+      "custodian": "ICRISAT",
+      "jurisdiction": "in",
+      "located_in": null,
+      "domain": "production",
+      "url": "http://data.icrisat.org/dld/",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": null,
+      "description": "Long-run district-level series for Indian agriculture: area, production, yield, prices, inputs and rainfall.",
+      "group": "asia",
+      "holds": [
+        "production",
+        "area",
+        "yield",
+        "prices"
+      ],
+      "grain": "aggregate",
+      "updates": "Not stated",
+      "cadence": "irregular",
+      "covers": "Districts of India",
+      "formats": "Data files",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "The address would not open to a reader on the day; the description is from general knowledge."
+    },
+    {
+      "id": "id-bps-webapi",
+      "name": "BPS WebAPI",
+      "custodian": "BPS-Statistics Indonesia",
+      "jurisdiction": "id",
+      "located_in": null,
+      "domain": "production",
+      "url": "https://webapi.bps.go.id/developer/",
+      "access": [
+        "API"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": true,
+      "checked": "2026-11-30",
+      "description": "Indonesia's official statistics as an API: publications, press releases and static and dynamic tables.",
+      "group": "asia",
+      "holds": [
+        "production",
+        "area",
+        "livestock",
+        "prices"
+      ],
+      "grain": "aggregate",
+      "updates": "By table",
+      "cadence": "irregular",
+      "covers": "Indonesia",
+      "formats": "JSON",
+      "licence": "Free with attribution and rate limits",
+      "terms": "free",
+      "status": null,
+      "note": "Registration is required and a token is issued on approval."
+    },
+    {
+      "id": "ph-openstat",
+      "name": "OpenSTAT",
+      "custodian": "Philippine Statistics Authority",
+      "jurisdiction": "ph",
+      "located_in": null,
+      "domain": "production",
+      "url": "https://openstat.psa.gov.ph/",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "The Philippine statistics database, with crops, livestock, farm prices and food security indicators.",
+      "group": "asia",
+      "holds": [
+        "production",
+        "area",
+        "livestock",
+        "prices",
+        "food security"
+      ],
+      "grain": "aggregate",
+      "updates": "Not stated",
+      "cadence": "irregular",
+      "covers": "Philippines",
+      "formats": "Web tables",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "The page read on the day described itself as CountrySTAT Philippines. The page read on the day said little, so part of this description is from general knowledge."
+    },
+    {
+      "id": "asean-afsis",
+      "name": "AFSIS",
+      "custodian": "ASEAN Food Security Information System",
+      "jurisdiction": "multi",
+      "located_in": null,
+      "domain": "production",
+      "url": "https://www.aptfsis.org/",
+      "access": [
+        "Search",
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Supply and outlook figures for rice, maize, sugarcane, soybean and cassava in ASEAN and its three partners.",
+      "group": "asia",
+      "holds": [
+        "production",
+        "stocks",
+        "forecasts",
+        "food security"
+      ],
+      "grain": "aggregate",
+      "updates": "Monthly reports; the latest on the day was November 2026",
+      "cadence": "monthly-or-faster",
+      "covers": "ASEAN members with China, Japan and Korea",
+      "formats": "Statistical database, reports",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "jp-maff-statistics",
+      "name": "MAFF statistics",
+      "custodian": "Japan, Ministry of Agriculture, Forestry and Fisheries",
+      "jurisdiction": "jp",
+      "located_in": null,
+      "domain": "production",
+      "url": "https://www.maff.go.jp/e/data/stat/index.html",
+      "access": [
+        "Download",
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "The statistical yearbook, the Census of Agriculture and Forestry for 2015 and 2020 and survey results.",
+      "group": "asia",
+      "holds": [
+        "production",
+        "area",
+        "livestock",
+        "census"
+      ],
+      "grain": "aggregate",
+      "updates": "By survey",
+      "cadence": "annual",
+      "covers": "Japan",
+      "formats": "Report tables; the e-Stat portal",
+      "licence": "Ministry terms of use",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "br-ibge-sidra",
+      "name": "SIDRA API",
+      "custodian": "IBGE",
+      "jurisdiction": "br",
+      "located_in": null,
+      "domain": "production",
+      "url": "https://apisidra.ibge.gov.br/",
+      "access": [
+        "API",
+        "Search"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "The interface to IBGE's statistics bank, which holds the municipal crop and livestock surveys, the monthly harvest survey and the agricultural census.",
+      "group": "latam",
+      "holds": [
+        "production",
+        "area",
+        "livestock",
+        "census"
+      ],
+      "grain": "aggregate",
+      "updates": "By survey",
+      "cadence": "monthly-or-faster",
+      "covers": "Brazil, to municipality level",
+      "formats": "API",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "IBGE also offers a standardised version of the same data called Agregados. The page read on the day said little, so part of this description is from general knowledge."
+    },
+    {
+      "id": "br-conab",
+      "name": "Conab",
+      "custodian": "Companhia Nacional de Abastecimento",
+      "jurisdiction": "br",
+      "located_in": null,
+      "domain": "production",
+      "url": "https://www.gov.br/conab/pt-br",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Brazil's supply agency: harvest surveys for grains, coffee and sugarcane, farm prices and public stocks.",
+      "group": "latam",
+      "holds": [
+        "production",
+        "forecasts",
+        "prices",
+        "stocks"
+      ],
+      "grain": "aggregate",
+      "updates": "Monthly harvest surveys",
+      "cadence": "monthly-or-faster",
+      "covers": "Brazil",
+      "formats": "Reports, information portal",
+      "licence": "CC BY-ND 3.0",
+      "terms": "free",
+      "status": null,
+      "note": "On the day the second survey of the 2026/27 harvest put grain output at 366.1 million tonnes. The agency's information portal would not open."
+    },
+    {
+      "id": "br-mapbiomas",
+      "name": "MapBiomas",
+      "custodian": "MapBiomas network",
+      "jurisdiction": "br",
+      "located_in": null,
+      "domain": "production",
+      "url": "https://brasil.mapbiomas.org/en/",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Yearly maps of land cover and land use across Brazil, including pasture and cropland, built from satellite archives by a network of universities, NGOs and companies.",
+      "group": "latam",
+      "holds": [
+        "land use",
+        "land cover",
+        "deforestation"
+      ],
+      "grain": "mapped",
+      "updates": "Annual collections",
+      "cadence": "annual",
+      "covers": "Brazil",
+      "formats": "Maps, statistics, downloads",
+      "licence": "CC BY; cite the collection version",
+      "terms": "open",
+      "status": null,
+      "note": "On the day the home page announced a new module on urban areas. The licence is read from the terms page."
+    },
+    {
+      "id": "br-sicar",
+      "name": "SICAR public consultation",
+      "custodian": "Brazilian federal government",
+      "jurisdiction": "br",
+      "located_in": null,
+      "domain": "production",
+      "url": "https://consultapublica.car.gov.br/publico/imoveis/index",
+      "access": [
+        "Download",
+        "Search"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": null,
+      "description": "The public view of the rural environmental registry: property boundaries with their declared reserves and protected areas.",
+      "group": "latam",
+      "holds": [
+        "parcels",
+        "land use"
+      ],
+      "grain": "site",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Rural properties registered in Brazil",
+      "formats": "Map, files by municipality",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "The address would not open to a reader on the day; the description is from general knowledge."
+    },
+    {
+      "id": "ar-datos-agroindustria",
+      "name": "Datos Abiertos de Agroindustria",
+      "custodian": "Argentina, Secretariat of Agriculture, Livestock and Fisheries",
+      "jurisdiction": "ar",
+      "located_in": null,
+      "domain": "production",
+      "url": "https://datos.magyp.gob.ar/",
+      "access": [
+        "API",
+        "Download"
+      ],
+      "standards": [
+        "CKAN"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Argentina's open data portal for the farm sector, with crop estimates and a time-series API.",
+      "group": "latam",
+      "holds": [
+        "production",
+        "area",
+        "livestock",
+        "prices",
+        "trade"
+      ],
+      "grain": "catalogue",
+      "updates": "By dataset",
+      "cadence": "irregular",
+      "covers": "Argentina",
+      "formats": "152 datasets, a time-series API",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "mx-siap",
+      "name": "SIAP",
+      "custodian": "Mexico, Agrifood and Fisheries Information Service",
+      "jurisdiction": "mx",
+      "located_in": null,
+      "domain": "production",
+      "url": "https://www.gob.mx/siap",
+      "access": [
+        "Search",
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Mexico's official crop and livestock production statistics, with monthly progress of sowing and harvest.",
+      "group": "latam",
+      "holds": [
+        "production",
+        "area",
+        "livestock"
+      ],
+      "grain": "aggregate",
+      "updates": "Annual statistics; monthly progress",
+      "cadence": "monthly-or-faster",
+      "covers": "Mexico: more than 550 products a year and 64 strategic crops by month",
+      "formats": "PDF bulletins, web tables",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "On the day the page said its content would change for a time under electoral campaign rules."
+    },
+    {
+      "id": "co-agronet",
+      "name": "Agronet",
+      "custodian": "Colombia, UPRA",
+      "jurisdiction": "co",
+      "located_in": null,
+      "domain": "production",
+      "url": "https://www.agronet.gov.co/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Colombia's agricultural information network: production statistics, economic indicators, rural property data and wholesale prices.",
+      "group": "latam",
+      "holds": [
+        "production",
+        "livestock",
+        "prices"
+      ],
+      "grain": "aggregate",
+      "updates": "Not stated",
+      "cadence": "irregular",
+      "covers": "Colombia",
+      "formats": "Web reports",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "ke-kilimostat",
+      "name": "KilimoSTAT",
+      "custodian": "Kenya, Ministry of Agriculture and Livestock Development",
+      "jurisdiction": "ke",
+      "located_in": null,
+      "domain": "production",
+      "url": "https://statistics.kilimo.go.ke/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "Kenya's agricultural statistics portal: crops, livestock, fisheries, climate and food and nutrition.",
+      "group": "africa",
+      "holds": [
+        "production",
+        "livestock",
+        "food security"
+      ],
+      "grain": "aggregate",
+      "updates": "Not stated",
+      "cadence": "irregular",
+      "covers": "Kenya",
+      "formats": "Dashboards, datasets",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "rw-seasonal-agricultural-survey",
+      "name": "Seasonal Agricultural Survey",
+      "custodian": "National Institute of Statistics of Rwanda",
+      "jurisdiction": "rw",
+      "located_in": null,
+      "domain": "production",
+      "url": "https://www.statistics.gov.rw/",
+      "access": [
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Rwanda's survey of area, yield, production and farming practices for each of its three seasons.",
+      "group": "africa",
+      "holds": [
+        "production",
+        "area",
+        "yield",
+        "irrigation"
+      ],
+      "grain": "aggregate",
+      "updates": "Each season, with an annual report",
+      "cadence": "annual",
+      "covers": "Rwanda",
+      "formats": "Reports",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "The 2025 annual report was on the home page on the day."
+    },
+    {
+      "id": "tz-annual-agriculture-survey",
+      "name": "Annual Agriculture Sample Survey",
+      "custodian": "Tanzania National Bureau of Statistics",
+      "jurisdiction": "tz",
+      "located_in": null,
+      "domain": "production",
+      "url": "https://www.nbs.go.tz/",
+      "access": [
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Tanzania's yearly survey of crops and livestock.",
+      "group": "africa",
+      "holds": [
+        "production",
+        "area",
+        "livestock"
+      ],
+      "grain": "aggregate",
+      "updates": "Annual",
+      "cadence": "annual",
+      "covers": "Tanzania",
+      "formats": "Reports; microdata on a separate portal",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "On the day the latest release was a module of the 2023/24 survey."
+    },
+    {
+      "id": "gh-srid",
+      "name": "SRID",
+      "custodian": "Ghana, Ministry of Food and Agriculture",
+      "jurisdiction": "gh",
+      "located_in": null,
+      "domain": "production",
+      "url": "https://srid.mofa.gov.gh/",
+      "access": [
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Crop production estimates, market prices in selected markets, grain stock bulletins and the yearly facts and figures.",
+      "group": "africa",
+      "holds": [
+        "production",
+        "area",
+        "yield",
+        "prices",
+        "stocks"
+      ],
+      "grain": "aggregate",
+      "updates": "Not stated",
+      "cadence": "annual",
+      "covers": "Ghana",
+      "formats": "PDF",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "rw-nisr-microdata",
+      "name": "NISR microdata catalogue",
+      "custodian": "National Institute of Statistics of Rwanda",
+      "jurisdiction": "rw",
+      "located_in": null,
+      "domain": "production",
+      "url": "https://microdata.statistics.gov.rw/index.php/catalog",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [
+        "DDI"
+      ],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "76 surveys with their documentation, among them the Agriculture Household Survey 2024 and food security surveys.",
+      "group": "africa",
+      "holds": [
+        "census",
+        "farm accounts",
+        "food security"
+      ],
+      "grain": "farm",
+      "updates": "As surveys are released",
+      "cadence": "irregular",
+      "covers": "Rwanda",
+      "formats": "Survey files with documentation",
+      "licence": "Set per survey: public use or licensed",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "aagwa",
+      "name": "Africa Agriculture Watch",
+      "custodian": "AKADEMIYA2063",
+      "jurisdiction": "multi",
+      "located_in": null,
+      "domain": "production",
+      "url": "https://www.aagwa.org/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "Crop production forecasts made from satellite data and machine learning, with predictions for 2026.",
+      "group": "africa",
+      "holds": [
+        "forecasts",
+        "yield",
+        "production"
+      ],
+      "grain": "aggregate",
+      "updates": "Each season",
+      "cadence": "irregular",
+      "covers": "47 African countries, 11 crops",
+      "formats": "Web maps",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "A login form is shown. Whether the data can be downloaded is not stated."
+    },
+    {
+      "id": "ifpri-mapspam",
+      "name": "SPAM crop production maps",
+      "custodian": "IFPRI",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "production",
+      "url": "https://www.mapspam.info/data/",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "Gridded estimates of where each crop is grown and how much it yields, made by spreading national and sub-national statistics over a map.",
+      "group": "cross",
+      "holds": [
+        "production",
+        "area",
+        "yield",
+        "crop maps"
+      ],
+      "grain": "mapped",
+      "updates": "By version; SPAM 2020 v2.2 was updated on 5 May 2026",
+      "cadence": "irregular",
+      "covers": "Global grids for more than 40 crops; reference year 2020",
+      "formats": "CSV, DBF, GeoTIFF",
+      "licence": "Terms of use on the site",
+      "terms": "free",
+      "status": null,
+      "note": "Earlier releases cover 2000, 2005, 2010 and sub-Saharan Africa in 2017."
+    },
+    {
+      "id": "fields-of-the-world",
+      "name": "Fields of The World",
+      "custodian": "Taylor Geospatial",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "production",
+      "url": "https://fieldsofthe.world/",
+      "access": [
+        "Download",
+        "Search"
+      ],
+      "standards": [
+        "GeoParquet"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "A global set of field boundaries predicted by machine learning from satellite imagery, with a labelled benchmark of 1.6 million parcels in 24 countries.",
+      "group": "cross",
+      "holds": [
+        "parcels"
+      ],
+      "grain": "site",
+      "updates": "By release",
+      "cadence": "irregular",
+      "covers": "3.17 billion field polygons across 241 countries and territories",
+      "formats": "Downloads on Source Cooperative, explorer, models",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "Co-developed with Microsoft's AI for Good Lab. The paper on the global set is a preprint."
+    },
+    {
+      "id": "yield-gap-atlas",
+      "name": "Yield Potential and Yield Gap Atlas",
+      "custodian": "University of Nebraska-Lincoln and Wageningen University",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "production",
+      "url": "https://yieldgap.com/",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "Estimates of what each cropping region could yield and how far farms fall short, with the weather and soil data behind them.",
+      "group": "cross",
+      "holds": [
+        "yield",
+        "weather",
+        "soil",
+        "water"
+      ],
+      "grain": "aggregate",
+      "updates": "By country study",
+      "cadence": "irregular",
+      "covers": "83 countries; staple and vegetable oil crops",
+      "formats": "Map, downloads",
+      "licence": "CC BY-NC-SA 4.0",
+      "terms": "free",
+      "status": null,
+      "note": "The atlas took this name in March 2026, continuing the Global Yield Gap Atlas of 2011 to 2025. yieldgap.org redirects here."
+    },
+    {
+      "id": "glad-cropland",
+      "name": "GLAD global cropland",
+      "custodian": "University of Maryland",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "production",
+      "url": "https://glad.umd.edu/dataset/croplands",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Maps of cropland extent built from Landsat, with net change between epochs.",
+      "group": "cross",
+      "holds": [
+        "crop maps",
+        "land cover"
+      ],
+      "grain": "mapped",
+      "updates": "Layers for 2003, 2007, 2011, 2015 and 2019",
+      "cadence": "irregular",
+      "covers": "Global at 30 m",
+      "formats": "GeoTIFF, Earth Engine collections",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "eurocrops",
+      "name": "EuroCrops",
+      "custodian": "Technical University of Munich",
+      "jurisdiction": "eu",
+      "located_in": null,
+      "domain": "production",
+      "url": "https://www.eurocrops.tum.de/",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "National parcel datasets from farmers' self-declared crops, combined and mapped to one crop classification.",
+      "group": "cross",
+      "holds": [
+        "parcels",
+        "crop maps"
+      ],
+      "grain": "site",
+      "updates": "By release",
+      "cadence": "irregular",
+      "covers": "EU countries that publish farmers' crop declarations",
+      "formats": "Vector files",
+      "licence": "CC BY 4.0",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "harveststat-africa",
+      "name": "HarvestStat Africa",
+      "custodian": "HarvestStat",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "production",
+      "url": "https://github.com/HarvestStat/HarvestStat-Africa",
+      "access": [
+        "Repository",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Harmonised crop area, production and yield below the national level, drawn from FEWS NET, FAO and national agencies.",
+      "group": "cross",
+      "holds": [
+        "production",
+        "area",
+        "yield"
+      ],
+      "grain": "aggregate",
+      "updates": "Release 1.2",
+      "cadence": "irregular",
+      "covers": "33 African countries, 18 at the first and 15 at the second administrative level",
+      "formats": "CSV, Parquet, GeoPackage, shapefile",
+      "licence": "MIT",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "owid-agriculture",
+      "name": "Our World in Data: agricultural production",
+      "custodian": "Our World in Data",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "production",
+      "url": "https://ourworldindata.org/agricultural-production",
+      "access": [
+        "Download",
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "111 charts on farmland, yields, fertiliser, farm size and crops, drawn from FAO, the World Bank and research datasets.",
+      "group": "cross",
+      "holds": [
+        "production",
+        "yield",
+        "land use",
+        "fertiliser"
+      ],
+      "grain": "aggregate",
+      "updates": "As sources update",
+      "cadence": "annual",
+      "covers": "World",
+      "formats": "Charts with data downloads",
+      "licence": "CC BY 4.0 for its own material",
+      "terms": "open",
+      "status": null,
+      "note": "Data from third parties keeps its original licence."
+    }
+  ]
+}

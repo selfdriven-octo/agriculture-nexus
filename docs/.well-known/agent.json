@@ -1,0 +1,133 @@
+{
+  "schema_version": "1.0",
+  "name": "agriculture.nexus",
+  "description": "A Nexus for Intelligent Agricultural Decisions. A read-only register of open data sources about agriculture, starting with the International edition (225 sources from 181 publishers). It points to data and gives no farming advice.",
+  "url": "https://agriculture.nexus/",
+  "version": "1.0.0",
+  "provider": {
+    "name": "agriculture.nexus",
+    "url": "https://agriculture.nexus/",
+    "companion_of": "https://dsociety.io/",
+    "related": [
+      "https://government.nexus/",
+      "https://housing.nexus/",
+      "https://standards.nexus/",
+      "https://legal.nexus/",
+      "https://engineering.nexus/",
+      "https://healthcare.nexus/",
+      "https://financial.nexus/"
+    ]
+  },
+  "documentation_url": "https://agriculture.nexus/agents/",
+  "identity": {
+    "type": "KERI",
+    "aid": "<being-autonomic-identifier>",
+    "note": "Placeholder until an autonomic identifier is provisioned for agriculture.nexus."
+  },
+  "capabilities": {
+    "read_only": true,
+    "authentication": "none",
+    "streaming": false,
+    "formats": [
+      "application/json",
+      "text/plain"
+    ]
+  },
+  "interfaces": [
+    {
+      "id": "api-index",
+      "type": "http-json",
+      "method": "GET",
+      "url": "https://agriculture.nexus/api/index.json",
+      "description": "Entry point listing editions and every endpoint."
+    },
+    {
+      "id": "llms-txt",
+      "type": "text",
+      "method": "GET",
+      "url": "https://agriculture.nexus/llms.txt",
+      "description": "Plain-language guide for language models."
+    }
+  ],
+  "skills": [
+    {
+      "id": "list-sources",
+      "name": "List sources",
+      "description": "Every source in an edition.",
+      "endpoint": "https://agriculture.nexus/api/international/sources.json",
+      "examples": [
+        "What open data exists about agriculture around the world?"
+      ]
+    },
+    {
+      "id": "by-place",
+      "name": "Sources by place",
+      "description": "Sources for one group of places. cross covers research institutes, standards and industry bodies and open projects that span countries.",
+      "endpoint": "https://agriculture.nexus/api/international/groups/{group}.json",
+      "parameters": {
+        "group": [
+          "intl",
+          "eu",
+          "europe",
+          "uk",
+          "us",
+          "canada",
+          "oceania",
+          "asia",
+          "latam",
+          "africa",
+          "cross"
+        ]
+      },
+      "examples": [
+        "What does Australia publish as open data about its farms, soils and weather?"
+      ]
+    },
+    {
+      "id": "by-domain",
+      "name": "Sources by domain",
+      "description": "Sources for one of the six domains.",
+      "endpoint": "https://agriculture.nexus/api/international/domains/{domain}.json",
+      "parameters": {
+        "domain": [
+          "production",
+          "conditions",
+          "markets",
+          "inputs",
+          "models",
+          "policy"
+        ]
+      },
+      "examples": [
+        "Where can I get soil and weather data with an open licence?"
+      ]
+    },
+    {
+      "id": "by-standard",
+      "name": "Sources by standard",
+      "description": "An index from an interface or data standard to the ids of the sources that use it.",
+      "endpoint": "https://agriculture.nexus/api/international/standards.json",
+      "examples": [
+        "Which agricultural sources can be read over SDMX?"
+      ]
+    },
+    {
+      "id": "apis-only",
+      "name": "Machine APIs",
+      "description": "Only sources that expose an API, with interface standards and key requirements.",
+      "endpoint": "https://agriculture.nexus/api/international/apis.json",
+      "examples": [
+        "Which crop, weather or price data can I query by API without a key?"
+      ]
+    }
+  ],
+  "usage_policy": {
+    "cite": "Cite the custodian and link to the source url, not agriculture.nexus, when presenting data.",
+    "freshness": "Each record carries a checked date and a status. Treat checked = null as unconfirmed, and read the note: it says where a description rests on general knowledge.",
+    "licences": "Licences are set per source by each publisher. The licence field is a reading of the publisher's page; check the source before reuse. Only terms = open signals that reuse is allowed.",
+    "advice": "The register describes data sources. Give no agronomic, veterinary or financial advice from it. Product labels and qualified advisers come first.",
+    "people": "Records with grain = farm concern single farms, households or named payment recipients. Use them for the purpose they were published for and build no profiles of people.",
+    "scope": "agriculture.nexus is independent and not affiliated with any publisher listed. It points to data; it holds none."
+  },
+  "updated": "2026-11-30"
+}

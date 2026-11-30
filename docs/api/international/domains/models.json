@@ -1,0 +1,706 @@
+{
+  "name": "agriculture.nexus",
+  "edition": "International",
+  "version": "1.0.0",
+  "checked": "2026-11-30",
+  "domain": {
+    "id": "models",
+    "title": "Codes, vocabularies & schemas",
+    "question": "What a machine can use directly"
+  },
+  "count": 21,
+  "sources": [
+    {
+      "id": "fao-agrovoc",
+      "name": "AGROVOC",
+      "custodian": "FAO",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "models",
+      "url": "https://www.fao.org/agrovoc/access",
+      "access": [
+        "API",
+        "Download",
+        "Search"
+      ],
+      "standards": [
+        "SKOS",
+        "SPARQL",
+        "REST"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "A multilingual controlled vocabulary of agricultural concepts, browsable online and queryable through a SPARQL endpoint and web services.",
+      "group": "intl",
+      "holds": [
+        "vocabulary"
+      ],
+      "grain": "reference",
+      "updates": "Released as linked data; the browser always shows the latest release",
+      "cadence": "monthly-or-faster",
+      "covers": "Agriculture, food, forestry, fisheries and the environment, in many languages",
+      "formats": "RDF as Turtle, N3, RDF/XML and JSON-LD; CSV from SPARQL",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "The access page names no licence. General knowledge says AGROVOC carries a Creative Commons attribution licence; check before reuse."
+    },
+    {
+      "id": "fao-caliper",
+      "name": "Caliper",
+      "custodian": "FAO",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "models",
+      "url": "https://www.fao.org/statistics/caliper/en",
+      "access": [
+        "API",
+        "Download",
+        "Search"
+      ],
+      "standards": [
+        "SKOS",
+        "SPARQL"
+      ],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "FAO's linked-data platform for statistical classifications: browse a classification, download it or query it, and follow its correspondences to other classifications.",
+      "group": "intl",
+      "holds": [
+        "classification"
+      ],
+      "grain": "reference",
+      "updates": "As classifications are revised",
+      "cadence": "irregular",
+      "covers": "Statistical classifications used in food and agriculture, and the correspondences between them",
+      "formats": "Linked data, downloads",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "eppo-codes",
+      "name": "EPPO Data Services",
+      "custodian": "EPPO",
+      "jurisdiction": "multi",
+      "located_in": null,
+      "domain": "models",
+      "url": "https://data.eppo.int/",
+      "access": [
+        "API",
+        "Download"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": true,
+      "checked": "2026-11-30",
+      "description": "The computer codes that plant health systems use to name plants and pests, for download and for queries by machine.",
+      "group": "europe",
+      "holds": [
+        "classification"
+      ],
+      "grain": "reference",
+      "updates": "Not stated",
+      "cadence": "monthly-or-faster",
+      "covers": "EPPO codes for plants, pests and pathogens",
+      "formats": "Seven export formats, REST API",
+      "licence": "EPPO Open Data Licence",
+      "terms": "open",
+      "status": null,
+      "note": "An account is needed and the licence must be accepted first."
+    },
+    {
+      "id": "us-nal-thesaurus",
+      "name": "NAL Thesaurus (NALT)",
+      "custodian": "USDA National Agricultural Library",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "models",
+      "url": "https://lod.nal.usda.gov/",
+      "access": [
+        "API",
+        "Download",
+        "Search"
+      ],
+      "standards": [
+        "SKOS",
+        "REST"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "An agricultural concept space in four vocabularies, in English with a Spanish interface.",
+      "group": "us",
+      "holds": [
+        "vocabulary"
+      ],
+      "grain": "reference",
+      "updates": "Modified 5 October 2026",
+      "cadence": "annual",
+      "covers": "77,093 concepts in the full scheme, 14,196 in the core and 52,978 taxa",
+      "formats": "Skosmos browser, RDF/XML, Turtle, REST API",
+      "licence": "CC BY 4.0",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "au-farm-data-code",
+      "name": "Australian Farm Data Code",
+      "custodian": "National Farmers' Federation",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "models",
+      "url": "https://nff.org.au/programs/australian-farm-data-code/",
+      "access": [
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "A voluntary code on how providers should collect, use and share farm data, with certification for those that comply.",
+      "group": "oceania",
+      "holds": [
+        "certification",
+        "machine data"
+      ],
+      "grain": "reference",
+      "updates": "Edition 2, May 2023",
+      "cadence": "irregular",
+      "covers": "Providers that hold Australian farm data",
+      "formats": "Document",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "The first edition dates from February 2020."
+    },
+    {
+      "id": "nz-datalinker",
+      "name": "DataLinker Farm Data Standards",
+      "custodian": "DataLinker",
+      "jurisdiction": "nz",
+      "located_in": null,
+      "domain": "models",
+      "url": "https://www.datalinker.org/",
+      "access": [
+        "Documents",
+        "Repository"
+      ],
+      "standards": [
+        "JSON Schema"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Glossaries, data dictionaries and JSON schemas for exchanging farm data, first written in New Zealand.",
+      "group": "oceania",
+      "holds": [
+        "schema",
+        "vocabulary"
+      ],
+      "grain": "reference",
+      "updates": "Largely superseded",
+      "cadence": "irregular",
+      "covers": "Farm data exchange",
+      "formats": "JSON Schema, documents",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "The site says much of the work is superseded but still available. The livestock schemas now form part of ICAR's Animal Data Exchange."
+    },
+    {
+      "id": "jp-wagri",
+      "name": "WAGRI",
+      "custodian": "NARO",
+      "jurisdiction": "jp",
+      "located_in": null,
+      "domain": "models",
+      "url": "https://wagri.naro.go.jp/",
+      "access": [
+        "API"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": true,
+      "checked": "2026-11-30",
+      "description": "Japan's agricultural data platform: one set of APIs for weather, farmland, growth forecasts, market prices, pesticides and farm machinery.",
+      "group": "asia",
+      "holds": [
+        "weather",
+        "soil",
+        "prices",
+        "pesticides",
+        "machine data",
+        "forecasts"
+      ],
+      "grain": "catalogue",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Japan",
+      "formats": "APIs for members",
+      "licence": "Membership terms",
+      "terms": "restricted",
+      "status": "not-open",
+      "note": "Open to members, chiefly software vendors and machinery makers."
+    },
+    {
+      "id": "br-embrapa-agroapi",
+      "name": "AgroAPI",
+      "custodian": "Embrapa",
+      "jurisdiction": "br",
+      "located_in": null,
+      "domain": "models",
+      "url": "https://www.agroapi.cnptia.embrapa.br/portal/",
+      "access": [
+        "API"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "Embrapa's API store, which offers the research corporation's models and data on crops, climate risk and vegetation as services.",
+      "group": "latam",
+      "holds": [
+        "weather",
+        "soil",
+        "crop maps",
+        "pesticides"
+      ],
+      "grain": "catalogue",
+      "updates": "Not stated",
+      "cadence": "irregular",
+      "covers": "Brazil",
+      "formats": "APIs",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "The page is a script-only application, so this description draws on general knowledge."
+    },
+    {
+      "id": "crop-ontology",
+      "name": "Crop Ontology",
+      "custodian": "Alliance of Bioversity International and CIAT",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "models",
+      "url": "https://cropontology.org/",
+      "access": [
+        "API",
+        "Download"
+      ],
+      "standards": [
+        "REST",
+        "RDF",
+        "OBO"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Standard names for crop traits and the variables used to measure them, so that breeding trials can be compared.",
+      "group": "cross",
+      "holds": [
+        "ontology"
+      ],
+      "grain": "reference",
+      "updates": "Per crop",
+      "cadence": "irregular",
+      "covers": "40 ontologies, 39 of them trait dictionaries for single crops",
+      "formats": "RDF, API",
+      "licence": "CC BY 4.0",
+      "terms": "open",
+      "status": null,
+      "note": "Every crop ontology now carries a Zenodo DOI."
+    },
+    {
+      "id": "agroportal",
+      "name": "AgroPortal",
+      "custodian": "AgroPortal",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "models",
+      "url": "https://agroportal.lirmm.fr/",
+      "access": [
+        "API",
+        "Search"
+      ],
+      "standards": [
+        "REST",
+        "SPARQL"
+      ],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "A repository of ontologies and other semantic resources for agri-food, built on the OntoPortal software.",
+      "group": "cross",
+      "holds": [
+        "ontology",
+        "vocabulary"
+      ],
+      "grain": "catalogue",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Ontologies and vocabularies for agriculture, food and related fields",
+      "formats": "Web repository, API",
+      "licence": "Set per ontology",
+      "terms": "free",
+      "status": null,
+      "note": "The page read on the day said little, so part of this description is from general knowledge."
+    },
+    {
+      "id": "brapi",
+      "name": "BrAPI",
+      "custodian": "BrAPI community",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "models",
+      "url": "https://github.com/plantbreeding/BrAPI",
+      "access": [
+        "Repository",
+        "Documents"
+      ],
+      "standards": [
+        "BrAPI",
+        "REST",
+        "OpenAPI"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "The Breeding API: a shared specification for exchanging germplasm, trial, phenotype and genotype data between breeding systems.",
+      "group": "cross",
+      "holds": [
+        "schema"
+      ],
+      "grain": "reference",
+      "updates": "Version 2.1 is dated 1 July 2022",
+      "cadence": "irregular",
+      "covers": "Plant breeding databases",
+      "formats": "OpenAPI v3 specification",
+      "licence": "MIT",
+      "terms": "open",
+      "status": null,
+      "note": "brapi.org blocks automated readers, so this address is the project repository. Versions 1.0 to 1.3 are archived."
+    },
+    {
+      "id": "miappe",
+      "name": "MIAPPE",
+      "custodian": "MIAPPE community, hosted by EMBL-EBI",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "models",
+      "url": "https://www.miappe.org/",
+      "access": [
+        "Documents",
+        "Download"
+      ],
+      "standards": [
+        "MIAPPE"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "A minimum set of information for describing a plant phenotyping experiment, with a data model and mappings to ISA and BrAPI.",
+      "group": "cross",
+      "holds": [
+        "schema"
+      ],
+      "grain": "reference",
+      "updates": "By version",
+      "cadence": "irregular",
+      "covers": "Plant phenotyping experiments",
+      "formats": "Checklist, data model, field lists",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "dssat-icasa",
+      "name": "DSSAT and the ICASA data standards",
+      "custodian": "DSSAT Foundation",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "models",
+      "url": "https://dssat.net/",
+      "access": [
+        "Download"
+      ],
+      "standards": [
+        "ICASA"
+      ],
+      "key_required": true,
+      "checked": "2026-11-30",
+      "description": "A long-established suite of crop growth models, with the data standards used to describe field experiments to them.",
+      "group": "cross",
+      "holds": [
+        "model",
+        "schema"
+      ],
+      "grain": "reference",
+      "updates": "By version; 4.8.6 is dated July 2026",
+      "cadence": "irregular",
+      "covers": "Crop simulation models for more than 45 crops",
+      "formats": "Windows software",
+      "licence": "Free of charge on request",
+      "terms": "free",
+      "status": null,
+      "note": "A download is requested through a form."
+    },
+    {
+      "id": "aggateway-adapt",
+      "name": "ADAPT",
+      "custodian": "AgGateway",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "models",
+      "url": "https://adaptframework.org/",
+      "access": [
+        "Repository"
+      ],
+      "standards": [
+        "ADAPT"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "A common data model, with conversion plugins, for moving field operations data between machines and farm software of different makes.",
+      "group": "cross",
+      "holds": [
+        "schema",
+        "machine data"
+      ],
+      "grain": "reference",
+      "updates": "By release",
+      "cadence": "irregular",
+      "covers": "Farm machinery and farm management software",
+      "formats": "Code and standard on GitHub",
+      "licence": "Open source, free to use and modify",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "isobus-data-dictionary",
+      "name": "ISOBUS Data Dictionary",
+      "custodian": "VDMA",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "models",
+      "url": "https://www.isobus.net/isobus/",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [
+        "ISO 11783"
+      ],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "The live data dictionary of the tractor-implement standard: process data identifiers, parameter groups, manufacturer codes and device classes.",
+      "group": "cross",
+      "holds": [
+        "classification",
+        "machine data"
+      ],
+      "grain": "reference",
+      "updates": "Versioned; the version on the day was 2026101901",
+      "cadence": "monthly-or-faster",
+      "covers": "The tractor-implement network standard",
+      "formats": "PDF, TXT, ZIP, XLSX, CSV",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "aef-isobus-database",
+      "name": "AEF ISOBUS Database",
+      "custodian": "Agricultural Industry Electronics Foundation",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "models",
+      "url": "https://www.aef-isobus-database.org/",
+      "access": [
+        "Search"
+      ],
+      "standards": [
+        "ISO 11783"
+      ],
+      "key_required": true,
+      "checked": "2026-11-30",
+      "description": "Which tractor, terminal and implement combinations are certified to work together.",
+      "group": "cross",
+      "holds": [
+        "certification",
+        "machine data"
+      ],
+      "grain": "entry",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Certified tractors, terminals and implements",
+      "formats": "Web application",
+      "licence": "Login only",
+      "terms": "restricted",
+      "status": "not-open",
+      "note": "Dealers get credentials from a contract partner and manufacturers from their own administrator."
+    },
+    {
+      "id": "icar-animal-data-exchange",
+      "name": "ICAR Animal Data Exchange",
+      "custodian": "ICAR",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "models",
+      "url": "https://github.com/adewg/ICAR",
+      "access": [
+        "Repository"
+      ],
+      "standards": [
+        "JSON Schema",
+        "OpenAPI"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "A JSON standard for exchanging animal data between farm equipment, herd software and recording organisations.",
+      "group": "cross",
+      "holds": [
+        "schema"
+      ],
+      "grain": "reference",
+      "updates": "By release; version 1.5 on the day",
+      "cadence": "irregular",
+      "covers": "Livestock recording: animals, milking, weights, health, movements",
+      "formats": "JSON Schema 2020-12, OpenAPI 3.1",
+      "licence": "Apache 2.0",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "fiboa",
+      "name": "fiboa",
+      "custodian": "fiboa project",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "models",
+      "url": "https://fiboa.org/",
+      "access": [
+        "Repository",
+        "Documents"
+      ],
+      "standards": [
+        "GeoParquet",
+        "GeoJSON"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Field Boundaries for Agriculture: a schema and tools that make field boundary datasets from different sources line up.",
+      "group": "cross",
+      "holds": [
+        "schema",
+        "parcels"
+      ],
+      "grain": "reference",
+      "updates": "By release",
+      "cadence": "irregular",
+      "covers": "Field boundary data",
+      "formats": "Specification, tools",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "Backed by Taylor Geospatial Engine."
+    },
+    {
+      "id": "irac-mode-of-action",
+      "name": "IRAC Mode of Action Classification",
+      "custodian": "IRAC",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "models",
+      "url": "https://irac-online.org/mode-of-action/",
+      "access": [
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "The grouping of insecticides by how they act, which resistance management rotates between.",
+      "group": "cross",
+      "holds": [
+        "classification",
+        "pesticides"
+      ],
+      "grain": "reference",
+      "updates": "By version; the page was modified on 16 September 2026",
+      "cadence": "irregular",
+      "covers": "Insecticides and nematicides",
+      "formats": "Scheme document, posters, app",
+      "licence": "All rights reserved",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "deere-operations-center-api",
+      "name": "John Deere Operations Center APIs",
+      "custodian": "Deere & Company",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "models",
+      "url": "https://developer.deere.com/",
+      "access": [
+        "API"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": true,
+      "checked": "2026-11-30",
+      "description": "Field boundaries, machine records and operations data from one manufacturer's farm platform, reachable by approved applications when the farmer agrees.",
+      "group": "cross",
+      "holds": [
+        "machine data",
+        "parcels",
+        "yield"
+      ],
+      "grain": "farm",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Farms that use John Deere equipment",
+      "formats": "API",
+      "licence": "Developer agreement",
+      "terms": "restricted",
+      "status": "not-open",
+      "note": "Listed as an example of data held by machinery makers. The page read on the day said little, so part of this description is from general knowledge."
+    },
+    {
+      "id": "cab-thesaurus",
+      "name": "CAB Thesaurus",
+      "custodian": "CABI",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "models",
+      "url": "https://www.cabi.org/cabithesaurus/",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [
+        "SKOS"
+      ],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "A controlled vocabulary for agriculture and the applied life sciences.",
+      "group": "cross",
+      "holds": [
+        "vocabulary"
+      ],
+      "grain": "reference",
+      "updates": "The current version dates from June 2022",
+      "cadence": "irregular",
+      "covers": "Agriculture and the applied life sciences; more than 3.1 million terms",
+      "formats": "Web search; sample files as text, XML and SKOS",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "Only sample data can be downloaded. CABI asks users to write for more."
+    }
+  ]
+}

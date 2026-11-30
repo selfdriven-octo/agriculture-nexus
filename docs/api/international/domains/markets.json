@@ -1,0 +1,970 @@
+{
+  "name": "agriculture.nexus",
+  "edition": "International",
+  "version": "1.0.0",
+  "checked": "2026-11-30",
+  "domain": {
+    "id": "markets",
+    "title": "Prices, trade & food security",
+    "question": "What it sells for, and where it goes"
+  },
+  "count": 30,
+  "sources": [
+    {
+      "id": "fao-fpma",
+      "name": "Food Price Monitoring and Analysis Tool",
+      "custodian": "FAO GIEWS",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "markets",
+      "url": "https://www.fao.org/giews/food-prices/home/en/",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "More than 2,000 domestic and international price series for basic foods, with warnings where domestic prices are abnormally high.",
+      "group": "intl",
+      "holds": [
+        "prices",
+        "alerts"
+      ],
+      "grain": "aggregate",
+      "updates": "Monthly",
+      "cadence": "monthly-or-faster",
+      "covers": "Domestic food prices, mainly in developing countries, and international reference prices",
+      "formats": "Web tool, downloads",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "The series sit in the FPMA Tool at fpma.apps.fao.org; this address is the programme page."
+    },
+    {
+      "id": "fao-food-price-index",
+      "name": "FAO Food Price Index",
+      "custodian": "FAO",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "markets",
+      "url": "https://www.fao.org/worldfoodsituation/foodpricesindex/en/",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "A monthly index of international food commodity prices, with sub-indices for cereals, vegetable oils, meat, dairy and sugar, in nominal and real terms.",
+      "group": "intl",
+      "holds": [
+        "prices"
+      ],
+      "grain": "aggregate",
+      "updates": "Monthly, on dates published a year ahead",
+      "cadence": "monthly-or-faster",
+      "covers": "International prices of cereals, vegetable oils, meat, dairy and sugar; monthly from 1990, annual from 1961",
+      "formats": "Excel, CSV",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "Latest release 6 November 2026, covering October; the next is due 4 December 2026."
+    },
+    {
+      "id": "amis-market-database",
+      "name": "AMIS Market Database",
+      "custodian": "AMIS Secretariat, hosted by FAO",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "markets",
+      "url": "https://www.amis-outlook.org/",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "Supply and demand balances for the four most traded food crops, set up by the G20 so that stocks and trade are reported in one place.",
+      "group": "intl",
+      "holds": [
+        "stocks",
+        "production",
+        "trade",
+        "prices",
+        "forecasts"
+      ],
+      "grain": "aggregate",
+      "updates": "Monthly",
+      "cadence": "monthly-or-faster",
+      "covers": "Wheat, maize, rice and soybeans in the G20 and other large trading countries",
+      "formats": "Web tool, downloads",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "The page is a script-only application, so this description draws on general knowledge."
+    },
+    {
+      "id": "wfp-food-prices",
+      "name": "WFP global food prices",
+      "custodian": "World Food Programme",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "markets",
+      "url": "https://data.humdata.org/dataset/global-wfp-food-prices",
+      "access": [
+        "Download"
+      ],
+      "standards": [
+        "CKAN"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Prices of staple foods collected market by market, published on the Humanitarian Data Exchange with lists of countries, commodities and markets.",
+      "group": "intl",
+      "holds": [
+        "prices"
+      ],
+      "grain": "aggregate",
+      "updates": "Monthly, as stated",
+      "cadence": "monthly-or-faster",
+      "covers": "Food prices by market in the countries where WFP works, from 1990",
+      "formats": "CSV",
+      "licence": "CC BY-IGO",
+      "terms": "open",
+      "status": null,
+      "note": "Both passes on 30 November 2026 found 21 July 2024 given as the last update. Check the date at source."
+    },
+    {
+      "id": "ipc-api",
+      "name": "IPC and Cadre Harmonisé API",
+      "custodian": "IPC Global Support Unit",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "markets",
+      "url": "https://www.ipcinfo.org/ipc-country-analysis/api/",
+      "access": [
+        "API"
+      ],
+      "standards": [
+        "IPC",
+        "GeoJSON"
+      ],
+      "key_required": true,
+      "checked": "2026-11-30",
+      "description": "Area classifications and population figures from Integrated Food Security Phase Classification and Cadre Harmonisé analyses.",
+      "group": "intl",
+      "holds": [
+        "food security"
+      ],
+      "grain": "aggregate",
+      "updates": "After each country analysis",
+      "cadence": "irregular",
+      "covers": "Acute food insecurity classifications in more than 45 countries",
+      "formats": "GeoJSON, vector tiles, population tables",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "A key is issued after a request form is checked by the IPC."
+    },
+    {
+      "id": "wb-pink-sheet",
+      "name": "Commodity Price Data (the Pink Sheet)",
+      "custodian": "World Bank",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "markets",
+      "url": "https://www.worldbank.org/en/research/commodity-markets",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Monthly and annual world price series for grains, oils, beverages, fertilisers and other commodities, with a twice-yearly outlook.",
+      "group": "intl",
+      "holds": [
+        "prices",
+        "forecasts"
+      ],
+      "grain": "aggregate",
+      "updates": "Monthly; outlook twice a year",
+      "cadence": "monthly-or-faster",
+      "covers": "World prices of farm commodities, fertilisers, energy and metals",
+      "formats": "Excel, PDF, ZIP",
+      "licence": "CC BY, per the Bank's data licensing page",
+      "terms": "open",
+      "status": null,
+      "note": "The November 2026 sheet was published on 3 November; the next is due 2 December 2026."
+    },
+    {
+      "id": "oecd-fao-outlook",
+      "name": "OECD-FAO Agricultural Outlook database",
+      "custodian": "OECD and FAO",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "markets",
+      "url": "https://www.agri-outlook.org/data/",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "The projections behind the yearly outlook: production, use, trade and prices by commodity, country and variable.",
+      "group": "intl",
+      "holds": [
+        "forecasts",
+        "production",
+        "trade",
+        "prices"
+      ],
+      "grain": "aggregate",
+      "updates": "Annual",
+      "cadence": "annual",
+      "covers": "Ten-year projections by commodity and country",
+      "formats": "Query tool",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "The page read on the day showed an old edition of the projections. The current figures sit in the OECD Data Explorer."
+    },
+    {
+      "id": "un-comtrade",
+      "name": "UN Comtrade",
+      "custodian": "UN Statistics Division",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "markets",
+      "url": "https://comtradedeveloper.un.org/",
+      "access": [
+        "API",
+        "Download",
+        "Search"
+      ],
+      "standards": [
+        "HS",
+        "REST"
+      ],
+      "key_required": true,
+      "checked": "2026-11-30",
+      "description": "Official trade statistics by product code and trading partner, the usual source for who ships which farm product to whom.",
+      "group": "intl",
+      "holds": [
+        "trade"
+      ],
+      "grain": "aggregate",
+      "updates": "Monthly and annual, as countries report",
+      "cadence": "monthly-or-faster",
+      "covers": "Trade in goods by product and partner for about 200 countries",
+      "formats": "JSON, CSV",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "A free key covers the basic API; bulk calls need a paid subscription. The page says the API portal is moving onto the main UN Comtrade site with endpoints unchanged."
+    },
+    {
+      "id": "igc-market-data",
+      "name": "International Grains Council market data",
+      "custodian": "International Grains Council",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "markets",
+      "url": "https://www.igc.int/en/default.aspx",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": true,
+      "checked": "2026-11-30",
+      "description": "Daily export prices and supply and demand estimates for the world grain trade.",
+      "group": "intl",
+      "holds": [
+        "prices",
+        "stocks",
+        "forecasts"
+      ],
+      "grain": "aggregate",
+      "updates": "Daily prices; a monthly Grain Market Report",
+      "cadence": "monthly-or-faster",
+      "covers": "World markets for grains, rice, oilseeds and pulses",
+      "formats": "Web tables; reports for subscribers",
+      "licence": "IGC copyright; subscription",
+      "terms": "restricted",
+      "status": "not-open",
+      "note": "A few price and supply tables show on the home page. The full series are for members and subscribers. The page read on the day said little, so part of this description is from general knowledge."
+    },
+    {
+      "id": "eu-agri-food-data-portal",
+      "name": "Agri-food Data Portal",
+      "custodian": "European Commission, DG AGRI",
+      "jurisdiction": "eu",
+      "located_in": null,
+      "domain": "markets",
+      "url": "https://agridata.ec.europa.eu/extensions/DataPortal/API_Documentation.html",
+      "access": [
+        "API",
+        "Download",
+        "Search"
+      ],
+      "standards": [
+        "REST",
+        "OpenAPI"
+      ],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "The Commission's market data: prices, production and trade by sector, with common agricultural policy indicators, readable by machine.",
+      "group": "eu",
+      "holds": [
+        "prices",
+        "production",
+        "trade",
+        "fertiliser",
+        "payments"
+      ],
+      "grain": "aggregate",
+      "updates": "Weekly to yearly, by section",
+      "cadence": "monthly-or-faster",
+      "covers": "EU markets in 17 sections, among them beef, dairy, cereals, wine and fertiliser",
+      "formats": "API, dashboards, downloads",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "This address is the API documentation, with a guide and a Swagger page."
+    },
+    {
+      "id": "it-ismea-mercati",
+      "name": "ISMEA Mercati",
+      "custodian": "ISMEA",
+      "jurisdiction": "it",
+      "located_in": null,
+      "domain": "markets",
+      "url": "https://www.ismeamercati.it/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "Farm-gate, wholesale and international prices, production costs and trade for Italy's agri-food sectors.",
+      "group": "europe",
+      "holds": [
+        "prices",
+        "trade"
+      ],
+      "grain": "aggregate",
+      "updates": "Weekly",
+      "cadence": "monthly-or-faster",
+      "covers": "Italian agri-food sectors",
+      "formats": "Online databases",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "Part of the site sits behind registration. ISMEA says content derived by AI from its data is not official."
+    },
+    {
+      "id": "ch-agrarmarktdaten",
+      "name": "Agrarmarktdaten",
+      "custodian": "Swiss Federal Office for Agriculture",
+      "jurisdiction": "ch",
+      "located_in": null,
+      "domain": "markets",
+      "url": "https://www.agrarmarktdaten.ch/",
+      "access": [
+        "Download",
+        "Search"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "Prices and quantities along the Swiss value chain from farm to shop, for milk, meat, grain, potatoes, fruit and vegetables, eggs and oilseeds.",
+      "group": "europe",
+      "holds": [
+        "prices"
+      ],
+      "grain": "aggregate",
+      "updates": "By series",
+      "cadence": "monthly-or-faster",
+      "covers": "Switzerland",
+      "formats": "Data download, dashboards",
+      "licence": "Federal office terms of use",
+      "terms": "free",
+      "status": null,
+      "note": "In German, French and Italian."
+    },
+    {
+      "id": "uk-ahdb-markets",
+      "name": "AHDB markets and prices",
+      "custodian": "AHDB",
+      "jurisdiction": "gb",
+      "located_in": null,
+      "domain": "markets",
+      "url": "https://ahdb.org.uk/markets-and-prices",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "Farm-gate and market prices with trade dashboards for the sectors that pay the AHDB levy.",
+      "group": "uk",
+      "holds": [
+        "prices",
+        "trade"
+      ],
+      "grain": "aggregate",
+      "updates": "Weekly",
+      "cadence": "monthly-or-faster",
+      "covers": "Beef, lamb, pork, dairy, cereals and oilseeds in Great Britain",
+      "formats": "Web tables, dashboards",
+      "licence": "Internal business use only",
+      "terms": "free",
+      "status": null,
+      "note": "The terms allow use inside a business only. Sharing with third parties needs AHDB's written permission."
+    },
+    {
+      "id": "us-ams-market-news",
+      "name": "AMS Market News API",
+      "custodian": "USDA Agricultural Marketing Service",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "markets",
+      "url": "https://mymarketnews.ams.usda.gov/mymarketnews-api",
+      "access": [
+        "API",
+        "Search"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "The raw data behind USDA's published market reports, in bulk, with step-by-step guides.",
+      "group": "us",
+      "holds": [
+        "prices"
+      ],
+      "grain": "aggregate",
+      "updates": "With each market report",
+      "cadence": "monthly-or-faster",
+      "covers": "US farm commodity markets",
+      "formats": "API, Excel",
+      "licence": "US government work, public domain",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "us-fas-data",
+      "name": "FAS databases",
+      "custodian": "USDA Foreign Agricultural Service",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "markets",
+      "url": "https://www.fas.usda.gov/data",
+      "access": [
+        "API",
+        "Download",
+        "Search"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "USDA's view of world agriculture: supply and demand by commodity and country, US trade and weekly export sales.",
+      "group": "us",
+      "holds": [
+        "production",
+        "stocks",
+        "trade",
+        "forecasts"
+      ],
+      "grain": "aggregate",
+      "updates": "Weekly and monthly",
+      "cadence": "monthly-or-faster",
+      "covers": "World production, supply and distribution by country, and US export sales",
+      "formats": "Query tools, downloads",
+      "licence": "US government work, public domain",
+      "terms": "open",
+      "status": null,
+      "note": "The page read on the day still carried a notice that an export sales release was held up by a lapse in government funding in 2025. The page read on the day said little, so part of this description is from general knowledge."
+    },
+    {
+      "id": "us-wasde",
+      "name": "World Agricultural Supply and Demand Estimates",
+      "custodian": "USDA Office of the Chief Economist",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "markets",
+      "url": "https://www.usda.gov/oce/commodity/wasde",
+      "access": [
+        "Documents",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "The monthly report that sets USDA's official forecasts of supply and use for grains, oilseeds, cotton, sugar, meat and dairy.",
+      "group": "us",
+      "holds": [
+        "forecasts",
+        "stocks",
+        "production",
+        "trade"
+      ],
+      "grain": "aggregate",
+      "updates": "Monthly",
+      "cadence": "monthly-or-faster",
+      "covers": "United States and world, by commodity",
+      "formats": "PDF, Excel, XML, text",
+      "licence": "US government work, public domain",
+      "terms": "open",
+      "status": null,
+      "note": "The page read on the day still showed the report of 9 October 2026 as the latest."
+    },
+    {
+      "id": "us-cftc-cot",
+      "name": "Commitments of Traders",
+      "custodian": "US Commodity Futures Trading Commission",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "markets",
+      "url": "https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm",
+      "access": [
+        "API",
+        "Download"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Who holds what in the futures markets each Tuesday, by class of trader.",
+      "group": "us",
+      "holds": [
+        "futures positions"
+      ],
+      "grain": "aggregate",
+      "updates": "Weekly, on Fridays at 3:30 pm Eastern",
+      "cadence": "monthly-or-faster",
+      "covers": "US futures and options markets, with a supplement for 13 agricultural contracts",
+      "formats": "CSV, TSV, XML, RDF, RSS",
+      "licence": "US government work, public domain",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "us-fews-net",
+      "name": "FEWS NET",
+      "custodian": "FEWS NET, funded by the US Department of State",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "markets",
+      "url": "https://fews.net/",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [
+        "IPC"
+      ],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "Analysis and forecasts of acute food insecurity, with the market and climate monitoring behind them.",
+      "group": "us",
+      "holds": [
+        "food security",
+        "prices",
+        "forecasts"
+      ],
+      "grain": "aggregate",
+      "updates": "Monthly",
+      "cadence": "monthly-or-faster",
+      "covers": "Food-insecure countries in Africa, Asia, the Middle East, Latin America and the Caribbean",
+      "formats": "Reports, maps, Data Explorer",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "Suspended for six months in early 2025 when US foreign aid was frozen, and back online that June. In August 2026 it stopped reporting on Afghanistan, Somalia and Yemen; press reports said the State Department would resume in September. The site says it is not official US Government information."
+    },
+    {
+      "id": "ca-grain-statistics",
+      "name": "Canadian Grain Commission statistics",
+      "custodian": "Canadian Grain Commission",
+      "jurisdiction": "ca",
+      "located_in": null,
+      "domain": "markets",
+      "url": "https://www.grainscanada.gc.ca/en/grain-research/statistics/",
+      "access": [
+        "Download",
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Producer deliveries, handling and exports of Canadian grain, current and historical.",
+      "group": "canada",
+      "holds": [
+        "stocks",
+        "trade"
+      ],
+      "grain": "aggregate",
+      "updates": "Through the crop year",
+      "cadence": "monthly-or-faster",
+      "covers": "Canadian grain",
+      "formats": "Reports and tables",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "au-abares-data",
+      "name": "ABARES data",
+      "custodian": "ABARES",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "markets",
+      "url": "https://www.agriculture.gov.au/abares/data",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "The Australian government's agricultural economics data: commodity forecasts and trade, weekly prices, productivity, water, fisheries and forests.",
+      "group": "oceania",
+      "holds": [
+        "prices",
+        "forecasts",
+        "trade",
+        "production",
+        "water"
+      ],
+      "grain": "aggregate",
+      "updates": "Weekly commodity prices on Thursdays; other sets by release",
+      "cadence": "monthly-or-faster",
+      "covers": "Australia",
+      "formats": "Data files, dashboards",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "au-mla-statistics",
+      "name": "MLA prices and markets",
+      "custodian": "Meat & Livestock Australia",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "markets",
+      "url": "https://www.mla.com.au/prices-markets/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "Saleyard and over-the-hooks prices, slaughter and export figures for Australian red meat.",
+      "group": "oceania",
+      "holds": [
+        "prices",
+        "livestock",
+        "trade"
+      ],
+      "grain": "aggregate",
+      "updates": "Daily and weekly",
+      "cadence": "monthly-or-faster",
+      "covers": "Australian cattle, sheep and goat markets",
+      "formats": "Reports, statistics tool",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "The statistics page itself would not open on the day. The page read on the day said little, so part of this description is from general knowledge."
+    },
+    {
+      "id": "nz-global-dairy-trade",
+      "name": "Global Dairy Trade event results",
+      "custodian": "Global Dairy Trade",
+      "jurisdiction": "nz",
+      "located_in": null,
+      "domain": "markets",
+      "url": "https://www.globaldairytrade.info/en/product-results/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Results of each dairy auction by product: price index change, average winning price, quantity sold and bidders.",
+      "group": "oceania",
+      "holds": [
+        "prices"
+      ],
+      "grain": "aggregate",
+      "updates": "After each trading event",
+      "cadence": "monthly-or-faster",
+      "covers": "World dairy trade",
+      "formats": "Web pages",
+      "licence": "Reproduction allowed with the source named",
+      "terms": "free",
+      "status": null,
+      "note": "Historical data needs a subscription."
+    },
+    {
+      "id": "kr-kamis",
+      "name": "KAMIS Open API",
+      "custodian": "Korea Agro-Fisheries & Food Trade Corporation",
+      "jurisdiction": "kr",
+      "located_in": null,
+      "domain": "markets",
+      "url": "https://www.kamis.or.kr/customer/reference/openapi_list.do",
+      "access": [
+        "API"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": true,
+      "checked": "2026-11-30",
+      "description": "Daily retail and wholesale prices of agricultural, livestock and fishery products in Korean markets.",
+      "group": "asia",
+      "holds": [
+        "prices"
+      ],
+      "grain": "aggregate",
+      "updates": "Daily",
+      "cadence": "monthly-or-faster",
+      "covers": "Retail and wholesale prices of farm, livestock and fishery products in Korea",
+      "formats": "API responses",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "A key is issued on application or through Korea's public data portal."
+    },
+    {
+      "id": "in-agmarknet",
+      "name": "Agmarknet",
+      "custodian": "India, Directorate of Marketing and Inspection",
+      "jurisdiction": "in",
+      "located_in": null,
+      "domain": "markets",
+      "url": "https://agmarknet.gov.in/",
+      "access": [
+        "Search",
+        "API"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": null,
+      "checked": null,
+      "description": "Daily prices and arrivals by commodity and market for India's regulated wholesale markets.",
+      "group": "asia",
+      "holds": [
+        "prices"
+      ],
+      "grain": "aggregate",
+      "updates": "Daily",
+      "cadence": "monthly-or-faster",
+      "covers": "Regulated markets across India",
+      "formats": "Web reports; a feed on data.gov.in",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "The feed on data.gov.in would not open either. The address would not open to a reader on the day; the description is from general knowledge."
+    },
+    {
+      "id": "tw-moa-open-data",
+      "name": "Ministry of Agriculture open data",
+      "custodian": "Taiwan Ministry of Agriculture",
+      "jurisdiction": "tw",
+      "located_in": null,
+      "domain": "markets",
+      "url": "https://data.moa.gov.tw/",
+      "access": [
+        "API",
+        "Download"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": null,
+      "checked": null,
+      "description": "Open data from Taiwan's agriculture ministry, including daily wholesale market transactions.",
+      "group": "asia",
+      "holds": [
+        "prices",
+        "production",
+        "pesticides"
+      ],
+      "grain": "aggregate",
+      "updates": "Daily for market prices",
+      "cadence": "monthly-or-faster",
+      "covers": "Taiwan",
+      "formats": "JSON, CSV",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "The address would not open to a reader on the day; the description is from general knowledge."
+    },
+    {
+      "id": "br-cepea",
+      "name": "CEPEA price indicators",
+      "custodian": "CEPEA, University of São Paulo",
+      "jurisdiction": "br",
+      "located_in": null,
+      "domain": "markets",
+      "url": "https://www.cepea.org.br/en/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": null,
+      "description": "Reference prices for Brazilian cattle, soybeans, maize, sugar, coffee and other products, widely used to settle contracts.",
+      "group": "latam",
+      "holds": [
+        "prices"
+      ],
+      "grain": "aggregate",
+      "updates": "Daily",
+      "cadence": "monthly-or-faster",
+      "covers": "Brazilian farm commodities",
+      "formats": "Web tables",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "The site blocks automated readers. The address would not open to a reader on the day; the description is from general knowledge."
+    },
+    {
+      "id": "cl-odepa",
+      "name": "ODEPA",
+      "custodian": "Chile, Office of Agricultural Studies and Policies",
+      "jurisdiction": "cl",
+      "located_in": null,
+      "domain": "markets",
+      "url": "https://www.odepa.gob.cl/",
+      "access": [
+        "Search",
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Wholesale, producer, consumer and input prices, foreign trade and production statistics for Chilean agriculture.",
+      "group": "latam",
+      "holds": [
+        "prices",
+        "trade",
+        "production"
+      ],
+      "grain": "aggregate",
+      "updates": "Not stated",
+      "cadence": "monthly-or-faster",
+      "covers": "Chile",
+      "formats": "Web tables, dashboards, digital library",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "za-sagis",
+      "name": "SAGIS",
+      "custodian": "South African Grain Information Service",
+      "jurisdiction": "za",
+      "located_in": null,
+      "domain": "markets",
+      "url": "https://www.sagis.org.za/",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Producer deliveries, imports and exports, monthly balances, parity prices and import tariffs for South African grains and oilseeds.",
+      "group": "africa",
+      "holds": [
+        "stocks",
+        "trade",
+        "prices"
+      ],
+      "grain": "aggregate",
+      "updates": "Weekly and monthly",
+      "cadence": "monthly-or-faster",
+      "covers": "Grains and oilseeds in South Africa",
+      "formats": "Web tables",
+      "licence": "May be reproduced with the source acknowledged",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "ratin",
+      "name": "RATIN",
+      "custodian": "Eastern Africa Grain Council",
+      "jurisdiction": "multi",
+      "located_in": null,
+      "domain": "markets",
+      "url": "https://ratin.net/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "Grain prices and cross-border trade volumes for eastern African markets.",
+      "group": "africa",
+      "holds": [
+        "prices",
+        "trade"
+      ],
+      "grain": "aggregate",
+      "updates": "Daily",
+      "cadence": "monthly-or-faster",
+      "covers": "Grain markets in eastern Africa",
+      "formats": "Web tables",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "The page is a script-only application, so this description draws on general knowledge."
+    },
+    {
+      "id": "trase",
+      "name": "Trase",
+      "custodian": "Trase",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "markets",
+      "url": "https://trase.earth/",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Maps of who trades which commodity from which producing region, and how exposed each trader is to deforestation.",
+      "group": "cross",
+      "holds": [
+        "trade",
+        "deforestation"
+      ],
+      "grain": "aggregate",
+      "updates": "Not stated",
+      "cadence": "annual",
+      "covers": "Commodity supply chains such as soy, beef and palm oil from Brazil and Indonesia",
+      "formats": "Explorer, downloads",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": null
+    }
+  ]
+}

@@ -1,0 +1,438 @@
+{
+  "name": "agriculture.nexus",
+  "edition": "International",
+  "version": "1.0.0",
+  "checked": "2026-11-30",
+  "group": {
+    "id": "asia",
+    "name": "Asia",
+    "includes": "Japan, Korea, India, Indonesia, the Philippines, Taiwan and the ASEAN food security system."
+  },
+  "count": 13,
+  "sources": [
+    {
+      "id": "jp-e-stat-api",
+      "name": "e-Stat API",
+      "custodian": "Statistics Bureau of Japan",
+      "jurisdiction": "jp",
+      "located_in": null,
+      "domain": "production",
+      "url": "https://www.e-stat.go.jp/api/en",
+      "access": [
+        "API"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": true,
+      "checked": "2026-11-30",
+      "description": "Japan's government statistics portal as an API, which carries the farm ministry's surveys and the agriculture census.",
+      "group": "asia",
+      "holds": [
+        "production",
+        "area",
+        "livestock",
+        "census"
+      ],
+      "grain": "aggregate",
+      "updates": "By statistic",
+      "cadence": "irregular",
+      "covers": "Japan",
+      "formats": "API",
+      "licence": "Terms of use on the site",
+      "terms": "free",
+      "status": null,
+      "note": "Registration is required."
+    },
+    {
+      "id": "jp-fude-polygon",
+      "name": "Fude Polygon",
+      "custodian": "Japan MAFF, Statistics Department",
+      "jurisdiction": "jp",
+      "located_in": null,
+      "domain": "production",
+      "url": "https://www.maff.go.jp/j/tokei/porigon/",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Outlines of the individual parcels of farmland in Japan, for use in GIS.",
+      "group": "asia",
+      "holds": [
+        "parcels"
+      ],
+      "grain": "site",
+      "updates": "Annual; fiscal 2026 data was added on 26 May 2026",
+      "cadence": "annual",
+      "covers": "Farmland across Japan",
+      "formats": "GIS files",
+      "licence": "Ministry terms of use for the data",
+      "terms": "free",
+      "status": null,
+      "note": "No registration is needed. The terms were revised on 29 September 2026. The page is in Japanese."
+    },
+    {
+      "id": "in-upag",
+      "name": "UPAg",
+      "custodian": "India, Department of Agriculture and Farmers Welfare",
+      "jurisdiction": "in",
+      "located_in": null,
+      "domain": "production",
+      "url": "https://upag.gov.in/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "The Unified Portal for Agricultural Statistics, which brings crop estimates, prices and trade from several Indian agencies together.",
+      "group": "asia",
+      "holds": [
+        "production",
+        "area",
+        "yield",
+        "prices",
+        "trade"
+      ],
+      "grain": "aggregate",
+      "updates": "Not stated",
+      "cadence": "monthly-or-faster",
+      "covers": "India",
+      "formats": "Dashboards",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "The page is a script-only application, so this description draws on general knowledge."
+    },
+    {
+      "id": "in-icrisat-district-data",
+      "name": "District Level Database",
+      "custodian": "ICRISAT",
+      "jurisdiction": "in",
+      "located_in": null,
+      "domain": "production",
+      "url": "http://data.icrisat.org/dld/",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": null,
+      "description": "Long-run district-level series for Indian agriculture: area, production, yield, prices, inputs and rainfall.",
+      "group": "asia",
+      "holds": [
+        "production",
+        "area",
+        "yield",
+        "prices"
+      ],
+      "grain": "aggregate",
+      "updates": "Not stated",
+      "cadence": "irregular",
+      "covers": "Districts of India",
+      "formats": "Data files",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "The address would not open to a reader on the day; the description is from general knowledge."
+    },
+    {
+      "id": "id-bps-webapi",
+      "name": "BPS WebAPI",
+      "custodian": "BPS-Statistics Indonesia",
+      "jurisdiction": "id",
+      "located_in": null,
+      "domain": "production",
+      "url": "https://webapi.bps.go.id/developer/",
+      "access": [
+        "API"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": true,
+      "checked": "2026-11-30",
+      "description": "Indonesia's official statistics as an API: publications, press releases and static and dynamic tables.",
+      "group": "asia",
+      "holds": [
+        "production",
+        "area",
+        "livestock",
+        "prices"
+      ],
+      "grain": "aggregate",
+      "updates": "By table",
+      "cadence": "irregular",
+      "covers": "Indonesia",
+      "formats": "JSON",
+      "licence": "Free with attribution and rate limits",
+      "terms": "free",
+      "status": null,
+      "note": "Registration is required and a token is issued on approval."
+    },
+    {
+      "id": "ph-openstat",
+      "name": "OpenSTAT",
+      "custodian": "Philippine Statistics Authority",
+      "jurisdiction": "ph",
+      "located_in": null,
+      "domain": "production",
+      "url": "https://openstat.psa.gov.ph/",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "The Philippine statistics database, with crops, livestock, farm prices and food security indicators.",
+      "group": "asia",
+      "holds": [
+        "production",
+        "area",
+        "livestock",
+        "prices",
+        "food security"
+      ],
+      "grain": "aggregate",
+      "updates": "Not stated",
+      "cadence": "irregular",
+      "covers": "Philippines",
+      "formats": "Web tables",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "The page read on the day described itself as CountrySTAT Philippines. The page read on the day said little, so part of this description is from general knowledge."
+    },
+    {
+      "id": "asean-afsis",
+      "name": "AFSIS",
+      "custodian": "ASEAN Food Security Information System",
+      "jurisdiction": "multi",
+      "located_in": null,
+      "domain": "production",
+      "url": "https://www.aptfsis.org/",
+      "access": [
+        "Search",
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Supply and outlook figures for rice, maize, sugarcane, soybean and cassava in ASEAN and its three partners.",
+      "group": "asia",
+      "holds": [
+        "production",
+        "stocks",
+        "forecasts",
+        "food security"
+      ],
+      "grain": "aggregate",
+      "updates": "Monthly reports; the latest on the day was November 2026",
+      "cadence": "monthly-or-faster",
+      "covers": "ASEAN members with China, Japan and Korea",
+      "formats": "Statistical database, reports",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "jp-maff-statistics",
+      "name": "MAFF statistics",
+      "custodian": "Japan, Ministry of Agriculture, Forestry and Fisheries",
+      "jurisdiction": "jp",
+      "located_in": null,
+      "domain": "production",
+      "url": "https://www.maff.go.jp/e/data/stat/index.html",
+      "access": [
+        "Download",
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "The statistical yearbook, the Census of Agriculture and Forestry for 2015 and 2020 and survey results.",
+      "group": "asia",
+      "holds": [
+        "production",
+        "area",
+        "livestock",
+        "census"
+      ],
+      "grain": "aggregate",
+      "updates": "By survey",
+      "cadence": "annual",
+      "covers": "Japan",
+      "formats": "Report tables; the e-Stat portal",
+      "licence": "Ministry terms of use",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "kr-kamis",
+      "name": "KAMIS Open API",
+      "custodian": "Korea Agro-Fisheries & Food Trade Corporation",
+      "jurisdiction": "kr",
+      "located_in": null,
+      "domain": "markets",
+      "url": "https://www.kamis.or.kr/customer/reference/openapi_list.do",
+      "access": [
+        "API"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": true,
+      "checked": "2026-11-30",
+      "description": "Daily retail and wholesale prices of agricultural, livestock and fishery products in Korean markets.",
+      "group": "asia",
+      "holds": [
+        "prices"
+      ],
+      "grain": "aggregate",
+      "updates": "Daily",
+      "cadence": "monthly-or-faster",
+      "covers": "Retail and wholesale prices of farm, livestock and fishery products in Korea",
+      "formats": "API responses",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "A key is issued on application or through Korea's public data portal."
+    },
+    {
+      "id": "in-agmarknet",
+      "name": "Agmarknet",
+      "custodian": "India, Directorate of Marketing and Inspection",
+      "jurisdiction": "in",
+      "located_in": null,
+      "domain": "markets",
+      "url": "https://agmarknet.gov.in/",
+      "access": [
+        "Search",
+        "API"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": null,
+      "checked": null,
+      "description": "Daily prices and arrivals by commodity and market for India's regulated wholesale markets.",
+      "group": "asia",
+      "holds": [
+        "prices"
+      ],
+      "grain": "aggregate",
+      "updates": "Daily",
+      "cadence": "monthly-or-faster",
+      "covers": "Regulated markets across India",
+      "formats": "Web reports; a feed on data.gov.in",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "The feed on data.gov.in would not open either. The address would not open to a reader on the day; the description is from general knowledge."
+    },
+    {
+      "id": "tw-moa-open-data",
+      "name": "Ministry of Agriculture open data",
+      "custodian": "Taiwan Ministry of Agriculture",
+      "jurisdiction": "tw",
+      "located_in": null,
+      "domain": "markets",
+      "url": "https://data.moa.gov.tw/",
+      "access": [
+        "API",
+        "Download"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": null,
+      "checked": null,
+      "description": "Open data from Taiwan's agriculture ministry, including daily wholesale market transactions.",
+      "group": "asia",
+      "holds": [
+        "prices",
+        "production",
+        "pesticides"
+      ],
+      "grain": "aggregate",
+      "updates": "Daily for market prices",
+      "cadence": "monthly-or-faster",
+      "covers": "Taiwan",
+      "formats": "JSON, CSV",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "The address would not open to a reader on the day; the description is from general knowledge."
+    },
+    {
+      "id": "jp-naro-genebank",
+      "name": "NARO Genebank",
+      "custodian": "NARO",
+      "jurisdiction": "jp",
+      "located_in": null,
+      "domain": "inputs",
+      "url": "https://www.gene.affrc.go.jp/index_en.php",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "Search systems for Japan's plant and microorganism genetic resources, which are distributed on application.",
+      "group": "asia",
+      "holds": [
+        "genetic resources"
+      ],
+      "grain": "entry",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Japan's national collections",
+      "formats": "Web search",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "Distribution resumed on 22 April 2026."
+    },
+    {
+      "id": "jp-wagri",
+      "name": "WAGRI",
+      "custodian": "NARO",
+      "jurisdiction": "jp",
+      "located_in": null,
+      "domain": "models",
+      "url": "https://wagri.naro.go.jp/",
+      "access": [
+        "API"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": true,
+      "checked": "2026-11-30",
+      "description": "Japan's agricultural data platform: one set of APIs for weather, farmland, growth forecasts, market prices, pesticides and farm machinery.",
+      "group": "asia",
+      "holds": [
+        "weather",
+        "soil",
+        "prices",
+        "pesticides",
+        "machine data",
+        "forecasts"
+      ],
+      "grain": "catalogue",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Japan",
+      "formats": "APIs for members",
+      "licence": "Membership terms",
+      "terms": "restricted",
+      "status": "not-open",
+      "note": "Open to members, chiefly software vendors and machinery makers."
+    }
+  ]
+}

@@ -1,0 +1,238 @@
+{
+  "name": "agriculture.nexus",
+  "edition": "International",
+  "version": "1.0.0",
+  "checked": "2026-11-30",
+  "group": {
+    "id": "canada",
+    "name": "Canada",
+    "includes": "Statistics Canada, Agriculture and Agri-Food Canada, the Canadian Grain Commission, Health Canada and Environment and Climate Change Canada."
+  },
+  "count": 7,
+  "sources": [
+    {
+      "id": "ca-statcan-wds",
+      "name": "Statistics Canada Web Data Service",
+      "custodian": "Statistics Canada",
+      "jurisdiction": "ca",
+      "located_in": null,
+      "domain": "production",
+      "url": "https://www.statcan.gc.ca/en/developers/wds",
+      "access": [
+        "API",
+        "Download"
+      ],
+      "standards": [
+        "SDMX",
+        "REST"
+      ],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "Programmatic access to every Statistics Canada table, the Census of Agriculture and the crop and livestock surveys among them.",
+      "group": "canada",
+      "holds": [
+        "production",
+        "area",
+        "livestock",
+        "census",
+        "prices",
+        "farm accounts"
+      ],
+      "grain": "aggregate",
+      "updates": "Each business day",
+      "cadence": "monthly-or-faster",
+      "covers": "Canada",
+      "formats": "CSV, SDMX",
+      "licence": "Statistics Canada Open Licence",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "ca-annual-crop-inventory",
+      "name": "Annual Crop Inventory",
+      "custodian": "Agriculture and Agri-Food Canada",
+      "jurisdiction": "ca",
+      "located_in": null,
+      "domain": "production",
+      "url": "https://open.canada.ca/data/en/dataset/ba2645d5-4458-414d-b196-6303ac06c1c9",
+      "access": [
+        "API",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "A yearly map of crop types across Canada's farmland, with a stated target accuracy of at least 85 per cent.",
+      "group": "canada",
+      "holds": [
+        "crop maps"
+      ],
+      "grain": "mapped",
+      "updates": "Annual; last modified 21 August 2026",
+      "cadence": "annual",
+      "covers": "Canada at 30 m, 2009 to 2025",
+      "formats": "GeoTIFF, map service",
+      "licence": "Open Government Licence - Canada",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "ca-drought-monitor",
+      "name": "Canadian Drought Monitor",
+      "custodian": "Agriculture and Agri-Food Canada",
+      "jurisdiction": "ca",
+      "located_in": null,
+      "domain": "conditions",
+      "url": "https://agriculture.canada.ca/en/agricultural-production/weather/canadian-drought-monitor",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Monthly maps and regional notes that rate drought across Canada from abnormally dry to exceptional.",
+      "group": "canada",
+      "holds": [
+        "drought"
+      ],
+      "grain": "mapped",
+      "updates": "Monthly; the latest assessment on the day was for 31 October 2026",
+      "cadence": "monthly-or-faster",
+      "covers": "Canada",
+      "formats": "Maps, historic data as open data",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "ca-msc-geomet",
+      "name": "MSC GeoMet",
+      "custodian": "Environment and Climate Change Canada",
+      "jurisdiction": "ca",
+      "located_in": null,
+      "domain": "conditions",
+      "url": "https://eccc-msc.github.io/open-data/msc-geomet/readme_en/",
+      "access": [
+        "API"
+      ],
+      "standards": [
+        "WMS",
+        "WCS",
+        "OGC API",
+        "STAC"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Weather, climate and water data from Canada's weather service through open geospatial web services.",
+      "group": "canada",
+      "holds": [
+        "weather",
+        "climate",
+        "water"
+      ],
+      "grain": "mapped",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Canada, with global model output",
+      "formats": "OGC services",
+      "licence": "Free and anonymous access; see publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "ca-cansis",
+      "name": "Canadian Soil Information Service",
+      "custodian": "Agriculture and Agri-Food Canada",
+      "jurisdiction": "ca",
+      "located_in": null,
+      "domain": "conditions",
+      "url": "https://sis.agr.gc.ca/cansis/",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "The National Soil Database, the Soil Landscapes of Canada and compiled detailed soil surveys.",
+      "group": "canada",
+      "holds": [
+        "soil"
+      ],
+      "grain": "mapped",
+      "updates": "Not stated; the page was modified on 27 November 2024",
+      "cadence": "irregular",
+      "covers": "Canada",
+      "formats": "Soil databases and maps",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "ca-grain-statistics",
+      "name": "Canadian Grain Commission statistics",
+      "custodian": "Canadian Grain Commission",
+      "jurisdiction": "ca",
+      "located_in": null,
+      "domain": "markets",
+      "url": "https://www.grainscanada.gc.ca/en/grain-research/statistics/",
+      "access": [
+        "Download",
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Producer deliveries, handling and exports of Canadian grain, current and historical.",
+      "group": "canada",
+      "holds": [
+        "stocks",
+        "trade"
+      ],
+      "grain": "aggregate",
+      "updates": "Through the crop year",
+      "cadence": "monthly-or-faster",
+      "covers": "Canadian grain",
+      "formats": "Reports and tables",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "ca-pmra-label-search",
+      "name": "Pesticide Label Search",
+      "custodian": "Health Canada, Pest Management Regulatory Agency",
+      "jurisdiction": "ca",
+      "located_in": null,
+      "domain": "inputs",
+      "url": "https://pr-rp.hc-sc.gc.ca/ls-re/index-eng.php",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Label information for every pesticide registered in Canada, searchable by product, ingredient or registrant.",
+      "group": "canada",
+      "holds": [
+        "pesticides"
+      ],
+      "grain": "entry",
+      "updates": "Not stated",
+      "cadence": "monthly-or-faster",
+      "covers": "Pesticides registered in Canada",
+      "formats": "Web search, mobile app",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "The agency says the search does not replace the printed label."
+    }
+  ]
+}

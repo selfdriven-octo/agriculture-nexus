@@ -1,0 +1,315 @@
+{
+  "name": "agriculture.nexus",
+  "edition": "International",
+  "version": "1.0.0",
+  "checked": "2026-11-30",
+  "description": "Interface and data standards named in the standards field of one or more sources, with the ids of those sources.",
+  "count": 36,
+  "standards": [
+    {
+      "standard": "ADAPT",
+      "sources": [
+        "aggateway-adapt"
+      ]
+    },
+    {
+      "standard": "BrAPI",
+      "sources": [
+        "brapi"
+      ]
+    },
+    {
+      "standard": "CAP",
+      "sources": [
+        "us-nws-api"
+      ]
+    },
+    {
+      "standard": "CKAN",
+      "sources": [
+        "ar-datos-agroindustria",
+        "wfp-food-prices",
+        "br-agrofit"
+      ]
+    },
+    {
+      "standard": "Dataverse",
+      "sources": [
+        "cimmyt-research-data"
+      ]
+    },
+    {
+      "standard": "DDI",
+      "sources": [
+        "fao-microdata",
+        "wb-lsms-isa",
+        "rw-nisr-microdata"
+      ]
+    },
+    {
+      "standard": "DOI",
+      "sources": [
+        "itpgrfa-glis"
+      ]
+    },
+    {
+      "standard": "GeoJSON",
+      "sources": [
+        "us-nws-api",
+        "ipc-api",
+        "fiboa"
+      ]
+    },
+    {
+      "standard": "GeoParquet",
+      "sources": [
+        "fields-of-the-world",
+        "fiboa"
+      ]
+    },
+    {
+      "standard": "HS",
+      "sources": [
+        "un-comtrade"
+      ]
+    },
+    {
+      "standard": "ICASA",
+      "sources": [
+        "dssat-icasa"
+      ]
+    },
+    {
+      "standard": "INSPIRE",
+      "sources": [
+        "eu-farm-parcels-hvd"
+      ]
+    },
+    {
+      "standard": "IPC",
+      "sources": [
+        "ipc-api",
+        "us-fews-net"
+      ]
+    },
+    {
+      "standard": "ISO 11783",
+      "sources": [
+        "isobus-data-dictionary",
+        "aef-isobus-database"
+      ]
+    },
+    {
+      "standard": "JSON Schema",
+      "sources": [
+        "nz-datalinker",
+        "icar-animal-data-exchange"
+      ]
+    },
+    {
+      "standard": "MCPD",
+      "sources": [
+        "fao-wiews",
+        "eurisco",
+        "us-grin-global",
+        "genesys"
+      ]
+    },
+    {
+      "standard": "MIAPPE",
+      "sources": [
+        "miappe"
+      ]
+    },
+    {
+      "standard": "NetCDF",
+      "sources": [
+        "eu-agera5",
+        "us-prism"
+      ]
+    },
+    {
+      "standard": "OAI-PMH",
+      "sources": [
+        "efsa-knowledge-junction"
+      ]
+    },
+    {
+      "standard": "OBO",
+      "sources": [
+        "crop-ontology"
+      ]
+    },
+    {
+      "standard": "OData",
+      "sources": [
+        "nl-cbs-open-data"
+      ]
+    },
+    {
+      "standard": "OGC API",
+      "sources": [
+        "nl-brp",
+        "uk-crome",
+        "ca-msc-geomet"
+      ]
+    },
+    {
+      "standard": "OpenAPI",
+      "sources": [
+        "eu-agri-food-data-portal",
+        "de-bvl-psm-api",
+        "brapi",
+        "icar-animal-data-exchange"
+      ]
+    },
+    {
+      "standard": "openEO",
+      "sources": [
+        "copernicus-data-space"
+      ]
+    },
+    {
+      "standard": "PxWeb",
+      "sources": [
+        "fi-luke"
+      ]
+    },
+    {
+      "standard": "RDF",
+      "sources": [
+        "crop-ontology"
+      ]
+    },
+    {
+      "standard": "REST",
+      "sources": [
+        "faostat",
+        "eurostat-agriculture",
+        "de-genesis",
+        "us-nass-quick-stats",
+        "us-ers-data-products",
+        "ca-statcan-wds",
+        "jp-e-stat-api",
+        "id-bps-webapi",
+        "br-ibge-sidra",
+        "es-aemet-opendata",
+        "uk-met-office-datahub",
+        "us-soil-data-access",
+        "us-nws-api",
+        "us-drought-monitor",
+        "us-nasa-power",
+        "us-openet",
+        "au-silo",
+        "au-wa-dpird-apis",
+        "isdasoil",
+        "open-meteo",
+        "un-comtrade",
+        "eu-agri-food-data-portal",
+        "us-ams-market-news",
+        "us-fas-data",
+        "us-cftc-cot",
+        "kr-kamis",
+        "in-agmarknet",
+        "tw-moa-open-data",
+        "eu-pesticides-database",
+        "efsa-knowledge-junction",
+        "de-bvl-psm-api",
+        "us-epa-ppls",
+        "genesys",
+        "fao-agrovoc",
+        "eppo-codes",
+        "us-nal-thesaurus",
+        "jp-wagri",
+        "br-embrapa-agroapi",
+        "crop-ontology",
+        "agroportal",
+        "brapi",
+        "deere-operations-center-api",
+        "global-nature-watch"
+      ]
+    },
+    {
+      "standard": "SDMX",
+      "sources": [
+        "eurostat-agriculture",
+        "ca-statcan-wds",
+        "au-abs-agriculture",
+        "oecd-pse"
+      ]
+    },
+    {
+      "standard": "SKOS",
+      "sources": [
+        "fao-agrovoc",
+        "fao-caliper",
+        "us-nal-thesaurus",
+        "cab-thesaurus"
+      ]
+    },
+    {
+      "standard": "SPARQL",
+      "sources": [
+        "eu-farm-parcels-hvd",
+        "fao-agrovoc",
+        "fao-caliper",
+        "agroportal"
+      ]
+    },
+    {
+      "standard": "SQL",
+      "sources": [
+        "us-soil-data-access"
+      ]
+    },
+    {
+      "standard": "STAC",
+      "sources": [
+        "copernicus-data-space",
+        "ca-msc-geomet",
+        "au-digital-earth-australia"
+      ]
+    },
+    {
+      "standard": "WCS",
+      "sources": [
+        "copernicus-drought-observatory",
+        "ca-msc-geomet",
+        "au-slga",
+        "digital-earth-africa",
+        "isric-soilgrids"
+      ]
+    },
+    {
+      "standard": "WFS",
+      "sources": [
+        "nl-brp",
+        "uk-crome",
+        "nz-lris",
+        "isric-wosis"
+      ]
+    },
+    {
+      "standard": "WMS",
+      "sources": [
+        "nl-brp",
+        "ch-foag-open-data",
+        "es-sigpac",
+        "uk-crome",
+        "copernicus-drought-observatory",
+        "ca-msc-geomet",
+        "au-slga",
+        "au-digital-earth-australia",
+        "nz-lris",
+        "digital-earth-africa",
+        "isric-soilgrids"
+      ]
+    },
+    {
+      "standard": "WMTS",
+      "sources": [
+        "ch-foag-open-data"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,785 @@
+{
+  "name": "agriculture.nexus",
+  "edition": "International",
+  "version": "1.0.0",
+  "checked": "2026-11-30",
+  "group": {
+    "id": "europe",
+    "name": "European countries",
+    "includes": "France, Germany, the Netherlands, Denmark, Sweden, Norway, Finland, Switzerland, Spain, Italy and Ireland, with EPPO and the European genebank catalogue."
+  },
+  "count": 24,
+  "sources": [
+    {
+      "id": "fr-rpg",
+      "name": "Registre parcellaire graphique",
+      "custodian": "IGN and ASP",
+      "jurisdiction": "fr",
+      "located_in": null,
+      "domain": "production",
+      "url": "https://cartes.gouv.fr/rechercher-une-donnee/dataset/IGNF_RPG",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "The outline of every declared farm parcel in France and what was grown on it, drawn from farmers' aid declarations.",
+      "group": "europe",
+      "holds": [
+        "parcels",
+        "crop maps"
+      ],
+      "grain": "site",
+      "updates": "Annual",
+      "cadence": "annual",
+      "covers": "Farm parcels declared for aid in France, with the main crop group",
+      "formats": "Vector files",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "The former geoservices address now redirects to cartes.gouv.fr. General knowledge says the data carries France's Licence Ouverte. The page is a script-only application, so this description draws on general knowledge."
+    },
+    {
+      "id": "fr-agreste",
+      "name": "Agreste",
+      "custodian": "French Ministry of Agriculture, statistics service",
+      "jurisdiction": "fr",
+      "located_in": null,
+      "domain": "production",
+      "url": "https://agreste.agriculture.gouv.fr/agreste-web/",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "French agricultural statistics: short-term series, the yearly farm statistics, farm accounts and the 2020 census.",
+      "group": "europe",
+      "holds": [
+        "production",
+        "area",
+        "livestock",
+        "census",
+        "farm accounts",
+        "prices"
+      ],
+      "grain": "aggregate",
+      "updates": "Continuous; latest release 27 November 2026",
+      "cadence": "monthly-or-faster",
+      "covers": "France, by region and department",
+      "formats": "Interactive tables, long series, maps",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "de-genesis",
+      "name": "GENESIS-Online",
+      "custodian": "Destatis",
+      "jurisdiction": "de",
+      "located_in": null,
+      "domain": "production",
+      "url": "https://www-genesis.destatis.de/datenbank/online",
+      "access": [
+        "API",
+        "Download",
+        "Search"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": null,
+      "checked": null,
+      "description": "Germany's official statistics database, with the agricultural census and the crop and livestock statistics.",
+      "group": "europe",
+      "holds": [
+        "production",
+        "area",
+        "livestock",
+        "census"
+      ],
+      "grain": "aggregate",
+      "updates": "By statistic",
+      "cadence": "annual",
+      "covers": "Germany, by state",
+      "formats": "Tables, API",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "The address would not open to a reader on the day; the description is from general knowledge."
+    },
+    {
+      "id": "nl-brp",
+      "name": "Basisregistratie Gewaspercelen",
+      "custodian": "RVO, served by PDOK",
+      "jurisdiction": "nl",
+      "located_in": null,
+      "domain": "production",
+      "url": "https://www.pdok.nl/introductie/-/article/basisregistratie-gewaspercelen-brp-",
+      "access": [
+        "API",
+        "Download"
+      ],
+      "standards": [
+        "WMS",
+        "WFS",
+        "OGC API"
+      ],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "The Dutch register of crop parcels: where each parcel lies and what grows on it.",
+      "group": "europe",
+      "holds": [
+        "parcels",
+        "crop maps"
+      ],
+      "grain": "site",
+      "updates": "Annual, as at 15 May",
+      "cadence": "annual",
+      "covers": "Every farm parcel in the Netherlands, with its crop",
+      "formats": "Map services, ATOM download",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "nl-cbs-open-data",
+      "name": "CBS open data",
+      "custodian": "Statistics Netherlands",
+      "jurisdiction": "nl",
+      "located_in": null,
+      "domain": "production",
+      "url": "https://www.cbs.nl/en-gb/our-services/open-data",
+      "access": [
+        "API",
+        "Download"
+      ],
+      "standards": [
+        "OData"
+      ],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "Every StatLine table as a machine-readable dataset, including the yearly agricultural census.",
+      "group": "europe",
+      "holds": [
+        "production",
+        "area",
+        "livestock",
+        "census"
+      ],
+      "grain": "aggregate",
+      "updates": "By table",
+      "cadence": "annual",
+      "covers": "The Netherlands",
+      "formats": "OData feeds",
+      "licence": "CC BY 4.0",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "dk-fields",
+      "name": "Marker og markblokke",
+      "custodian": "Danish Agricultural Agency",
+      "jurisdiction": "dk",
+      "located_in": null,
+      "domain": "production",
+      "url": "https://landbrugsgeodata.fvm.dk/",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Denmark's declared fields and the reference blocks they sit in, one file per year.",
+      "group": "europe",
+      "holds": [
+        "parcels",
+        "crop maps"
+      ],
+      "grain": "site",
+      "updates": "Annual",
+      "cadence": "annual",
+      "covers": "Fields from 2008 to 2026 and field blocks from 2005 to 2027",
+      "formats": "ZIP files",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "se-jordbruksverket",
+      "name": "Jordbruksverket statistics database",
+      "custodian": "Swedish Board of Agriculture",
+      "jurisdiction": "se",
+      "located_in": null,
+      "domain": "production",
+      "url": "https://jordbruksverket.se/om-jordbruksverket/jordbruksverkets-officiella-statistik",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "Sweden's official statistics on agriculture, horticulture and aquaculture.",
+      "group": "europe",
+      "holds": [
+        "production",
+        "area",
+        "livestock",
+        "prices"
+      ],
+      "grain": "aggregate",
+      "updates": "By statistic",
+      "cadence": "annual",
+      "covers": "Sweden",
+      "formats": "Statistical database",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "fi-luke",
+      "name": "Luke statistics",
+      "custodian": "Natural Resources Institute Finland",
+      "jurisdiction": "fi",
+      "located_in": null,
+      "domain": "production",
+      "url": "https://www.luke.fi/en/statistics",
+      "access": [
+        "API",
+        "Search",
+        "Download"
+      ],
+      "standards": [
+        "PxWeb"
+      ],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "Finland's food and natural resource statistics from farming, forestry, fishing and game.",
+      "group": "europe",
+      "holds": [
+        "production",
+        "area",
+        "livestock",
+        "prices",
+        "farm accounts"
+      ],
+      "grain": "aggregate",
+      "updates": "By statistic",
+      "cadence": "annual",
+      "covers": "Finland",
+      "formats": "Statistics database",
+      "licence": "Terms of use on the site",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "ch-foag-open-data",
+      "name": "FOAG on opendata.swiss",
+      "custodian": "Swiss Federal Office for Agriculture",
+      "jurisdiction": "ch",
+      "located_in": null,
+      "domain": "production",
+      "url": "https://opendata.swiss/en/organization/bundesamt-fur-landwirtschaft-blw",
+      "access": [
+        "API",
+        "Download"
+      ],
+      "standards": [
+        "WMS",
+        "WMTS"
+      ],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "The Swiss agriculture office's catalogue on the national open data portal, from agricultural zone boundaries onward.",
+      "group": "europe",
+      "holds": [
+        "land use",
+        "prices",
+        "payments"
+      ],
+      "grain": "catalogue",
+      "updates": "By dataset",
+      "cadence": "irregular",
+      "covers": "122 datasets about Swiss agriculture",
+      "formats": "Map services, API, JSON",
+      "licence": "Set per dataset",
+      "terms": "free",
+      "status": null,
+      "note": "The address of the Swiss agricultural report would not open on the day."
+    },
+    {
+      "id": "es-sigpac",
+      "name": "SIGPAC",
+      "custodian": "Spanish Ministry of Agriculture and FEGA",
+      "jurisdiction": "es",
+      "located_in": null,
+      "domain": "production",
+      "url": "https://www.mapa.gob.es/es/agricultura/temas/sistema-de-informacion-geografica-de-parcelas-agricolas-sigpac-/default.aspx",
+      "access": [
+        "Search"
+      ],
+      "standards": [
+        "WMS"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Spain's geographic register of farm parcels, used to check aid declarations.",
+      "group": "europe",
+      "holds": [
+        "parcels",
+        "land use"
+      ],
+      "grain": "site",
+      "updates": "Not stated",
+      "cadence": "annual",
+      "covers": "Parcels declared for area-based aid in Spain",
+      "formats": "National and regional viewers, WMS",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "ie-cso-agriculture",
+      "name": "CSO agriculture statistics",
+      "custodian": "Central Statistics Office, Ireland",
+      "jurisdiction": "ie",
+      "located_in": null,
+      "domain": "production",
+      "url": "https://www.cso.ie/en/statistics/agriculture/",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "Irish statistics on crops and livestock, farm structure, agricultural prices, meat and milk, and the economic accounts.",
+      "group": "europe",
+      "holds": [
+        "production",
+        "area",
+        "livestock",
+        "prices",
+        "census"
+      ],
+      "grain": "aggregate",
+      "updates": "By release",
+      "cadence": "annual",
+      "covers": "Ireland",
+      "formats": "Statistics database",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "fr-meteo-france",
+      "name": "Météo-France open data",
+      "custodian": "Météo-France",
+      "jurisdiction": "fr",
+      "located_in": null,
+      "domain": "conditions",
+      "url": "https://meteo.data.gouv.fr/",
+      "access": [
+        "API",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "Observations, climate records and forecast model output from the French weather service.",
+      "group": "europe",
+      "holds": [
+        "weather",
+        "climate"
+      ],
+      "grain": "site",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "France",
+      "formats": "Files, API",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "General knowledge says the public data became free of charge in January 2024. The page is a script-only application, so this description draws on general knowledge."
+    },
+    {
+      "id": "de-dwd-open-data",
+      "name": "DWD Open Data Server",
+      "custodian": "Deutscher Wetterdienst",
+      "jurisdiction": "de",
+      "located_in": null,
+      "domain": "conditions",
+      "url": "https://opendata.dwd.de/",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "A file server of German weather and climate data. Its Climate Data Center folder holds station observations, grids and regional averages.",
+      "group": "europe",
+      "holds": [
+        "weather",
+        "climate"
+      ],
+      "grain": "site",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Germany, with model output beyond",
+      "formats": "Files in directories: observations, grids and regional averages",
+      "licence": "Terms of use files in each folder",
+      "terms": "free",
+      "status": null,
+      "note": "DWD's page about the server blocks automated readers."
+    },
+    {
+      "id": "es-aemet-opendata",
+      "name": "AEMET OpenData",
+      "custodian": "AEMET",
+      "jurisdiction": "es",
+      "located_in": null,
+      "domain": "conditions",
+      "url": "https://opendata.aemet.es/centrodedescargas/inicio",
+      "access": [
+        "API"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "Observations, forecasts and climate records from the Spanish weather agency.",
+      "group": "europe",
+      "holds": [
+        "weather",
+        "climate"
+      ],
+      "grain": "site",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Spain",
+      "formats": "API",
+      "licence": "Use and reproduction allowed with AEMET named as author",
+      "terms": "open",
+      "status": null,
+      "note": "The page offers an API key on request."
+    },
+    {
+      "id": "ie-soil-information-system",
+      "name": "Irish Soil Information System",
+      "custodian": "Teagasc and the Environmental Protection Agency",
+      "jurisdiction": "ie",
+      "located_in": null,
+      "domain": "conditions",
+      "url": "http://gis.teagasc.ie/soils/",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "A national soil map with a database of the properties of each soil series.",
+      "group": "europe",
+      "holds": [
+        "soil"
+      ],
+      "grain": "mapped",
+      "updates": "Launched on 15 September 2014",
+      "cadence": "irregular",
+      "covers": "Ireland at 1:250,000",
+      "formats": "Map viewer, downloads",
+      "licence": "Terms on the site; no licence named",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "it-ismea-mercati",
+      "name": "ISMEA Mercati",
+      "custodian": "ISMEA",
+      "jurisdiction": "it",
+      "located_in": null,
+      "domain": "markets",
+      "url": "https://www.ismeamercati.it/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "Farm-gate, wholesale and international prices, production costs and trade for Italy's agri-food sectors.",
+      "group": "europe",
+      "holds": [
+        "prices",
+        "trade"
+      ],
+      "grain": "aggregate",
+      "updates": "Weekly",
+      "cadence": "monthly-or-faster",
+      "covers": "Italian agri-food sectors",
+      "formats": "Online databases",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "Part of the site sits behind registration. ISMEA says content derived by AI from its data is not official."
+    },
+    {
+      "id": "ch-agrarmarktdaten",
+      "name": "Agrarmarktdaten",
+      "custodian": "Swiss Federal Office for Agriculture",
+      "jurisdiction": "ch",
+      "located_in": null,
+      "domain": "markets",
+      "url": "https://www.agrarmarktdaten.ch/",
+      "access": [
+        "Download",
+        "Search"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "Prices and quantities along the Swiss value chain from farm to shop, for milk, meat, grain, potatoes, fruit and vegetables, eggs and oilseeds.",
+      "group": "europe",
+      "holds": [
+        "prices"
+      ],
+      "grain": "aggregate",
+      "updates": "By series",
+      "cadence": "monthly-or-faster",
+      "covers": "Switzerland",
+      "formats": "Data download, dashboards",
+      "licence": "Federal office terms of use",
+      "terms": "free",
+      "status": null,
+      "note": "In German, French and Italian."
+    },
+    {
+      "id": "fr-e-phy",
+      "name": "E-Phy",
+      "custodian": "Anses",
+      "jurisdiction": "fr",
+      "located_in": null,
+      "domain": "inputs",
+      "url": "https://ephy.anses.fr/",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "The catalogue of plant protection products authorised in France, with every permitted use.",
+      "group": "europe",
+      "holds": [
+        "pesticides",
+        "fertiliser"
+      ],
+      "grain": "entry",
+      "updates": "Not stated",
+      "cadence": "monthly-or-faster",
+      "covers": "Plant protection products and their uses, fertilising materials and growing media authorised in France",
+      "formats": "Web search; open data on data.gouv.fr",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "de-bvl-psm-api",
+      "name": "BVL plant protection products API",
+      "custodian": "BVL",
+      "jurisdiction": "de",
+      "located_in": null,
+      "domain": "inputs",
+      "url": "https://psm-api.bvl.bund.de/",
+      "access": [
+        "API",
+        "Download"
+      ],
+      "standards": [
+        "REST",
+        "OpenAPI"
+      ],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "A REST interface to Germany's register of authorised plant protection products, table by table.",
+      "group": "europe",
+      "holds": [
+        "pesticides"
+      ],
+      "grain": "entry",
+      "updates": "Monthly",
+      "cadence": "monthly-or-faster",
+      "covers": "Plant protection products authorised in Germany",
+      "formats": "JSON, Microsoft Access",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "BVL calls the API a trial and offers no support."
+    },
+    {
+      "id": "eppo-global-database",
+      "name": "EPPO Global Database",
+      "custodian": "EPPO",
+      "jurisdiction": "multi",
+      "located_in": null,
+      "domain": "inputs",
+      "url": "https://gd.eppo.int/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "Names, hosts, distribution and regulatory status of plant pests, with datasheets, risk analyses and more than 17,000 photographs.",
+      "group": "europe",
+      "holds": [
+        "pests"
+      ],
+      "grain": "entry",
+      "updates": "Constantly",
+      "cadence": "monthly-or-faster",
+      "covers": "More than 99,700 species, with detail on over 1,900 regulated pests",
+      "formats": "Web search, batch tools",
+      "licence": "All rights reserved",
+      "terms": "free",
+      "status": null,
+      "note": "Batch queries need registration."
+    },
+    {
+      "id": "eurisco",
+      "name": "EURISCO",
+      "custodian": "ECPGR, hosted by IPK Gatersleben",
+      "jurisdiction": "multi",
+      "located_in": null,
+      "domain": "inputs",
+      "url": "https://eurisco.ipk-gatersleben.de/",
+      "access": [
+        "Search"
+      ],
+      "standards": [
+        "MCPD"
+      ],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "The European catalogue of plant material held in genebanks, with passport and some phenotypic data.",
+      "group": "europe",
+      "holds": [
+        "genetic resources"
+      ],
+      "grain": "entry",
+      "updates": "As national inventories report",
+      "cadence": "irregular",
+      "covers": "More than 2 million accessions from about 400 institutes in 43 countries",
+      "formats": "Web search",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "Material is requested from the holding institute, not through the catalogue."
+    },
+    {
+      "id": "eppo-codes",
+      "name": "EPPO Data Services",
+      "custodian": "EPPO",
+      "jurisdiction": "multi",
+      "located_in": null,
+      "domain": "models",
+      "url": "https://data.eppo.int/",
+      "access": [
+        "API",
+        "Download"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": true,
+      "checked": "2026-11-30",
+      "description": "The computer codes that plant health systems use to name plants and pests, for download and for queries by machine.",
+      "group": "europe",
+      "holds": [
+        "classification"
+      ],
+      "grain": "reference",
+      "updates": "Not stated",
+      "cadence": "monthly-or-faster",
+      "covers": "EPPO codes for plants, pests and pathogens",
+      "formats": "Seven export formats, REST API",
+      "licence": "EPPO Open Data Licence",
+      "terms": "open",
+      "status": null,
+      "note": "An account is needed and the licence must be accepted first."
+    },
+    {
+      "id": "de-agrarzahlungen",
+      "name": "agrarzahlungen.de",
+      "custodian": "Bundesanstalt für Landwirtschaft und Ernährung",
+      "jurisdiction": "de",
+      "located_in": null,
+      "domain": "policy",
+      "url": "https://www.agrarzahlungen.de/",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Germany's list of farm payment recipients, searchable by name and place and downloadable whole.",
+      "group": "europe",
+      "holds": [
+        "payments"
+      ],
+      "grain": "farm",
+      "updates": "Annual",
+      "cadence": "annual",
+      "covers": "Recipients of common agricultural policy payments in Germany, from 2023",
+      "formats": "Web search, one file for all recipients",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "The former address, agrar-fischerei-zahlungen.de, redirects here."
+    },
+    {
+      "id": "no-landbruksdirektoratet",
+      "name": "Landbruksdirektoratet open data",
+      "custodian": "Norwegian Agriculture Agency",
+      "jurisdiction": "no",
+      "located_in": null,
+      "domain": "policy",
+      "url": "https://www.landbruksdirektoratet.no/nb/statistikk-og-utviklingstrekk",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "Subsidies paid to each farm enterprise, price subsidies and deliveries of produce from farms to the food industry.",
+      "group": "europe",
+      "holds": [
+        "payments",
+        "production"
+      ],
+      "grain": "farm",
+      "updates": "Not stated",
+      "cadence": "annual",
+      "covers": "Farm enterprises in Norway",
+      "formats": "Datasets on data.norge.no",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": null
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+title: "agriculture.nexus"
+description: "A Nexus for Intelligent Agricultural Decisions. A register of the open data that already exists about agriculture, from FAO and national statistics offices to weather services, regulators and research institutes."
+baseurl: ""
+url: "https://agriculture.nexus"
+defaults:
+  - scope:
+      path: "pages"
+      type: "pages"
+    values:
+      layout: default
+include:
+  - .well-known
+  - llms.txt
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag

@@ -1,0 +1,370 @@
+{
+  "name": "agriculture.nexus",
+  "edition": "International",
+  "version": "1.0.0",
+  "checked": "2026-11-30",
+  "group": {
+    "id": "latam",
+    "name": "Latin America",
+    "includes": "Brazil, Argentina, Mexico, Chile and Colombia."
+  },
+  "count": 11,
+  "sources": [
+    {
+      "id": "br-ibge-sidra",
+      "name": "SIDRA API",
+      "custodian": "IBGE",
+      "jurisdiction": "br",
+      "located_in": null,
+      "domain": "production",
+      "url": "https://apisidra.ibge.gov.br/",
+      "access": [
+        "API",
+        "Search"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "The interface to IBGE's statistics bank, which holds the municipal crop and livestock surveys, the monthly harvest survey and the agricultural census.",
+      "group": "latam",
+      "holds": [
+        "production",
+        "area",
+        "livestock",
+        "census"
+      ],
+      "grain": "aggregate",
+      "updates": "By survey",
+      "cadence": "monthly-or-faster",
+      "covers": "Brazil, to municipality level",
+      "formats": "API",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "IBGE also offers a standardised version of the same data called Agregados. The page read on the day said little, so part of this description is from general knowledge."
+    },
+    {
+      "id": "br-conab",
+      "name": "Conab",
+      "custodian": "Companhia Nacional de Abastecimento",
+      "jurisdiction": "br",
+      "located_in": null,
+      "domain": "production",
+      "url": "https://www.gov.br/conab/pt-br",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Brazil's supply agency: harvest surveys for grains, coffee and sugarcane, farm prices and public stocks.",
+      "group": "latam",
+      "holds": [
+        "production",
+        "forecasts",
+        "prices",
+        "stocks"
+      ],
+      "grain": "aggregate",
+      "updates": "Monthly harvest surveys",
+      "cadence": "monthly-or-faster",
+      "covers": "Brazil",
+      "formats": "Reports, information portal",
+      "licence": "CC BY-ND 3.0",
+      "terms": "free",
+      "status": null,
+      "note": "On the day the second survey of the 2026/27 harvest put grain output at 366.1 million tonnes. The agency's information portal would not open."
+    },
+    {
+      "id": "br-mapbiomas",
+      "name": "MapBiomas",
+      "custodian": "MapBiomas network",
+      "jurisdiction": "br",
+      "located_in": null,
+      "domain": "production",
+      "url": "https://brasil.mapbiomas.org/en/",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Yearly maps of land cover and land use across Brazil, including pasture and cropland, built from satellite archives by a network of universities, NGOs and companies.",
+      "group": "latam",
+      "holds": [
+        "land use",
+        "land cover",
+        "deforestation"
+      ],
+      "grain": "mapped",
+      "updates": "Annual collections",
+      "cadence": "annual",
+      "covers": "Brazil",
+      "formats": "Maps, statistics, downloads",
+      "licence": "CC BY; cite the collection version",
+      "terms": "open",
+      "status": null,
+      "note": "On the day the home page announced a new module on urban areas. The licence is read from the terms page."
+    },
+    {
+      "id": "br-sicar",
+      "name": "SICAR public consultation",
+      "custodian": "Brazilian federal government",
+      "jurisdiction": "br",
+      "located_in": null,
+      "domain": "production",
+      "url": "https://consultapublica.car.gov.br/publico/imoveis/index",
+      "access": [
+        "Download",
+        "Search"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": null,
+      "description": "The public view of the rural environmental registry: property boundaries with their declared reserves and protected areas.",
+      "group": "latam",
+      "holds": [
+        "parcels",
+        "land use"
+      ],
+      "grain": "site",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Rural properties registered in Brazil",
+      "formats": "Map, files by municipality",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "The address would not open to a reader on the day; the description is from general knowledge."
+    },
+    {
+      "id": "ar-datos-agroindustria",
+      "name": "Datos Abiertos de Agroindustria",
+      "custodian": "Argentina, Secretariat of Agriculture, Livestock and Fisheries",
+      "jurisdiction": "ar",
+      "located_in": null,
+      "domain": "production",
+      "url": "https://datos.magyp.gob.ar/",
+      "access": [
+        "API",
+        "Download"
+      ],
+      "standards": [
+        "CKAN"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Argentina's open data portal for the farm sector, with crop estimates and a time-series API.",
+      "group": "latam",
+      "holds": [
+        "production",
+        "area",
+        "livestock",
+        "prices",
+        "trade"
+      ],
+      "grain": "catalogue",
+      "updates": "By dataset",
+      "cadence": "irregular",
+      "covers": "Argentina",
+      "formats": "152 datasets, a time-series API",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "mx-siap",
+      "name": "SIAP",
+      "custodian": "Mexico, Agrifood and Fisheries Information Service",
+      "jurisdiction": "mx",
+      "located_in": null,
+      "domain": "production",
+      "url": "https://www.gob.mx/siap",
+      "access": [
+        "Search",
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Mexico's official crop and livestock production statistics, with monthly progress of sowing and harvest.",
+      "group": "latam",
+      "holds": [
+        "production",
+        "area",
+        "livestock"
+      ],
+      "grain": "aggregate",
+      "updates": "Annual statistics; monthly progress",
+      "cadence": "monthly-or-faster",
+      "covers": "Mexico: more than 550 products a year and 64 strategic crops by month",
+      "formats": "PDF bulletins, web tables",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "On the day the page said its content would change for a time under electoral campaign rules."
+    },
+    {
+      "id": "co-agronet",
+      "name": "Agronet",
+      "custodian": "Colombia, UPRA",
+      "jurisdiction": "co",
+      "located_in": null,
+      "domain": "production",
+      "url": "https://www.agronet.gov.co/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Colombia's agricultural information network: production statistics, economic indicators, rural property data and wholesale prices.",
+      "group": "latam",
+      "holds": [
+        "production",
+        "livestock",
+        "prices"
+      ],
+      "grain": "aggregate",
+      "updates": "Not stated",
+      "cadence": "irregular",
+      "covers": "Colombia",
+      "formats": "Web reports",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "br-cepea",
+      "name": "CEPEA price indicators",
+      "custodian": "CEPEA, University of São Paulo",
+      "jurisdiction": "br",
+      "located_in": null,
+      "domain": "markets",
+      "url": "https://www.cepea.org.br/en/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": null,
+      "description": "Reference prices for Brazilian cattle, soybeans, maize, sugar, coffee and other products, widely used to settle contracts.",
+      "group": "latam",
+      "holds": [
+        "prices"
+      ],
+      "grain": "aggregate",
+      "updates": "Daily",
+      "cadence": "monthly-or-faster",
+      "covers": "Brazilian farm commodities",
+      "formats": "Web tables",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "The site blocks automated readers. The address would not open to a reader on the day; the description is from general knowledge."
+    },
+    {
+      "id": "cl-odepa",
+      "name": "ODEPA",
+      "custodian": "Chile, Office of Agricultural Studies and Policies",
+      "jurisdiction": "cl",
+      "located_in": null,
+      "domain": "markets",
+      "url": "https://www.odepa.gob.cl/",
+      "access": [
+        "Search",
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Wholesale, producer, consumer and input prices, foreign trade and production statistics for Chilean agriculture.",
+      "group": "latam",
+      "holds": [
+        "prices",
+        "trade",
+        "production"
+      ],
+      "grain": "aggregate",
+      "updates": "Not stated",
+      "cadence": "monthly-or-faster",
+      "covers": "Chile",
+      "formats": "Web tables, dashboards, digital library",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "br-agrofit",
+      "name": "AGROFIT open data",
+      "custodian": "Brazil, Ministry of Agriculture and Livestock",
+      "jurisdiction": "br",
+      "located_in": null,
+      "domain": "inputs",
+      "url": "https://dados.agricultura.gov.br/dataset/sistema-de-agrotoxicos-fitossanitarios-agrofit",
+      "access": [
+        "Download"
+      ],
+      "standards": [
+        "CKAN"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "The federal register of pesticides for agricultural use, published as open data.",
+      "group": "latam",
+      "holds": [
+        "pesticides"
+      ],
+      "grain": "entry",
+      "updates": "Daily; last updated 29 November 2026",
+      "cadence": "monthly-or-faster",
+      "covers": "Pesticides and related products registered at federal level in Brazil",
+      "formats": "CSV",
+      "licence": "Creative Commons Attribution",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "br-embrapa-agroapi",
+      "name": "AgroAPI",
+      "custodian": "Embrapa",
+      "jurisdiction": "br",
+      "located_in": null,
+      "domain": "models",
+      "url": "https://www.agroapi.cnptia.embrapa.br/portal/",
+      "access": [
+        "API"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "Embrapa's API store, which offers the research corporation's models and data on crops, climate risk and vegetation as services.",
+      "group": "latam",
+      "holds": [
+        "weather",
+        "soil",
+        "crop maps",
+        "pesticides"
+      ],
+      "grain": "catalogue",
+      "updates": "Not stated",
+      "cadence": "irregular",
+      "covers": "Brazil",
+      "formats": "APIs",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "The page is a script-only application, so this description draws on general knowledge."
+    }
+  ]
+}

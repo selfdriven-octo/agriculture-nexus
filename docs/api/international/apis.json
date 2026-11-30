@@ -1,0 +1,2159 @@
+{
+  "name": "agriculture.nexus",
+  "edition": "International",
+  "version": "1.0.0",
+  "checked": "2026-11-30",
+  "description": "Sources that expose a machine API.",
+  "count": 63,
+  "sources": [
+    {
+      "id": "faostat",
+      "name": "FAOSTAT",
+      "custodian": "FAO",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "production",
+      "url": "https://www.fao.org/faostat/en/#data",
+      "access": [
+        "API",
+        "Download",
+        "Search"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "The reference set of national food and agriculture statistics: crop and livestock production, trade, producer prices, land use, inputs and emissions, country by country.",
+      "group": "intl",
+      "holds": [
+        "production",
+        "area",
+        "yield",
+        "livestock",
+        "trade",
+        "prices",
+        "land use",
+        "fertiliser",
+        "pesticides",
+        "emissions"
+      ],
+      "grain": "aggregate",
+      "updates": "Each domain on its own schedule, most once a year",
+      "cadence": "annual",
+      "covers": "More than 245 countries and territories, 1961 to the latest year",
+      "formats": "CSV, bulk ZIP files, web tables",
+      "licence": "CC BY 4.0",
+      "terms": "open",
+      "status": null,
+      "note": "FAO's database terms, last modified 23 November 2026, apply CC BY 4.0 to its corporate statistical databases and bar use to promote a company or product. FAO opened an API developer portal on 13 April 2026; its link led to a sign-in page. The page is a script-only application, so this description draws on general knowledge."
+    },
+    {
+      "id": "eurostat-agriculture",
+      "name": "Eurostat agriculture statistics",
+      "custodian": "Eurostat",
+      "jurisdiction": "eu",
+      "located_in": null,
+      "domain": "production",
+      "url": "https://ec.europa.eu/eurostat/web/agriculture/database",
+      "access": [
+        "API",
+        "Download",
+        "Search"
+      ],
+      "standards": [
+        "SDMX",
+        "REST"
+      ],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "Harmonised EU statistics on crops, livestock, farm structure, agricultural prices and the economic accounts for agriculture.",
+      "group": "eu",
+      "holds": [
+        "production",
+        "area",
+        "livestock",
+        "prices",
+        "census",
+        "farm accounts"
+      ],
+      "grain": "aggregate",
+      "updates": "By dataset, from monthly to every few years",
+      "cadence": "annual",
+      "covers": "EU member states and neighbours, by country and region",
+      "formats": "Data browser, TSV, SDMX, JSON",
+      "licence": "Free reuse with the source named, under Eurostat's notice",
+      "terms": "open",
+      "status": null,
+      "note": "The page read on the day said little, so part of this description is from general knowledge."
+    },
+    {
+      "id": "eu-farm-parcels-hvd",
+      "name": "Farm parcel data as EU high-value datasets",
+      "custodian": "Publications Office of the EU, with member state paying agencies",
+      "jurisdiction": "eu",
+      "located_in": null,
+      "domain": "production",
+      "url": "https://data.europa.eu/",
+      "access": [
+        "API",
+        "Search"
+      ],
+      "standards": [
+        "SPARQL",
+        "INSPIRE"
+      ],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "The EU open data portal, with a search for high-value datasets. The parcel layers that member states keep to run farm payments are meant to be found through it.",
+      "group": "eu",
+      "holds": [
+        "parcels",
+        "crop maps"
+      ],
+      "grain": "catalogue",
+      "updates": "By member state, most once a year",
+      "cadence": "annual",
+      "covers": "EU member states, unevenly",
+      "formats": "Catalogue with SPARQL and API; the data stays on national services",
+      "licence": "Set by each member state",
+      "terms": "free",
+      "status": null,
+      "note": "EU rules required open access to anonymised parcel data by June 2024. In April 2023 the Commission counted 16 states sharing reference parcels and 11 sharing farmers' declared parcels. The INSPIRE Geoportal address redirected here on the day."
+    },
+    {
+      "id": "de-genesis",
+      "name": "GENESIS-Online",
+      "custodian": "Destatis",
+      "jurisdiction": "de",
+      "located_in": null,
+      "domain": "production",
+      "url": "https://www-genesis.destatis.de/datenbank/online",
+      "access": [
+        "API",
+        "Download",
+        "Search"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": null,
+      "checked": null,
+      "description": "Germany's official statistics database, with the agricultural census and the crop and livestock statistics.",
+      "group": "europe",
+      "holds": [
+        "production",
+        "area",
+        "livestock",
+        "census"
+      ],
+      "grain": "aggregate",
+      "updates": "By statistic",
+      "cadence": "annual",
+      "covers": "Germany, by state",
+      "formats": "Tables, API",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "The address would not open to a reader on the day; the description is from general knowledge."
+    },
+    {
+      "id": "nl-brp",
+      "name": "Basisregistratie Gewaspercelen",
+      "custodian": "RVO, served by PDOK",
+      "jurisdiction": "nl",
+      "located_in": null,
+      "domain": "production",
+      "url": "https://www.pdok.nl/introductie/-/article/basisregistratie-gewaspercelen-brp-",
+      "access": [
+        "API",
+        "Download"
+      ],
+      "standards": [
+        "WMS",
+        "WFS",
+        "OGC API"
+      ],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "The Dutch register of crop parcels: where each parcel lies and what grows on it.",
+      "group": "europe",
+      "holds": [
+        "parcels",
+        "crop maps"
+      ],
+      "grain": "site",
+      "updates": "Annual, as at 15 May",
+      "cadence": "annual",
+      "covers": "Every farm parcel in the Netherlands, with its crop",
+      "formats": "Map services, ATOM download",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "nl-cbs-open-data",
+      "name": "CBS open data",
+      "custodian": "Statistics Netherlands",
+      "jurisdiction": "nl",
+      "located_in": null,
+      "domain": "production",
+      "url": "https://www.cbs.nl/en-gb/our-services/open-data",
+      "access": [
+        "API",
+        "Download"
+      ],
+      "standards": [
+        "OData"
+      ],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "Every StatLine table as a machine-readable dataset, including the yearly agricultural census.",
+      "group": "europe",
+      "holds": [
+        "production",
+        "area",
+        "livestock",
+        "census"
+      ],
+      "grain": "aggregate",
+      "updates": "By table",
+      "cadence": "annual",
+      "covers": "The Netherlands",
+      "formats": "OData feeds",
+      "licence": "CC BY 4.0",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "fi-luke",
+      "name": "Luke statistics",
+      "custodian": "Natural Resources Institute Finland",
+      "jurisdiction": "fi",
+      "located_in": null,
+      "domain": "production",
+      "url": "https://www.luke.fi/en/statistics",
+      "access": [
+        "API",
+        "Search",
+        "Download"
+      ],
+      "standards": [
+        "PxWeb"
+      ],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "Finland's food and natural resource statistics from farming, forestry, fishing and game.",
+      "group": "europe",
+      "holds": [
+        "production",
+        "area",
+        "livestock",
+        "prices",
+        "farm accounts"
+      ],
+      "grain": "aggregate",
+      "updates": "By statistic",
+      "cadence": "annual",
+      "covers": "Finland",
+      "formats": "Statistics database",
+      "licence": "Terms of use on the site",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "ch-foag-open-data",
+      "name": "FOAG on opendata.swiss",
+      "custodian": "Swiss Federal Office for Agriculture",
+      "jurisdiction": "ch",
+      "located_in": null,
+      "domain": "production",
+      "url": "https://opendata.swiss/en/organization/bundesamt-fur-landwirtschaft-blw",
+      "access": [
+        "API",
+        "Download"
+      ],
+      "standards": [
+        "WMS",
+        "WMTS"
+      ],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "The Swiss agriculture office's catalogue on the national open data portal, from agricultural zone boundaries onward.",
+      "group": "europe",
+      "holds": [
+        "land use",
+        "prices",
+        "payments"
+      ],
+      "grain": "catalogue",
+      "updates": "By dataset",
+      "cadence": "irregular",
+      "covers": "122 datasets about Swiss agriculture",
+      "formats": "Map services, API, JSON",
+      "licence": "Set per dataset",
+      "terms": "free",
+      "status": null,
+      "note": "The address of the Swiss agricultural report would not open on the day."
+    },
+    {
+      "id": "us-nass-quick-stats",
+      "name": "NASS Quick Stats",
+      "custodian": "USDA NASS",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "production",
+      "url": "https://www.nass.usda.gov/Quick_Stats/",
+      "access": [
+        "API",
+        "Download",
+        "Search"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "The database behind USDA's official crop, livestock and farm economics statistics, with every survey and census estimate.",
+      "group": "us",
+      "holds": [
+        "production",
+        "area",
+        "yield",
+        "livestock",
+        "prices",
+        "census"
+      ],
+      "grain": "aggregate",
+      "updates": "With each report",
+      "cadence": "monthly-or-faster",
+      "covers": "United States, national to county",
+      "formats": "Query tool, exports, API",
+      "licence": "US government work, public domain",
+      "terms": "open",
+      "status": null,
+      "note": "The API documentation page blocks automated readers; general knowledge says the API asks for a free key. NASS announced on 28 August 2025 that it was discontinuing select surveys and reports."
+    },
+    {
+      "id": "us-ers-data-products",
+      "name": "ERS data products",
+      "custodian": "USDA Economic Research Service",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "production",
+      "url": "https://www.ers.usda.gov/data-products",
+      "access": [
+        "API",
+        "Download",
+        "Search"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Economic data on farm income, costs, trade, food prices and rural America, including the farm survey that asks about finances and practices.",
+      "group": "us",
+      "holds": [
+        "farm accounts",
+        "prices",
+        "trade",
+        "food security",
+        "fertiliser"
+      ],
+      "grain": "aggregate",
+      "updates": "By product; the latest update on the day was 24 November 2026",
+      "cadence": "irregular",
+      "covers": "United States",
+      "formats": "Data files, charts, maps, query tools",
+      "licence": "US government work, public domain",
+      "terms": "open",
+      "status": null,
+      "note": "The page lists 99 products and marks many as discontinued. The crop practices part of the farm survey data was last updated in 2015. The two APIs need a key from api.data.gov."
+    },
+    {
+      "id": "ca-statcan-wds",
+      "name": "Statistics Canada Web Data Service",
+      "custodian": "Statistics Canada",
+      "jurisdiction": "ca",
+      "located_in": null,
+      "domain": "production",
+      "url": "https://www.statcan.gc.ca/en/developers/wds",
+      "access": [
+        "API",
+        "Download"
+      ],
+      "standards": [
+        "SDMX",
+        "REST"
+      ],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "Programmatic access to every Statistics Canada table, the Census of Agriculture and the crop and livestock surveys among them.",
+      "group": "canada",
+      "holds": [
+        "production",
+        "area",
+        "livestock",
+        "census",
+        "prices",
+        "farm accounts"
+      ],
+      "grain": "aggregate",
+      "updates": "Each business day",
+      "cadence": "monthly-or-faster",
+      "covers": "Canada",
+      "formats": "CSV, SDMX",
+      "licence": "Statistics Canada Open Licence",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "ca-annual-crop-inventory",
+      "name": "Annual Crop Inventory",
+      "custodian": "Agriculture and Agri-Food Canada",
+      "jurisdiction": "ca",
+      "located_in": null,
+      "domain": "production",
+      "url": "https://open.canada.ca/data/en/dataset/ba2645d5-4458-414d-b196-6303ac06c1c9",
+      "access": [
+        "API",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "A yearly map of crop types across Canada's farmland, with a stated target accuracy of at least 85 per cent.",
+      "group": "canada",
+      "holds": [
+        "crop maps"
+      ],
+      "grain": "mapped",
+      "updates": "Annual; last modified 21 August 2026",
+      "cadence": "annual",
+      "covers": "Canada at 30 m, 2009 to 2025",
+      "formats": "GeoTIFF, map service",
+      "licence": "Open Government Licence - Canada",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "jp-e-stat-api",
+      "name": "e-Stat API",
+      "custodian": "Statistics Bureau of Japan",
+      "jurisdiction": "jp",
+      "located_in": null,
+      "domain": "production",
+      "url": "https://www.e-stat.go.jp/api/en",
+      "access": [
+        "API"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": true,
+      "checked": "2026-11-30",
+      "description": "Japan's government statistics portal as an API, which carries the farm ministry's surveys and the agriculture census.",
+      "group": "asia",
+      "holds": [
+        "production",
+        "area",
+        "livestock",
+        "census"
+      ],
+      "grain": "aggregate",
+      "updates": "By statistic",
+      "cadence": "irregular",
+      "covers": "Japan",
+      "formats": "API",
+      "licence": "Terms of use on the site",
+      "terms": "free",
+      "status": null,
+      "note": "Registration is required."
+    },
+    {
+      "id": "id-bps-webapi",
+      "name": "BPS WebAPI",
+      "custodian": "BPS-Statistics Indonesia",
+      "jurisdiction": "id",
+      "located_in": null,
+      "domain": "production",
+      "url": "https://webapi.bps.go.id/developer/",
+      "access": [
+        "API"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": true,
+      "checked": "2026-11-30",
+      "description": "Indonesia's official statistics as an API: publications, press releases and static and dynamic tables.",
+      "group": "asia",
+      "holds": [
+        "production",
+        "area",
+        "livestock",
+        "prices"
+      ],
+      "grain": "aggregate",
+      "updates": "By table",
+      "cadence": "irregular",
+      "covers": "Indonesia",
+      "formats": "JSON",
+      "licence": "Free with attribution and rate limits",
+      "terms": "free",
+      "status": null,
+      "note": "Registration is required and a token is issued on approval."
+    },
+    {
+      "id": "br-ibge-sidra",
+      "name": "SIDRA API",
+      "custodian": "IBGE",
+      "jurisdiction": "br",
+      "located_in": null,
+      "domain": "production",
+      "url": "https://apisidra.ibge.gov.br/",
+      "access": [
+        "API",
+        "Search"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "The interface to IBGE's statistics bank, which holds the municipal crop and livestock surveys, the monthly harvest survey and the agricultural census.",
+      "group": "latam",
+      "holds": [
+        "production",
+        "area",
+        "livestock",
+        "census"
+      ],
+      "grain": "aggregate",
+      "updates": "By survey",
+      "cadence": "monthly-or-faster",
+      "covers": "Brazil, to municipality level",
+      "formats": "API",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "IBGE also offers a standardised version of the same data called Agregados. The page read on the day said little, so part of this description is from general knowledge."
+    },
+    {
+      "id": "ar-datos-agroindustria",
+      "name": "Datos Abiertos de Agroindustria",
+      "custodian": "Argentina, Secretariat of Agriculture, Livestock and Fisheries",
+      "jurisdiction": "ar",
+      "located_in": null,
+      "domain": "production",
+      "url": "https://datos.magyp.gob.ar/",
+      "access": [
+        "API",
+        "Download"
+      ],
+      "standards": [
+        "CKAN"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Argentina's open data portal for the farm sector, with crop estimates and a time-series API.",
+      "group": "latam",
+      "holds": [
+        "production",
+        "area",
+        "livestock",
+        "prices",
+        "trade"
+      ],
+      "grain": "catalogue",
+      "updates": "By dataset",
+      "cadence": "irregular",
+      "covers": "Argentina",
+      "formats": "152 datasets, a time-series API",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "fao-wapor",
+      "name": "WaPOR",
+      "custodian": "FAO",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "conditions",
+      "url": "https://www.fao.org/in-action/remote-sensing-for-water-productivity/wapor-data/en",
+      "access": [
+        "API",
+        "Download",
+        "Search"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "Satellite-derived maps of evapotranspiration, biomass production, land cover and water productivity for farming.",
+      "group": "intl",
+      "holds": [
+        "evapotranspiration",
+        "water",
+        "land cover",
+        "satellite imagery"
+      ],
+      "grain": "mapped",
+      "updates": "Every ten days to yearly, by layer",
+      "cadence": "monthly-or-faster",
+      "covers": "Global at 300 m; Africa and the Near East at 100 m; selected irrigation schemes at 20 m",
+      "formats": "Map layers, downloads, API",
+      "licence": "Open access, no licence named",
+      "terms": "free",
+      "status": null,
+      "note": "In April 2026 the 20 m level covered 37 areas in 21 countries, and the page says no more data is being produced for some of them."
+    },
+    {
+      "id": "eu-agera5",
+      "name": "AgERA5 agrometeorological indicators",
+      "custodian": "Copernicus Climate Change Service",
+      "jurisdiction": "eu",
+      "located_in": null,
+      "domain": "conditions",
+      "url": "https://cds.climate.copernicus.eu/datasets/sis-agrometeorological-indicators",
+      "access": [
+        "API",
+        "Download"
+      ],
+      "standards": [
+        "NetCDF"
+      ],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "Daily surface weather variables shaped for crop models: temperature, precipitation, radiation, wind and humidity, from the ERA5 reanalysis.",
+      "group": "eu",
+      "holds": [
+        "weather",
+        "climate"
+      ],
+      "grain": "mapped",
+      "updates": "Daily",
+      "cadence": "monthly-or-faster",
+      "covers": "Global, 0.1 degree, daily from 1979",
+      "formats": "NetCDF-4",
+      "licence": "CC BY",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "copernicus-data-space",
+      "name": "Copernicus Data Space Ecosystem",
+      "custodian": "European Commission and ESA",
+      "jurisdiction": "eu",
+      "located_in": null,
+      "domain": "conditions",
+      "url": "https://dataspace.copernicus.eu/",
+      "access": [
+        "API",
+        "Download",
+        "Search"
+      ],
+      "standards": [
+        "STAC",
+        "openEO"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "The home of Sentinel satellite data, the raw material of most open crop and field maps.",
+      "group": "eu",
+      "holds": [
+        "satellite imagery"
+      ],
+      "grain": "mapped",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Sentinel missions, global",
+      "formats": "Browser, APIs, notebooks",
+      "licence": "Free access; see publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "Registration is optional and unlocks more."
+    },
+    {
+      "id": "copernicus-drought-observatory",
+      "name": "European and Global Drought Observatories",
+      "custodian": "Copernicus Emergency Management Service and JRC",
+      "jurisdiction": "eu",
+      "located_in": null,
+      "domain": "conditions",
+      "url": "https://drought.emergency.copernicus.eu/",
+      "access": [
+        "API",
+        "Download",
+        "Search"
+      ],
+      "standards": [
+        "WMS",
+        "WCS"
+      ],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "Drought indicators such as the Combined Drought Indicator and SPEI, with heatwave and warm spell forecasts.",
+      "group": "eu",
+      "holds": [
+        "drought",
+        "weather"
+      ],
+      "grain": "mapped",
+      "updates": "Not stated",
+      "cadence": "monthly-or-faster",
+      "covers": "Europe and the globe",
+      "formats": "Maps, downloads, web services",
+      "licence": "Terms and conditions linked; no data licence named",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "fr-meteo-france",
+      "name": "Météo-France open data",
+      "custodian": "Météo-France",
+      "jurisdiction": "fr",
+      "located_in": null,
+      "domain": "conditions",
+      "url": "https://meteo.data.gouv.fr/",
+      "access": [
+        "API",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "Observations, climate records and forecast model output from the French weather service.",
+      "group": "europe",
+      "holds": [
+        "weather",
+        "climate"
+      ],
+      "grain": "site",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "France",
+      "formats": "Files, API",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "General knowledge says the public data became free of charge in January 2024. The page is a script-only application, so this description draws on general knowledge."
+    },
+    {
+      "id": "es-aemet-opendata",
+      "name": "AEMET OpenData",
+      "custodian": "AEMET",
+      "jurisdiction": "es",
+      "located_in": null,
+      "domain": "conditions",
+      "url": "https://opendata.aemet.es/centrodedescargas/inicio",
+      "access": [
+        "API"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "Observations, forecasts and climate records from the Spanish weather agency.",
+      "group": "europe",
+      "holds": [
+        "weather",
+        "climate"
+      ],
+      "grain": "site",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Spain",
+      "formats": "API",
+      "licence": "Use and reproduction allowed with AEMET named as author",
+      "terms": "open",
+      "status": null,
+      "note": "The page offers an API key on request."
+    },
+    {
+      "id": "uk-met-office-datahub",
+      "name": "Met Office Weather DataHub",
+      "custodian": "Met Office",
+      "jurisdiction": "gb",
+      "located_in": null,
+      "domain": "conditions",
+      "url": "https://datahub.metoffice.gov.uk/",
+      "access": [
+        "API"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": true,
+      "checked": "2026-11-30",
+      "description": "Forecast model output, site-specific forecasts, warnings, land observations and map images, by subscription to a plan.",
+      "group": "uk",
+      "holds": [
+        "weather",
+        "forecasts"
+      ],
+      "grain": "mapped",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "United Kingdom and the globe",
+      "formats": "GRIB2, GeoJSON, Atom, PNG",
+      "licence": "Weather DataHub terms and conditions",
+      "terms": "free",
+      "status": null,
+      "note": "Registration and a subscription are needed. Plans are priced by the number of API calls."
+    },
+    {
+      "id": "us-soil-data-access",
+      "name": "Soil Data Access",
+      "custodian": "USDA NRCS",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "conditions",
+      "url": "https://sdmdataaccess.nrcs.usda.gov/",
+      "access": [
+        "API",
+        "Download"
+      ],
+      "standards": [
+        "REST",
+        "SQL"
+      ],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "Live queries against the national soil survey: soil map units and their properties, by SQL or by shape.",
+      "group": "us",
+      "holds": [
+        "soil"
+      ],
+      "grain": "mapped",
+      "updates": "Not stated",
+      "cadence": "annual",
+      "covers": "Soil survey areas across the United States",
+      "formats": "Web services, tabular and spatial data",
+      "licence": "US government work, public domain",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "us-nws-api",
+      "name": "National Weather Service API",
+      "custodian": "NOAA National Weather Service",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "conditions",
+      "url": "https://www.weather.gov/documentation/services-web-api",
+      "access": [
+        "API"
+      ],
+      "standards": [
+        "REST",
+        "GeoJSON",
+        "CAP"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Forecasts, alerts and observations from the US weather service.",
+      "group": "us",
+      "holds": [
+        "weather",
+        "forecasts",
+        "alerts"
+      ],
+      "grain": "mapped",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "United States",
+      "formats": "GeoJSON, JSON-LD, CAP, Atom",
+      "licence": "Open data, free to use for any purpose",
+      "terms": "open",
+      "status": null,
+      "note": "No key is needed; requests must carry a User-Agent header."
+    },
+    {
+      "id": "us-drought-monitor",
+      "name": "U.S. Drought Monitor",
+      "custodian": "National Drought Mitigation Center with USDA and NOAA",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "conditions",
+      "url": "https://droughtmonitor.unl.edu/DmData/DataDownload.aspx",
+      "access": [
+        "API",
+        "Download"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "The weekly map of drought across the United States, with area and population in each category.",
+      "group": "us",
+      "holds": [
+        "drought"
+      ],
+      "grain": "mapped",
+      "updates": "Weekly, on Thursdays; the latest on the day was 25 November 2026",
+      "cadence": "monthly-or-faster",
+      "covers": "United States",
+      "formats": "Statistics tables, map files, web service",
+      "licence": "Copyright National Drought Mitigation Center",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "us-nasa-power",
+      "name": "NASA POWER",
+      "custodian": "NASA Langley Research Center",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "conditions",
+      "url": "https://power.larc.nasa.gov/",
+      "access": [
+        "API",
+        "Download"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "Solar and weather data from satellites and models, with an agroclimatology set built for crop modelling.",
+      "group": "us",
+      "holds": [
+        "weather",
+        "climate"
+      ],
+      "grain": "mapped",
+      "updates": "Daily",
+      "cadence": "monthly-or-faster",
+      "covers": "Global",
+      "formats": "API, data viewer",
+      "licence": "US government work, public domain",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "us-openet",
+      "name": "OpenET",
+      "custodian": "OpenET consortium",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "conditions",
+      "url": "https://etdata.org/",
+      "access": [
+        "API",
+        "Search"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "Satellite-based estimates of the water that crops and land actually use, field by field.",
+      "group": "us",
+      "holds": [
+        "evapotranspiration",
+        "water"
+      ],
+      "grain": "mapped",
+      "updates": "Daily, monthly and annual",
+      "cadence": "monthly-or-faster",
+      "covers": "Field scale at 30 m, expanding beyond the United States",
+      "formats": "Data Explorer, API",
+      "licence": "All rights reserved",
+      "terms": "free",
+      "status": null,
+      "note": "Run by a consortium that includes NASA and the USGS."
+    },
+    {
+      "id": "us-prism",
+      "name": "PRISM climate data",
+      "custodian": "PRISM Group, Oregon State University",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "conditions",
+      "url": "https://prism.oregonstate.edu/",
+      "access": [
+        "API",
+        "Download"
+      ],
+      "standards": [
+        "NetCDF"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Gridded temperature and precipitation for the United States, as daily and monthly series with 30-year normals.",
+      "group": "us",
+      "holds": [
+        "weather",
+        "climate"
+      ],
+      "grain": "mapped",
+      "updates": "Daily",
+      "cadence": "monthly-or-faster",
+      "covers": "United States at 4 km and 800 m; daily from 1981, monthly from 1895",
+      "formats": "netCDF",
+      "licence": "Free of charge; terms of use linked",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "ca-msc-geomet",
+      "name": "MSC GeoMet",
+      "custodian": "Environment and Climate Change Canada",
+      "jurisdiction": "ca",
+      "located_in": null,
+      "domain": "conditions",
+      "url": "https://eccc-msc.github.io/open-data/msc-geomet/readme_en/",
+      "access": [
+        "API"
+      ],
+      "standards": [
+        "WMS",
+        "WCS",
+        "OGC API",
+        "STAC"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Weather, climate and water data from Canada's weather service through open geospatial web services.",
+      "group": "canada",
+      "holds": [
+        "weather",
+        "climate",
+        "water"
+      ],
+      "grain": "mapped",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Canada, with global model output",
+      "formats": "OGC services",
+      "licence": "Free and anonymous access; see publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "au-silo",
+      "name": "SILO",
+      "custodian": "Queensland Government",
+      "jurisdiction": "au-qld",
+      "located_in": "au",
+      "domain": "conditions",
+      "url": "https://www.longpaddock.qld.gov.au/silo/",
+      "access": [
+        "API",
+        "Download"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "Daily climate data for any point in Australia, with gaps filled by interpolation, in formats that crop models read.",
+      "group": "oceania",
+      "holds": [
+        "weather",
+        "climate"
+      ],
+      "grain": "mapped",
+      "updates": "Daily",
+      "cadence": "monthly-or-faster",
+      "covers": "Australia, 1889 to yesterday; more than 18,700 stations and gridded surfaces",
+      "formats": "Point files, gridded surfaces, API",
+      "licence": "CC BY 4.0",
+      "terms": "open",
+      "status": null,
+      "note": "Run by Queensland Treasury's climate services team. Not meant for detecting climate change."
+    },
+    {
+      "id": "au-slga",
+      "name": "Soil and Landscape Grid of Australia",
+      "custodian": "TERN and CSIRO",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "conditions",
+      "url": "https://esoil.io/TERNLandscapes/Public/Pages/SLGA/index.html",
+      "access": [
+        "API",
+        "Download"
+      ],
+      "standards": [
+        "WMS",
+        "WCS"
+      ],
+      "key_required": true,
+      "checked": "2026-11-30",
+      "description": "National maps of soil and landscape attributes by depth.",
+      "group": "oceania",
+      "holds": [
+        "soil"
+      ],
+      "grain": "mapped",
+      "updates": "By version",
+      "cadence": "irregular",
+      "covers": "Australia at about 90 m",
+      "formats": "Cloud-optimised GeoTIFF, web services",
+      "licence": "CC BY",
+      "terms": "open",
+      "status": null,
+      "note": "The API needs a TERN key, and users sign in."
+    },
+    {
+      "id": "au-digital-earth-australia",
+      "name": "Digital Earth Australia",
+      "custodian": "Geoscience Australia",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "conditions",
+      "url": "https://www.ga.gov.au/scientific-topics/dea",
+      "access": [
+        "API",
+        "Download",
+        "Search"
+      ],
+      "standards": [
+        "WMS",
+        "STAC"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Analysis-ready satellite imagery of Australia and the products built on it.",
+      "group": "oceania",
+      "holds": [
+        "satellite imagery",
+        "land cover",
+        "water"
+      ],
+      "grain": "mapped",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Australia, over more than 30 years",
+      "formats": "Maps, web services, downloads",
+      "licence": "CC BY 4.0",
+      "terms": "open",
+      "status": null,
+      "note": "The former dea.ga.gov.au address redirects to this page. Its land cover product gives a class for every 30 m of Australia in each year from 1988 to 2025."
+    },
+    {
+      "id": "au-wa-dpird-apis",
+      "name": "DPIRD Weather, Radar and Science APIs",
+      "custodian": "Western Australia DPIRD",
+      "jurisdiction": "au-wa",
+      "located_in": "au",
+      "domain": "conditions",
+      "url": "https://www.dpird.wa.gov.au/online-tools/apis/",
+      "access": [
+        "API"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": true,
+      "checked": "2026-11-30",
+      "description": "Readings from Western Australia's network of farm weather stations, with radar and derived science measures.",
+      "group": "oceania",
+      "holds": [
+        "weather"
+      ],
+      "grain": "site",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Western Australia",
+      "formats": "API",
+      "licence": "Free under the department's terms",
+      "terms": "free",
+      "status": null,
+      "note": "A key is issued after registration and approval."
+    },
+    {
+      "id": "nz-lris",
+      "name": "LRIS Portal",
+      "custodian": "Manaaki Whenua Landcare Research",
+      "jurisdiction": "nz",
+      "located_in": null,
+      "domain": "conditions",
+      "url": "https://lris.scinfo.org.nz/",
+      "access": [
+        "API",
+        "Download"
+      ],
+      "standards": [
+        "WMS",
+        "WFS"
+      ],
+      "key_required": true,
+      "checked": "2026-11-30",
+      "description": "New Zealand's land resource data: S-map soils, the Land Cover Database, land use capability and a 2023/24 land cover snapshot.",
+      "group": "oceania",
+      "holds": [
+        "soil",
+        "land cover",
+        "land use"
+      ],
+      "grain": "mapped",
+      "updates": "By dataset",
+      "cadence": "irregular",
+      "covers": "New Zealand",
+      "formats": "GIS, CAD, PDF and CSV exports, API",
+      "licence": "Set per dataset",
+      "terms": "free",
+      "status": null,
+      "note": "A login is needed to export."
+    },
+    {
+      "id": "nz-datahub",
+      "name": "DataHub",
+      "custodian": "Earth Sciences New Zealand",
+      "jurisdiction": "nz",
+      "located_in": null,
+      "domain": "conditions",
+      "url": "https://data.niwa.co.nz/",
+      "access": [
+        "API",
+        "Download",
+        "Search"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "Climate, freshwater, marine and land data, with daily records from climate stations.",
+      "group": "oceania",
+      "holds": [
+        "weather",
+        "climate",
+        "water"
+      ],
+      "grain": "site",
+      "updates": "Daily for the climate station product",
+      "cadence": "monthly-or-faster",
+      "covers": "New Zealand",
+      "formats": "Data products, API",
+      "licence": "Licences explained on the site",
+      "terms": "free",
+      "status": null,
+      "note": "NIWA merged with GNS Science on 1 July 2025 to form Earth Sciences New Zealand; the site keeps the former address. Frequent users must register."
+    },
+    {
+      "id": "isdasoil",
+      "name": "iSDAsoil",
+      "custodian": "iSDA",
+      "jurisdiction": "multi",
+      "located_in": null,
+      "domain": "conditions",
+      "url": "https://www.isda-africa.com/isdasoil/",
+      "access": [
+        "API",
+        "Download"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "More than 20 soil properties predicted for every 30 m of Africa from over 130,000 soil samples.",
+      "group": "africa",
+      "holds": [
+        "soil"
+      ],
+      "grain": "mapped",
+      "updates": "By version",
+      "cadence": "irregular",
+      "covers": "The whole of Africa at 30 m",
+      "formats": "API, open data on AWS, map",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "digital-earth-africa",
+      "name": "Digital Earth Africa",
+      "custodian": "Digital Earth Africa",
+      "jurisdiction": "multi",
+      "located_in": null,
+      "domain": "conditions",
+      "url": "https://www.digitalearthafrica.org/",
+      "access": [
+        "API",
+        "Download",
+        "Search"
+      ],
+      "standards": [
+        "WMS",
+        "WCS"
+      ],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "Analysis-ready Landsat and Sentinel data for Africa with continental products such as cropland extent and water bodies.",
+      "group": "africa",
+      "holds": [
+        "satellite imagery",
+        "crop maps",
+        "water"
+      ],
+      "grain": "mapped",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Africa",
+      "formats": "Map, sandbox, notebooks, web services",
+      "licence": "All rights reserved",
+      "terms": "free",
+      "status": null,
+      "note": "Described on the site as a programme of icipe. Its provisional 10 m cropland extent map, for 2019, carries CC BY 4.0."
+    },
+    {
+      "id": "open-meteo",
+      "name": "Open-Meteo",
+      "custodian": "Open-Meteo",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "conditions",
+      "url": "https://open-meteo.com/",
+      "access": [
+        "API"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Weather forecasts and historical weather from national weather models through one API.",
+      "group": "cross",
+      "holds": [
+        "weather",
+        "forecasts",
+        "climate"
+      ],
+      "grain": "mapped",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Global",
+      "formats": "JSON",
+      "licence": "CC BY 4.0",
+      "terms": "open",
+      "status": null,
+      "note": "No key is needed. Non-commercial use is free up to 10,000 calls a day; commercial use is by subscription."
+    },
+    {
+      "id": "ipc-api",
+      "name": "IPC and Cadre Harmonisé API",
+      "custodian": "IPC Global Support Unit",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "markets",
+      "url": "https://www.ipcinfo.org/ipc-country-analysis/api/",
+      "access": [
+        "API"
+      ],
+      "standards": [
+        "IPC",
+        "GeoJSON"
+      ],
+      "key_required": true,
+      "checked": "2026-11-30",
+      "description": "Area classifications and population figures from Integrated Food Security Phase Classification and Cadre Harmonisé analyses.",
+      "group": "intl",
+      "holds": [
+        "food security"
+      ],
+      "grain": "aggregate",
+      "updates": "After each country analysis",
+      "cadence": "irregular",
+      "covers": "Acute food insecurity classifications in more than 45 countries",
+      "formats": "GeoJSON, vector tiles, population tables",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "A key is issued after a request form is checked by the IPC."
+    },
+    {
+      "id": "un-comtrade",
+      "name": "UN Comtrade",
+      "custodian": "UN Statistics Division",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "markets",
+      "url": "https://comtradedeveloper.un.org/",
+      "access": [
+        "API",
+        "Download",
+        "Search"
+      ],
+      "standards": [
+        "HS",
+        "REST"
+      ],
+      "key_required": true,
+      "checked": "2026-11-30",
+      "description": "Official trade statistics by product code and trading partner, the usual source for who ships which farm product to whom.",
+      "group": "intl",
+      "holds": [
+        "trade"
+      ],
+      "grain": "aggregate",
+      "updates": "Monthly and annual, as countries report",
+      "cadence": "monthly-or-faster",
+      "covers": "Trade in goods by product and partner for about 200 countries",
+      "formats": "JSON, CSV",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "A free key covers the basic API; bulk calls need a paid subscription. The page says the API portal is moving onto the main UN Comtrade site with endpoints unchanged."
+    },
+    {
+      "id": "eu-agri-food-data-portal",
+      "name": "Agri-food Data Portal",
+      "custodian": "European Commission, DG AGRI",
+      "jurisdiction": "eu",
+      "located_in": null,
+      "domain": "markets",
+      "url": "https://agridata.ec.europa.eu/extensions/DataPortal/API_Documentation.html",
+      "access": [
+        "API",
+        "Download",
+        "Search"
+      ],
+      "standards": [
+        "REST",
+        "OpenAPI"
+      ],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "The Commission's market data: prices, production and trade by sector, with common agricultural policy indicators, readable by machine.",
+      "group": "eu",
+      "holds": [
+        "prices",
+        "production",
+        "trade",
+        "fertiliser",
+        "payments"
+      ],
+      "grain": "aggregate",
+      "updates": "Weekly to yearly, by section",
+      "cadence": "monthly-or-faster",
+      "covers": "EU markets in 17 sections, among them beef, dairy, cereals, wine and fertiliser",
+      "formats": "API, dashboards, downloads",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "This address is the API documentation, with a guide and a Swagger page."
+    },
+    {
+      "id": "us-ams-market-news",
+      "name": "AMS Market News API",
+      "custodian": "USDA Agricultural Marketing Service",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "markets",
+      "url": "https://mymarketnews.ams.usda.gov/mymarketnews-api",
+      "access": [
+        "API",
+        "Search"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "The raw data behind USDA's published market reports, in bulk, with step-by-step guides.",
+      "group": "us",
+      "holds": [
+        "prices"
+      ],
+      "grain": "aggregate",
+      "updates": "With each market report",
+      "cadence": "monthly-or-faster",
+      "covers": "US farm commodity markets",
+      "formats": "API, Excel",
+      "licence": "US government work, public domain",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "us-fas-data",
+      "name": "FAS databases",
+      "custodian": "USDA Foreign Agricultural Service",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "markets",
+      "url": "https://www.fas.usda.gov/data",
+      "access": [
+        "API",
+        "Download",
+        "Search"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "USDA's view of world agriculture: supply and demand by commodity and country, US trade and weekly export sales.",
+      "group": "us",
+      "holds": [
+        "production",
+        "stocks",
+        "trade",
+        "forecasts"
+      ],
+      "grain": "aggregate",
+      "updates": "Weekly and monthly",
+      "cadence": "monthly-or-faster",
+      "covers": "World production, supply and distribution by country, and US export sales",
+      "formats": "Query tools, downloads",
+      "licence": "US government work, public domain",
+      "terms": "open",
+      "status": null,
+      "note": "The page read on the day still carried a notice that an export sales release was held up by a lapse in government funding in 2025. The page read on the day said little, so part of this description is from general knowledge."
+    },
+    {
+      "id": "us-cftc-cot",
+      "name": "Commitments of Traders",
+      "custodian": "US Commodity Futures Trading Commission",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "markets",
+      "url": "https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm",
+      "access": [
+        "API",
+        "Download"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Who holds what in the futures markets each Tuesday, by class of trader.",
+      "group": "us",
+      "holds": [
+        "futures positions"
+      ],
+      "grain": "aggregate",
+      "updates": "Weekly, on Fridays at 3:30 pm Eastern",
+      "cadence": "monthly-or-faster",
+      "covers": "US futures and options markets, with a supplement for 13 agricultural contracts",
+      "formats": "CSV, TSV, XML, RDF, RSS",
+      "licence": "US government work, public domain",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "kr-kamis",
+      "name": "KAMIS Open API",
+      "custodian": "Korea Agro-Fisheries & Food Trade Corporation",
+      "jurisdiction": "kr",
+      "located_in": null,
+      "domain": "markets",
+      "url": "https://www.kamis.or.kr/customer/reference/openapi_list.do",
+      "access": [
+        "API"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": true,
+      "checked": "2026-11-30",
+      "description": "Daily retail and wholesale prices of agricultural, livestock and fishery products in Korean markets.",
+      "group": "asia",
+      "holds": [
+        "prices"
+      ],
+      "grain": "aggregate",
+      "updates": "Daily",
+      "cadence": "monthly-or-faster",
+      "covers": "Retail and wholesale prices of farm, livestock and fishery products in Korea",
+      "formats": "API responses",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "A key is issued on application or through Korea's public data portal."
+    },
+    {
+      "id": "in-agmarknet",
+      "name": "Agmarknet",
+      "custodian": "India, Directorate of Marketing and Inspection",
+      "jurisdiction": "in",
+      "located_in": null,
+      "domain": "markets",
+      "url": "https://agmarknet.gov.in/",
+      "access": [
+        "Search",
+        "API"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": null,
+      "checked": null,
+      "description": "Daily prices and arrivals by commodity and market for India's regulated wholesale markets.",
+      "group": "asia",
+      "holds": [
+        "prices"
+      ],
+      "grain": "aggregate",
+      "updates": "Daily",
+      "cadence": "monthly-or-faster",
+      "covers": "Regulated markets across India",
+      "formats": "Web reports; a feed on data.gov.in",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "The feed on data.gov.in would not open either. The address would not open to a reader on the day; the description is from general knowledge."
+    },
+    {
+      "id": "tw-moa-open-data",
+      "name": "Ministry of Agriculture open data",
+      "custodian": "Taiwan Ministry of Agriculture",
+      "jurisdiction": "tw",
+      "located_in": null,
+      "domain": "markets",
+      "url": "https://data.moa.gov.tw/",
+      "access": [
+        "API",
+        "Download"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": null,
+      "checked": null,
+      "description": "Open data from Taiwan's agriculture ministry, including daily wholesale market transactions.",
+      "group": "asia",
+      "holds": [
+        "prices",
+        "production",
+        "pesticides"
+      ],
+      "grain": "aggregate",
+      "updates": "Daily for market prices",
+      "cadence": "monthly-or-faster",
+      "covers": "Taiwan",
+      "formats": "JSON, CSV",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "The address would not open to a reader on the day; the description is from general knowledge."
+    },
+    {
+      "id": "eu-pesticides-database",
+      "name": "EU Pesticides Database",
+      "custodian": "European Commission, DG SANTE",
+      "jurisdiction": "eu",
+      "located_in": null,
+      "domain": "inputs",
+      "url": "https://food.ec.europa.eu/plants/pesticides/eu-pesticides-database_en",
+      "access": [
+        "API",
+        "Download",
+        "Search"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "The status of every pesticide active substance in the EU and the residue limits set for each food.",
+      "group": "eu",
+      "holds": [
+        "pesticides",
+        "residues"
+      ],
+      "grain": "entry",
+      "updates": "Not stated",
+      "cadence": "monthly-or-faster",
+      "covers": "Active substances, maximum residue levels in food, and emergency authorisations by member states from June 2016",
+      "formats": "Web search, downloads, APIs through data.europa.eu",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "The Commission says the database is for information and has no legal value."
+    },
+    {
+      "id": "de-bvl-psm-api",
+      "name": "BVL plant protection products API",
+      "custodian": "BVL",
+      "jurisdiction": "de",
+      "located_in": null,
+      "domain": "inputs",
+      "url": "https://psm-api.bvl.bund.de/",
+      "access": [
+        "API",
+        "Download"
+      ],
+      "standards": [
+        "REST",
+        "OpenAPI"
+      ],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "A REST interface to Germany's register of authorised plant protection products, table by table.",
+      "group": "europe",
+      "holds": [
+        "pesticides"
+      ],
+      "grain": "entry",
+      "updates": "Monthly",
+      "cadence": "monthly-or-faster",
+      "covers": "Plant protection products authorised in Germany",
+      "formats": "JSON, Microsoft Access",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "BVL calls the API a trial and offers no support."
+    },
+    {
+      "id": "us-epa-ppls",
+      "name": "Pesticide Product and Label System",
+      "custodian": "US EPA",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "inputs",
+      "url": "https://www.epa.gov/pesticide-labels/pesticide-product-label-system-ppls-more-information",
+      "access": [
+        "API",
+        "Search"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "Every pesticide label EPA has accepted, searchable by product, ingredient, company or registration number.",
+      "group": "us",
+      "holds": [
+        "pesticides"
+      ],
+      "grain": "entry",
+      "updates": "Not stated; the page was updated on 10 November 2026",
+      "cadence": "monthly-or-faster",
+      "covers": "More than 170,000 current and historical pesticide labels",
+      "formats": "Searchable PDF, API",
+      "licence": "US government work, public domain",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "genesys",
+      "name": "Genesys",
+      "custodian": "Crop Trust",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "inputs",
+      "url": "https://www.genesys-pgr.org/",
+      "access": [
+        "API",
+        "Search"
+      ],
+      "standards": [
+        "MCPD",
+        "REST"
+      ],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "The global portal to plant material in genebanks: passport data for each accession, characterisation datasets and crop descriptor lists.",
+      "group": "cross",
+      "holds": [
+        "genetic resources"
+      ],
+      "grain": "entry",
+      "updates": "As genebanks send data",
+      "cadence": "monthly-or-faster",
+      "covers": "4,546,285 accessions held in genebanks worldwide, with 474 subsets and 577 datasets",
+      "formats": "Web search, API",
+      "licence": "Any lawful purpose with credit; no redistribution of the data",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "fao-agrovoc",
+      "name": "AGROVOC",
+      "custodian": "FAO",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "models",
+      "url": "https://www.fao.org/agrovoc/access",
+      "access": [
+        "API",
+        "Download",
+        "Search"
+      ],
+      "standards": [
+        "SKOS",
+        "SPARQL",
+        "REST"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "A multilingual controlled vocabulary of agricultural concepts, browsable online and queryable through a SPARQL endpoint and web services.",
+      "group": "intl",
+      "holds": [
+        "vocabulary"
+      ],
+      "grain": "reference",
+      "updates": "Released as linked data; the browser always shows the latest release",
+      "cadence": "monthly-or-faster",
+      "covers": "Agriculture, food, forestry, fisheries and the environment, in many languages",
+      "formats": "RDF as Turtle, N3, RDF/XML and JSON-LD; CSV from SPARQL",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "The access page names no licence. General knowledge says AGROVOC carries a Creative Commons attribution licence; check before reuse."
+    },
+    {
+      "id": "fao-caliper",
+      "name": "Caliper",
+      "custodian": "FAO",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "models",
+      "url": "https://www.fao.org/statistics/caliper/en",
+      "access": [
+        "API",
+        "Download",
+        "Search"
+      ],
+      "standards": [
+        "SKOS",
+        "SPARQL"
+      ],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "FAO's linked-data platform for statistical classifications: browse a classification, download it or query it, and follow its correspondences to other classifications.",
+      "group": "intl",
+      "holds": [
+        "classification"
+      ],
+      "grain": "reference",
+      "updates": "As classifications are revised",
+      "cadence": "irregular",
+      "covers": "Statistical classifications used in food and agriculture, and the correspondences between them",
+      "formats": "Linked data, downloads",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "eppo-codes",
+      "name": "EPPO Data Services",
+      "custodian": "EPPO",
+      "jurisdiction": "multi",
+      "located_in": null,
+      "domain": "models",
+      "url": "https://data.eppo.int/",
+      "access": [
+        "API",
+        "Download"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": true,
+      "checked": "2026-11-30",
+      "description": "The computer codes that plant health systems use to name plants and pests, for download and for queries by machine.",
+      "group": "europe",
+      "holds": [
+        "classification"
+      ],
+      "grain": "reference",
+      "updates": "Not stated",
+      "cadence": "monthly-or-faster",
+      "covers": "EPPO codes for plants, pests and pathogens",
+      "formats": "Seven export formats, REST API",
+      "licence": "EPPO Open Data Licence",
+      "terms": "open",
+      "status": null,
+      "note": "An account is needed and the licence must be accepted first."
+    },
+    {
+      "id": "us-nal-thesaurus",
+      "name": "NAL Thesaurus (NALT)",
+      "custodian": "USDA National Agricultural Library",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "models",
+      "url": "https://lod.nal.usda.gov/",
+      "access": [
+        "API",
+        "Download",
+        "Search"
+      ],
+      "standards": [
+        "SKOS",
+        "REST"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "An agricultural concept space in four vocabularies, in English with a Spanish interface.",
+      "group": "us",
+      "holds": [
+        "vocabulary"
+      ],
+      "grain": "reference",
+      "updates": "Modified 5 October 2026",
+      "cadence": "annual",
+      "covers": "77,093 concepts in the full scheme, 14,196 in the core and 52,978 taxa",
+      "formats": "Skosmos browser, RDF/XML, Turtle, REST API",
+      "licence": "CC BY 4.0",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "jp-wagri",
+      "name": "WAGRI",
+      "custodian": "NARO",
+      "jurisdiction": "jp",
+      "located_in": null,
+      "domain": "models",
+      "url": "https://wagri.naro.go.jp/",
+      "access": [
+        "API"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": true,
+      "checked": "2026-11-30",
+      "description": "Japan's agricultural data platform: one set of APIs for weather, farmland, growth forecasts, market prices, pesticides and farm machinery.",
+      "group": "asia",
+      "holds": [
+        "weather",
+        "soil",
+        "prices",
+        "pesticides",
+        "machine data",
+        "forecasts"
+      ],
+      "grain": "catalogue",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Japan",
+      "formats": "APIs for members",
+      "licence": "Membership terms",
+      "terms": "restricted",
+      "status": "not-open",
+      "note": "Open to members, chiefly software vendors and machinery makers."
+    },
+    {
+      "id": "br-embrapa-agroapi",
+      "name": "AgroAPI",
+      "custodian": "Embrapa",
+      "jurisdiction": "br",
+      "located_in": null,
+      "domain": "models",
+      "url": "https://www.agroapi.cnptia.embrapa.br/portal/",
+      "access": [
+        "API"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "Embrapa's API store, which offers the research corporation's models and data on crops, climate risk and vegetation as services.",
+      "group": "latam",
+      "holds": [
+        "weather",
+        "soil",
+        "crop maps",
+        "pesticides"
+      ],
+      "grain": "catalogue",
+      "updates": "Not stated",
+      "cadence": "irregular",
+      "covers": "Brazil",
+      "formats": "APIs",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "The page is a script-only application, so this description draws on general knowledge."
+    },
+    {
+      "id": "crop-ontology",
+      "name": "Crop Ontology",
+      "custodian": "Alliance of Bioversity International and CIAT",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "models",
+      "url": "https://cropontology.org/",
+      "access": [
+        "API",
+        "Download"
+      ],
+      "standards": [
+        "REST",
+        "RDF",
+        "OBO"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Standard names for crop traits and the variables used to measure them, so that breeding trials can be compared.",
+      "group": "cross",
+      "holds": [
+        "ontology"
+      ],
+      "grain": "reference",
+      "updates": "Per crop",
+      "cadence": "irregular",
+      "covers": "40 ontologies, 39 of them trait dictionaries for single crops",
+      "formats": "RDF, API",
+      "licence": "CC BY 4.0",
+      "terms": "open",
+      "status": null,
+      "note": "Every crop ontology now carries a Zenodo DOI."
+    },
+    {
+      "id": "agroportal",
+      "name": "AgroPortal",
+      "custodian": "AgroPortal",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "models",
+      "url": "https://agroportal.lirmm.fr/",
+      "access": [
+        "API",
+        "Search"
+      ],
+      "standards": [
+        "REST",
+        "SPARQL"
+      ],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "A repository of ontologies and other semantic resources for agri-food, built on the OntoPortal software.",
+      "group": "cross",
+      "holds": [
+        "ontology",
+        "vocabulary"
+      ],
+      "grain": "catalogue",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Ontologies and vocabularies for agriculture, food and related fields",
+      "formats": "Web repository, API",
+      "licence": "Set per ontology",
+      "terms": "free",
+      "status": null,
+      "note": "The page read on the day said little, so part of this description is from general knowledge."
+    },
+    {
+      "id": "deere-operations-center-api",
+      "name": "John Deere Operations Center APIs",
+      "custodian": "Deere & Company",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "models",
+      "url": "https://developer.deere.com/",
+      "access": [
+        "API"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": true,
+      "checked": "2026-11-30",
+      "description": "Field boundaries, machine records and operations data from one manufacturer's farm platform, reachable by approved applications when the farmer agrees.",
+      "group": "cross",
+      "holds": [
+        "machine data",
+        "parcels",
+        "yield"
+      ],
+      "grain": "farm",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Farms that use John Deere equipment",
+      "formats": "API",
+      "licence": "Developer agreement",
+      "terms": "restricted",
+      "status": "not-open",
+      "note": "Listed as an example of data held by machinery makers. The page read on the day said little, so part of this description is from general knowledge."
+    },
+    {
+      "id": "oecd-pse",
+      "name": "Producer and Consumer Support Estimates",
+      "custodian": "OECD",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "policy",
+      "url": "https://www.oecd.org/en/topics/policy-issues/agricultural-policy-monitoring.html",
+      "access": [
+        "API",
+        "Download",
+        "Search"
+      ],
+      "standards": [
+        "SDMX"
+      ],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "Comparable estimates of the money that policy moves to and from farmers and consumers, country by country and commodity by commodity.",
+      "group": "intl",
+      "holds": [
+        "support estimates"
+      ],
+      "grain": "aggregate",
+      "updates": "Annual",
+      "cadence": "annual",
+      "covers": "56 countries, with Egypt and Peru added in 2026",
+      "formats": "OECD Data Explorer, CSV, Excel",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "The 2026 report put total support at USD 885 billion a year in 2023-25. The figures sit in the OECD Data Explorer, a script-only application."
+    },
+    {
+      "id": "global-nature-watch",
+      "name": "Global Nature Watch",
+      "custodian": "World Resources Institute",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "policy",
+      "url": "https://globalnaturewatch.org/",
+      "access": [
+        "Search",
+        "Download",
+        "API"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "Forest and nature monitoring from satellites: tree cover loss and alerts, used to check whether farm commodities come from cleared land.",
+      "group": "cross",
+      "holds": [
+        "deforestation",
+        "land cover"
+      ],
+      "grain": "mapped",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Global",
+      "formats": "Map, applications",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "Global Forest Watch now carries this name, and its address redirects here. The page read on the day said little, so part of this description is from general knowledge."
+    }
+  ]
+}

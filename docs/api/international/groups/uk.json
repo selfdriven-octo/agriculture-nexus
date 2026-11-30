@@ -1,0 +1,416 @@
+{
+  "name": "agriculture.nexus",
+  "edition": "International",
+  "version": "1.0.0",
+  "checked": "2026-11-30",
+  "group": {
+    "id": "uk",
+    "name": "United Kingdom",
+    "includes": "Defra, the Rural Payments Agency, AHDB, the Met Office, HSE, the Veterinary Medicines Directorate, Rothamsted, Cranfield and UKCEH."
+  },
+  "count": 13,
+  "sources": [
+    {
+      "id": "uk-agriculture-in-the-uk",
+      "name": "Agriculture in the United Kingdom",
+      "custodian": "Defra",
+      "jurisdiction": "gb",
+      "located_in": null,
+      "domain": "production",
+      "url": "https://www.gov.uk/government/collections/agriculture-in-the-united-kingdom",
+      "access": [
+        "Download",
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "The yearly statistical account of UK farming: incomes, land use, livestock, prices, commodity production, trade and organic farming.",
+      "group": "uk",
+      "holds": [
+        "production",
+        "area",
+        "livestock",
+        "prices",
+        "trade",
+        "farm accounts"
+      ],
+      "grain": "aggregate",
+      "updates": "Annual; the 2025 edition is dated 3 September 2026",
+      "cadence": "annual",
+      "covers": "United Kingdom",
+      "formats": "Report and data tables",
+      "licence": "Open Government Licence v3.0",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "uk-crome",
+      "name": "Crop Map of England (CROME)",
+      "custodian": "Rural Payments Agency",
+      "jurisdiction": "gb-eng",
+      "located_in": "gb",
+      "domain": "production",
+      "url": "https://www.data.gov.uk/dataset/0f52fe52-80f6-4aa7-bee2-afb9a320f631/crop-map-of-england-crome-2024",
+      "access": [
+        "Download"
+      ],
+      "standards": [
+        "WMS",
+        "WFS",
+        "OGC API"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "A yearly map of England in some 32 million hexagonal cells, each classified from satellite data as one of more than 15 crop types, grass or non-agricultural land.",
+      "group": "uk",
+      "holds": [
+        "crop maps"
+      ],
+      "grain": "mapped",
+      "updates": "Annual; editions for 2016 to 2024",
+      "cadence": "annual",
+      "covers": "England",
+      "formats": "Shapefile, GeoJSON, web services",
+      "licence": "Open Government Licence v3.0",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "uk-farm-business-survey",
+      "name": "Farm Business Survey",
+      "custodian": "Defra",
+      "jurisdiction": "gb-eng",
+      "located_in": "gb",
+      "domain": "production",
+      "url": "https://www.farmbusinesssurvey.co.uk/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "Farm business income, costs and performance from a yearly sample of farms, made anonymous and offered for benchmarking.",
+      "group": "uk",
+      "holds": [
+        "farm accounts"
+      ],
+      "grain": "aggregate",
+      "updates": "Annual",
+      "cadence": "annual",
+      "covers": "More than 1,500 farms in England each year",
+      "formats": "Dashboards, benchmarking tool",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "Funded by Defra and delivered by Promar."
+    },
+    {
+      "id": "uk-ukceh-crops",
+      "name": "UKCEH Land Cover plus: Crops",
+      "custodian": "UK Centre for Ecology & Hydrology",
+      "jurisdiction": "gb",
+      "located_in": null,
+      "domain": "production",
+      "url": "https://www.ceh.ac.uk/data/ceh-land-cover-plus-crops-2015",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": true,
+      "checked": "2026-11-30",
+      "description": "The crop grown in every field in Great Britain each year, classified from satellite data.",
+      "group": "uk",
+      "holds": [
+        "crop maps",
+        "parcels"
+      ],
+      "grain": "site",
+      "updates": "Annual",
+      "cadence": "annual",
+      "covers": "Great Britain: part of 2015, then 2016 to 2025",
+      "formats": "Licensed GIS data",
+      "licence": "Commercial licence",
+      "terms": "restricted",
+      "status": "not-open",
+      "note": "Free for academic research and teaching through EDINA."
+    },
+    {
+      "id": "uk-met-office-datahub",
+      "name": "Met Office Weather DataHub",
+      "custodian": "Met Office",
+      "jurisdiction": "gb",
+      "located_in": null,
+      "domain": "conditions",
+      "url": "https://datahub.metoffice.gov.uk/",
+      "access": [
+        "API"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": true,
+      "checked": "2026-11-30",
+      "description": "Forecast model output, site-specific forecasts, warnings, land observations and map images, by subscription to a plan.",
+      "group": "uk",
+      "holds": [
+        "weather",
+        "forecasts"
+      ],
+      "grain": "mapped",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "United Kingdom and the globe",
+      "formats": "GRIB2, GeoJSON, Atom, PNG",
+      "licence": "Weather DataHub terms and conditions",
+      "terms": "free",
+      "status": null,
+      "note": "Registration and a subscription are needed. Plans are priced by the number of API calls."
+    },
+    {
+      "id": "uk-landis",
+      "name": "LandIS, the Land Information System",
+      "custodian": "Cranfield University",
+      "jurisdiction": "gb",
+      "located_in": null,
+      "domain": "conditions",
+      "url": "https://www.landis.org.uk/data/index.cfm",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": true,
+      "checked": "2026-11-30",
+      "description": "The National Soil Map of England and Wales, its simplified Soilscapes version, the National Soil Inventory and soil series data.",
+      "group": "uk",
+      "holds": [
+        "soil"
+      ],
+      "grain": "mapped",
+      "updates": "Not stated",
+      "cadence": "irregular",
+      "covers": "England and Wales at 1:250,000",
+      "formats": "Licensed GIS data",
+      "licence": "Licensed for set periods, for a fee",
+      "terms": "restricted",
+      "status": "not-open",
+      "note": "Crown bodies and researchers pay an administrative fee and others a royalty."
+    },
+    {
+      "id": "uk-ahdb-markets",
+      "name": "AHDB markets and prices",
+      "custodian": "AHDB",
+      "jurisdiction": "gb",
+      "located_in": null,
+      "domain": "markets",
+      "url": "https://ahdb.org.uk/markets-and-prices",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "Farm-gate and market prices with trade dashboards for the sectors that pay the AHDB levy.",
+      "group": "uk",
+      "holds": [
+        "prices",
+        "trade"
+      ],
+      "grain": "aggregate",
+      "updates": "Weekly",
+      "cadence": "monthly-or-faster",
+      "covers": "Beef, lamb, pork, dairy, cereals and oilseeds in Great Britain",
+      "formats": "Web tables, dashboards",
+      "licence": "Internal business use only",
+      "terms": "free",
+      "status": null,
+      "note": "The terms allow use inside a business only. Sharing with third parties needs AHDB's written permission."
+    },
+    {
+      "id": "uk-ahdb-recommended-lists",
+      "name": "AHDB Recommended Lists",
+      "custodian": "AHDB",
+      "jurisdiction": "gb",
+      "located_in": null,
+      "domain": "inputs",
+      "url": "https://ahdb.org.uk/rl",
+      "access": [
+        "Search",
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "Trial results that rank crop varieties by yield, quality and disease resistance.",
+      "group": "uk",
+      "holds": [
+        "varieties",
+        "trials",
+        "yield"
+      ],
+      "grain": "entry",
+      "updates": "Annual",
+      "cadence": "annual",
+      "covers": "Wheat, barley, oats, oilseed rape and other crops in the UK",
+      "formats": "Online tables, app, PDF booklet",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "The 2026/27 lists went online on 1 December 2025. The 2027/28 lists were due on 30 November 2026."
+    },
+    {
+      "id": "uk-hse-pesticides",
+      "name": "HSE pesticide databases",
+      "custodian": "Health and Safety Executive",
+      "jurisdiction": "gb",
+      "located_in": null,
+      "domain": "inputs",
+      "url": "https://www.hse.gov.uk/pesticides/databases/index.htm",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Registers of authorised plant protection products for professional and amateur use, with the Great Britain register of maximum residue levels.",
+      "group": "uk",
+      "holds": [
+        "pesticides",
+        "residues"
+      ],
+      "grain": "entry",
+      "updates": "Not stated; the page was updated on 24 September 2025",
+      "cadence": "monthly-or-faster",
+      "covers": "Products authorised in Great Britain, extensions of use, adjuvants and residue limits",
+      "formats": "Web search",
+      "licence": "Open Government Licence v3.0",
+      "terms": "open",
+      "status": null,
+      "note": "The page says the UK-EU agreement on sanitary and phytosanitary rules will change how pesticides are regulated in Great Britain."
+    },
+    {
+      "id": "uk-vmd-product-database",
+      "name": "VMD Product Information Database",
+      "custodian": "Veterinary Medicines Directorate",
+      "jurisdiction": "gb",
+      "located_in": null,
+      "domain": "inputs",
+      "url": "https://www.vmd.defra.gov.uk/ProductInformationDatabase/",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Every veterinary medicine authorised in the UK, searchable and downloadable as a snapshot.",
+      "group": "uk",
+      "holds": [
+        "veterinary medicines"
+      ],
+      "grain": "entry",
+      "updates": "Almost at once after approval",
+      "cadence": "monthly-or-faster",
+      "covers": "Veterinary medicines authorised in Great Britain and Northern Ireland, with expired and suspended products",
+      "formats": "Excel, XML",
+      "licence": "Open Government Licence v3.0",
+      "terms": "open",
+      "status": null,
+      "note": "Marked as a beta service."
+    },
+    {
+      "id": "uk-plant-health-portal",
+      "name": "UK Plant Health Information Portal",
+      "custodian": "Defra",
+      "jurisdiction": "gb",
+      "located_in": null,
+      "domain": "inputs",
+      "url": "https://planthealthportal.defra.gov.uk/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "The UK's risk register of plant pests and diseases, with current alerts.",
+      "group": "uk",
+      "holds": [
+        "pests",
+        "alerts"
+      ],
+      "grain": "entry",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "More than 1,400 pests in the UK Plant Health Risk Register",
+      "formats": "Web search",
+      "licence": "Crown copyright",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "uk-cap-payments",
+      "name": "CAP Payments search",
+      "custodian": "Defra",
+      "jurisdiction": "gb",
+      "located_in": null,
+      "domain": "policy",
+      "url": "https://cap-payments.defra.gov.uk/",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Amounts received by each beneficiary, split into rural development, direct aid and market schemes.",
+      "group": "uk",
+      "holds": [
+        "payments"
+      ],
+      "grain": "farm",
+      "updates": "Annual",
+      "cadence": "annual",
+      "covers": "Recipients of farm payments across the UK; the 2024 financial year on the day",
+      "formats": "Web search, download",
+      "licence": "Crown copyright",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "uk-e-ra",
+      "name": "e-RA, the electronic Rothamsted Archive",
+      "custodian": "Rothamsted Research",
+      "jurisdiction": "gb",
+      "located_in": null,
+      "domain": "policy",
+      "url": "https://www.era.rothamsted.ac.uk/",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "Data from the oldest continuing agricultural experiments in the world, with weather records and documentation.",
+      "group": "uk",
+      "holds": [
+        "trials",
+        "research data",
+        "weather",
+        "yield"
+      ],
+      "grain": "site",
+      "updates": "As datasets are released",
+      "cadence": "irregular",
+      "covers": "Long-term field experiments at Rothamsted, measured since 1843",
+      "formats": "Summary and complete datasets",
+      "licence": "Conditions of use on the site",
+      "terms": "free",
+      "status": null,
+      "note": "Open-access datasets need no password. The fuller plot data asks for registration."
+    }
+  ]
+}

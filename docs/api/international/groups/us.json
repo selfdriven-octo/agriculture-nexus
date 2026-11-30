@@ -1,0 +1,855 @@
+{
+  "name": "agriculture.nexus",
+  "edition": "International",
+  "version": "1.0.0",
+  "checked": "2026-11-30",
+  "group": {
+    "id": "us",
+    "name": "United States",
+    "includes": "USDA and its agencies, EPA, FDA, NOAA, NASA, the CFTC and US-run monitoring programmes."
+  },
+  "count": 26,
+  "sources": [
+    {
+      "id": "us-nass-quick-stats",
+      "name": "NASS Quick Stats",
+      "custodian": "USDA NASS",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "production",
+      "url": "https://www.nass.usda.gov/Quick_Stats/",
+      "access": [
+        "API",
+        "Download",
+        "Search"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "The database behind USDA's official crop, livestock and farm economics statistics, with every survey and census estimate.",
+      "group": "us",
+      "holds": [
+        "production",
+        "area",
+        "yield",
+        "livestock",
+        "prices",
+        "census"
+      ],
+      "grain": "aggregate",
+      "updates": "With each report",
+      "cadence": "monthly-or-faster",
+      "covers": "United States, national to county",
+      "formats": "Query tool, exports, API",
+      "licence": "US government work, public domain",
+      "terms": "open",
+      "status": null,
+      "note": "The API documentation page blocks automated readers; general knowledge says the API asks for a free key. NASS announced on 28 August 2025 that it was discontinuing select surveys and reports."
+    },
+    {
+      "id": "us-cropland-data-layer",
+      "name": "Cropland Data Layer",
+      "custodian": "USDA NASS",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "production",
+      "url": "https://www.nass.usda.gov/Research_and_Science/Cropland/SARS1a.php",
+      "access": [
+        "Download",
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "A yearly map of the crop grown on every field in the United States, classified from satellite imagery.",
+      "group": "us",
+      "holds": [
+        "crop maps"
+      ],
+      "grain": "mapped",
+      "updates": "Annual; the 2025 layer was released on 27 February 2026",
+      "cadence": "annual",
+      "covers": "United States at 10 m from 2024, with a 30 m version",
+      "formats": "Raster, CroplandCROS viewer",
+      "licence": "US government work, public domain",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "us-census-of-agriculture",
+      "name": "Census of Agriculture",
+      "custodian": "USDA NASS",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "production",
+      "url": "https://www.nass.usda.gov/AgCensus/",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "The five-yearly count of US farms: land, operators, production, sales and expenses.",
+      "group": "us",
+      "holds": [
+        "census",
+        "production",
+        "livestock",
+        "farm accounts"
+      ],
+      "grain": "aggregate",
+      "updates": "Every five years",
+      "cadence": "irregular",
+      "covers": "Every US farm and ranch, published to county level",
+      "formats": "Query tool, tables",
+      "licence": "US government work, public domain",
+      "terms": "open",
+      "status": null,
+      "note": "The page read on the day said little, so part of this description is from general knowledge."
+    },
+    {
+      "id": "us-ers-data-products",
+      "name": "ERS data products",
+      "custodian": "USDA Economic Research Service",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "production",
+      "url": "https://www.ers.usda.gov/data-products",
+      "access": [
+        "API",
+        "Download",
+        "Search"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Economic data on farm income, costs, trade, food prices and rural America, including the farm survey that asks about finances and practices.",
+      "group": "us",
+      "holds": [
+        "farm accounts",
+        "prices",
+        "trade",
+        "food security",
+        "fertiliser"
+      ],
+      "grain": "aggregate",
+      "updates": "By product; the latest update on the day was 24 November 2026",
+      "cadence": "irregular",
+      "covers": "United States",
+      "formats": "Data files, charts, maps, query tools",
+      "licence": "US government work, public domain",
+      "terms": "open",
+      "status": null,
+      "note": "The page lists 99 products and marks many as discontinued. The crop practices part of the farm survey data was last updated in 2015. The two APIs need a key from api.data.gov."
+    },
+    {
+      "id": "us-crop-explorer",
+      "name": "Crop Explorer",
+      "custodian": "USDA Foreign Agricultural Service",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "production",
+      "url": "https://ipad.fas.usda.gov/cropexplorer/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Maps and charts of crop conditions around the world, by region and by commodity.",
+      "group": "us",
+      "holds": [
+        "crop maps",
+        "weather",
+        "forecasts"
+      ],
+      "grain": "mapped",
+      "updates": "Not stated",
+      "cadence": "monthly-or-faster",
+      "covers": "Major crop regions on every continent",
+      "formats": "Maps, charts",
+      "licence": "US government work, public domain",
+      "terms": "open",
+      "status": null,
+      "note": "The page read on the day said little, so part of this description is from general knowledge."
+    },
+    {
+      "id": "us-fsa-crop-acreage",
+      "name": "FSA crop acreage data",
+      "custodian": "USDA Farm Service Agency",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "production",
+      "url": "https://www.fsa.usda.gov/tools/informational/freedom-information-act-foia/electronic-reading-room/frequently-requested/crop-acreage-data",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "The acreage that producers report to FSA as planted, prevented from planting or failed, by county and crop.",
+      "group": "us",
+      "holds": [
+        "area"
+      ],
+      "grain": "aggregate",
+      "updates": "Monthly from August to December, then a final file",
+      "cadence": "monthly-or-faster",
+      "covers": "United States counties",
+      "formats": "ZIP files",
+      "licence": "US government work, public domain",
+      "terms": "open",
+      "status": null,
+      "note": "The October and November 2025 reports were not released because of the government shutdown."
+    },
+    {
+      "id": "us-soil-data-access",
+      "name": "Soil Data Access",
+      "custodian": "USDA NRCS",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "conditions",
+      "url": "https://sdmdataaccess.nrcs.usda.gov/",
+      "access": [
+        "API",
+        "Download"
+      ],
+      "standards": [
+        "REST",
+        "SQL"
+      ],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "Live queries against the national soil survey: soil map units and their properties, by SQL or by shape.",
+      "group": "us",
+      "holds": [
+        "soil"
+      ],
+      "grain": "mapped",
+      "updates": "Not stated",
+      "cadence": "annual",
+      "covers": "Soil survey areas across the United States",
+      "formats": "Web services, tabular and spatial data",
+      "licence": "US government work, public domain",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "us-nws-api",
+      "name": "National Weather Service API",
+      "custodian": "NOAA National Weather Service",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "conditions",
+      "url": "https://www.weather.gov/documentation/services-web-api",
+      "access": [
+        "API"
+      ],
+      "standards": [
+        "REST",
+        "GeoJSON",
+        "CAP"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Forecasts, alerts and observations from the US weather service.",
+      "group": "us",
+      "holds": [
+        "weather",
+        "forecasts",
+        "alerts"
+      ],
+      "grain": "mapped",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "United States",
+      "formats": "GeoJSON, JSON-LD, CAP, Atom",
+      "licence": "Open data, free to use for any purpose",
+      "terms": "open",
+      "status": null,
+      "note": "No key is needed; requests must carry a User-Agent header."
+    },
+    {
+      "id": "us-drought-monitor",
+      "name": "U.S. Drought Monitor",
+      "custodian": "National Drought Mitigation Center with USDA and NOAA",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "conditions",
+      "url": "https://droughtmonitor.unl.edu/DmData/DataDownload.aspx",
+      "access": [
+        "API",
+        "Download"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "The weekly map of drought across the United States, with area and population in each category.",
+      "group": "us",
+      "holds": [
+        "drought"
+      ],
+      "grain": "mapped",
+      "updates": "Weekly, on Thursdays; the latest on the day was 25 November 2026",
+      "cadence": "monthly-or-faster",
+      "covers": "United States",
+      "formats": "Statistics tables, map files, web service",
+      "licence": "Copyright National Drought Mitigation Center",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "us-nasa-power",
+      "name": "NASA POWER",
+      "custodian": "NASA Langley Research Center",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "conditions",
+      "url": "https://power.larc.nasa.gov/",
+      "access": [
+        "API",
+        "Download"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "Solar and weather data from satellites and models, with an agroclimatology set built for crop modelling.",
+      "group": "us",
+      "holds": [
+        "weather",
+        "climate"
+      ],
+      "grain": "mapped",
+      "updates": "Daily",
+      "cadence": "monthly-or-faster",
+      "covers": "Global",
+      "formats": "API, data viewer",
+      "licence": "US government work, public domain",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "us-openet",
+      "name": "OpenET",
+      "custodian": "OpenET consortium",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "conditions",
+      "url": "https://etdata.org/",
+      "access": [
+        "API",
+        "Search"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "Satellite-based estimates of the water that crops and land actually use, field by field.",
+      "group": "us",
+      "holds": [
+        "evapotranspiration",
+        "water"
+      ],
+      "grain": "mapped",
+      "updates": "Daily, monthly and annual",
+      "cadence": "monthly-or-faster",
+      "covers": "Field scale at 30 m, expanding beyond the United States",
+      "formats": "Data Explorer, API",
+      "licence": "All rights reserved",
+      "terms": "free",
+      "status": null,
+      "note": "Run by a consortium that includes NASA and the USGS."
+    },
+    {
+      "id": "us-prism",
+      "name": "PRISM climate data",
+      "custodian": "PRISM Group, Oregon State University",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "conditions",
+      "url": "https://prism.oregonstate.edu/",
+      "access": [
+        "API",
+        "Download"
+      ],
+      "standards": [
+        "NetCDF"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Gridded temperature and precipitation for the United States, as daily and monthly series with 30-year normals.",
+      "group": "us",
+      "holds": [
+        "weather",
+        "climate"
+      ],
+      "grain": "mapped",
+      "updates": "Daily",
+      "cadence": "monthly-or-faster",
+      "covers": "United States at 4 km and 800 m; daily from 1981, monthly from 1895",
+      "formats": "netCDF",
+      "licence": "Free of charge; terms of use linked",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "us-ams-market-news",
+      "name": "AMS Market News API",
+      "custodian": "USDA Agricultural Marketing Service",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "markets",
+      "url": "https://mymarketnews.ams.usda.gov/mymarketnews-api",
+      "access": [
+        "API",
+        "Search"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "The raw data behind USDA's published market reports, in bulk, with step-by-step guides.",
+      "group": "us",
+      "holds": [
+        "prices"
+      ],
+      "grain": "aggregate",
+      "updates": "With each market report",
+      "cadence": "monthly-or-faster",
+      "covers": "US farm commodity markets",
+      "formats": "API, Excel",
+      "licence": "US government work, public domain",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "us-fas-data",
+      "name": "FAS databases",
+      "custodian": "USDA Foreign Agricultural Service",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "markets",
+      "url": "https://www.fas.usda.gov/data",
+      "access": [
+        "API",
+        "Download",
+        "Search"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "USDA's view of world agriculture: supply and demand by commodity and country, US trade and weekly export sales.",
+      "group": "us",
+      "holds": [
+        "production",
+        "stocks",
+        "trade",
+        "forecasts"
+      ],
+      "grain": "aggregate",
+      "updates": "Weekly and monthly",
+      "cadence": "monthly-or-faster",
+      "covers": "World production, supply and distribution by country, and US export sales",
+      "formats": "Query tools, downloads",
+      "licence": "US government work, public domain",
+      "terms": "open",
+      "status": null,
+      "note": "The page read on the day still carried a notice that an export sales release was held up by a lapse in government funding in 2025. The page read on the day said little, so part of this description is from general knowledge."
+    },
+    {
+      "id": "us-wasde",
+      "name": "World Agricultural Supply and Demand Estimates",
+      "custodian": "USDA Office of the Chief Economist",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "markets",
+      "url": "https://www.usda.gov/oce/commodity/wasde",
+      "access": [
+        "Documents",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "The monthly report that sets USDA's official forecasts of supply and use for grains, oilseeds, cotton, sugar, meat and dairy.",
+      "group": "us",
+      "holds": [
+        "forecasts",
+        "stocks",
+        "production",
+        "trade"
+      ],
+      "grain": "aggregate",
+      "updates": "Monthly",
+      "cadence": "monthly-or-faster",
+      "covers": "United States and world, by commodity",
+      "formats": "PDF, Excel, XML, text",
+      "licence": "US government work, public domain",
+      "terms": "open",
+      "status": null,
+      "note": "The page read on the day still showed the report of 9 October 2026 as the latest."
+    },
+    {
+      "id": "us-cftc-cot",
+      "name": "Commitments of Traders",
+      "custodian": "US Commodity Futures Trading Commission",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "markets",
+      "url": "https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm",
+      "access": [
+        "API",
+        "Download"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Who holds what in the futures markets each Tuesday, by class of trader.",
+      "group": "us",
+      "holds": [
+        "futures positions"
+      ],
+      "grain": "aggregate",
+      "updates": "Weekly, on Fridays at 3:30 pm Eastern",
+      "cadence": "monthly-or-faster",
+      "covers": "US futures and options markets, with a supplement for 13 agricultural contracts",
+      "formats": "CSV, TSV, XML, RDF, RSS",
+      "licence": "US government work, public domain",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "us-fews-net",
+      "name": "FEWS NET",
+      "custodian": "FEWS NET, funded by the US Department of State",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "markets",
+      "url": "https://fews.net/",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [
+        "IPC"
+      ],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "Analysis and forecasts of acute food insecurity, with the market and climate monitoring behind them.",
+      "group": "us",
+      "holds": [
+        "food security",
+        "prices",
+        "forecasts"
+      ],
+      "grain": "aggregate",
+      "updates": "Monthly",
+      "cadence": "monthly-or-faster",
+      "covers": "Food-insecure countries in Africa, Asia, the Middle East, Latin America and the Caribbean",
+      "formats": "Reports, maps, Data Explorer",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "Suspended for six months in early 2025 when US foreign aid was frozen, and back online that June. In August 2026 it stopped reporting on Afghanistan, Somalia and Yemen; press reports said the State Department would resume in September. The site says it is not official US Government information."
+    },
+    {
+      "id": "us-grin-global",
+      "name": "GRIN-Global",
+      "custodian": "USDA Agricultural Research Service",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "inputs",
+      "url": "https://www.ars-grin.gov/",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [
+        "MCPD"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "The catalogue of seeds and plant material held by the US genebanks, with passport and evaluation data.",
+      "group": "us",
+      "holds": [
+        "genetic resources",
+        "varieties"
+      ],
+      "grain": "entry",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "More than 600,000 active accessions in the US National Plant Germplasm System",
+      "formats": "Web search, exports",
+      "licence": "US government work, public domain",
+      "terms": "open",
+      "status": null,
+      "note": "On the day the plant variety protection dataset was under maintenance during a site redesign."
+    },
+    {
+      "id": "us-pesticide-data-program",
+      "name": "Pesticide Data Program",
+      "custodian": "USDA Agricultural Marketing Service",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "inputs",
+      "url": "https://www.ams.usda.gov/datasets/pdp",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "A national database of pesticide residues measured on food, weighted toward foods eaten most by infants and children.",
+      "group": "us",
+      "holds": [
+        "residues"
+      ],
+      "grain": "event",
+      "updates": "Annual; the latest summary covers 2024",
+      "cadence": "annual",
+      "covers": "Pesticide residues on foods sold in the United States",
+      "formats": "Database search",
+      "licence": "US government work, public domain",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "us-epa-ppls",
+      "name": "Pesticide Product and Label System",
+      "custodian": "US EPA",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "inputs",
+      "url": "https://www.epa.gov/pesticide-labels/pesticide-product-label-system-ppls-more-information",
+      "access": [
+        "API",
+        "Search"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "Every pesticide label EPA has accepted, searchable by product, ingredient, company or registration number.",
+      "group": "us",
+      "holds": [
+        "pesticides"
+      ],
+      "grain": "entry",
+      "updates": "Not stated; the page was updated on 10 November 2026",
+      "cadence": "monthly-or-faster",
+      "covers": "More than 170,000 current and historical pesticide labels",
+      "formats": "Searchable PDF, API",
+      "licence": "US government work, public domain",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "us-fda-green-book",
+      "name": "Approved Animal Drug Products (Green Book)",
+      "custodian": "US FDA",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "inputs",
+      "url": "https://www.fda.gov/animal-veterinary/products/approved-animal-drug-products-green-book",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "The list of approved animal drugs, with patent and exclusivity information for each.",
+      "group": "us",
+      "holds": [
+        "veterinary medicines"
+      ],
+      "grain": "entry",
+      "updates": "Monthly",
+      "cadence": "monthly-or-faster",
+      "covers": "Animal drugs approved in the United States",
+      "formats": "Animal Drugs @ FDA search",
+      "licence": "US government work, public domain",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "us-nal-thesaurus",
+      "name": "NAL Thesaurus (NALT)",
+      "custodian": "USDA National Agricultural Library",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "models",
+      "url": "https://lod.nal.usda.gov/",
+      "access": [
+        "API",
+        "Download",
+        "Search"
+      ],
+      "standards": [
+        "SKOS",
+        "REST"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "An agricultural concept space in four vocabularies, in English with a Spanish interface.",
+      "group": "us",
+      "holds": [
+        "vocabulary"
+      ],
+      "grain": "reference",
+      "updates": "Modified 5 October 2026",
+      "cadence": "annual",
+      "covers": "77,093 concepts in the full scheme, 14,196 in the core and 52,978 taxa",
+      "formats": "Skosmos browser, RDF/XML, Turtle, REST API",
+      "licence": "CC BY 4.0",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "us-fsa-payment-files",
+      "name": "FSA payment files",
+      "custodian": "USDA Farm Service Agency",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "policy",
+      "url": "https://www.fsa.usda.gov/tools/informational/freedom-information-act-foia/electronic-reading-room/frequently-requested/payment-files",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Names, addresses and amounts for people and businesses paid under US farm programmes, in files by state.",
+      "group": "us",
+      "holds": [
+        "payments"
+      ],
+      "grain": "farm",
+      "updates": "Annual",
+      "cadence": "annual",
+      "covers": "Payments to farm programme participants, 2004 to 2025",
+      "formats": "Excel",
+      "licence": "US government work, public domain",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "us-rma-summary-of-business",
+      "name": "RMA Summary of Business",
+      "custodian": "USDA Risk Management Agency",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "policy",
+      "url": "https://www.rma.usda.gov/tools-reports/summary-of-business",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Federal crop insurance experience by state, county and crop, with livestock, dairy and cause-of-loss files.",
+      "group": "us",
+      "holds": [
+        "insurance"
+      ],
+      "grain": "aggregate",
+      "updates": "Not stated",
+      "cadence": "irregular",
+      "covers": "Federal crop insurance by state, county and crop, 1989 to the present",
+      "formats": "Report tool, data files",
+      "licence": "US government work, public domain",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "us-ag-data-commons",
+      "name": "Ag Data Commons",
+      "custodian": "USDA National Agricultural Library",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "policy",
+      "url": "https://www.nal.usda.gov/services/agdatacommons",
+      "access": [
+        "Download",
+        "Search"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "USDA's catalogue and repository for data from the research it funds.",
+      "group": "us",
+      "holds": [
+        "research data"
+      ],
+      "grain": "catalogue",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Datasets from USDA-funded research",
+      "formats": "Files, API",
+      "licence": "Set per dataset",
+      "terms": "free",
+      "status": null,
+      "note": "This address is the library's page about the service; the repository itself would not open to a reader."
+    },
+    {
+      "id": "us-organic-integrity",
+      "name": "Organic INTEGRITY Database",
+      "custodian": "USDA Agricultural Marketing Service",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "policy",
+      "url": "https://organic.ams.usda.gov/integrity/",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "The register of farms and businesses certified organic under USDA rules.",
+      "group": "us",
+      "holds": [
+        "certification"
+      ],
+      "grain": "entry",
+      "updates": "Not stated",
+      "cadence": "monthly-or-faster",
+      "covers": "Operations certified under the USDA organic standard, worldwide",
+      "formats": "Web search, exports",
+      "licence": "US government work, public domain",
+      "terms": "open",
+      "status": null,
+      "note": "The application returned an error to the reader on the day. The page is a script-only application, so this description draws on general knowledge."
+    }
+  ]
+}

@@ -1,0 +1,659 @@
+{
+  "name": "agriculture.nexus",
+  "edition": "International",
+  "version": "1.0.0",
+  "checked": "2026-11-30",
+  "domain": {
+    "id": "policy",
+    "title": "Support, rules & research",
+    "question": "Who is paid, what is required, and what is known"
+  },
+  "count": 21,
+  "sources": [
+    {
+      "id": "fao-agris",
+      "name": "AGRIS",
+      "custodian": "FAO",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "policy",
+      "url": "https://agris.fao.org/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "A bibliographic database of food and agriculture research: articles, theses, reports, grey literature and datasets, with weight given to work from the global South.",
+      "group": "intl",
+      "holds": [
+        "publications",
+        "research data"
+      ],
+      "grain": "catalogue",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "16.6 million records from 2,108 providers in 168 countries and 257 languages",
+      "formats": "Web search",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "Running since 1974. The page describes no API or bulk file."
+    },
+    {
+      "id": "fao-faolex",
+      "name": "FAOLEX",
+      "custodian": "FAO",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "policy",
+      "url": "https://www.fao.org/faolex/en/",
+      "access": [
+        "Search",
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "A database of national legislation and policy on food, agriculture and natural resources, with an abstract and the full text for each entry.",
+      "group": "intl",
+      "holds": [
+        "legislation"
+      ],
+      "grain": "reference",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "National laws, regulations and policies on food, agriculture and natural resources",
+      "formats": "Abstracts, indexing and full texts on the web",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "oecd-pse",
+      "name": "Producer and Consumer Support Estimates",
+      "custodian": "OECD",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "policy",
+      "url": "https://www.oecd.org/en/topics/policy-issues/agricultural-policy-monitoring.html",
+      "access": [
+        "API",
+        "Download",
+        "Search"
+      ],
+      "standards": [
+        "SDMX"
+      ],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "Comparable estimates of the money that policy moves to and from farmers and consumers, country by country and commodity by commodity.",
+      "group": "intl",
+      "holds": [
+        "support estimates"
+      ],
+      "grain": "aggregate",
+      "updates": "Annual",
+      "cadence": "annual",
+      "covers": "56 countries, with Egypt and Peru added in 2026",
+      "formats": "OECD Data Explorer, CSV, Excel",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "The 2026 report put total support at USD 885 billion a year in 2023-25. The figures sit in the OECD Data Explorer, a script-only application."
+    },
+    {
+      "id": "wto-eping",
+      "name": "ePing SPS and TBT Platform",
+      "custodian": "WTO, UN DESA and ITC",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "policy",
+      "url": "https://www.epingalert.org/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "Notifications of new food safety, animal health, plant health and product rules that affect trade, searchable by product and country.",
+      "group": "intl",
+      "holds": [
+        "import conditions",
+        "legislation",
+        "alerts"
+      ],
+      "grain": "event",
+      "updates": "As members notify",
+      "cadence": "monthly-or-faster",
+      "covers": "Sanitary, phytosanitary and technical measures notified to the WTO",
+      "formats": "Web search, email alerts",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "Registration is asked for to receive alerts. The page read on the day said little, so part of this description is from general knowledge."
+    },
+    {
+      "id": "eu-cap-beneficiaries",
+      "name": "CAP beneficiaries: national publication sites",
+      "custodian": "European Commission and member states",
+      "jurisdiction": "eu",
+      "located_in": null,
+      "domain": "policy",
+      "url": "https://agriculture.ec.europa.eu/common-agricultural-policy/financing-cap/beneficiaries_en",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Who received EU farm payments: name, municipality, measure and amount, published by each member state on its own site.",
+      "group": "eu",
+      "holds": [
+        "payments"
+      ],
+      "grain": "farm",
+      "updates": "By 31 May each year",
+      "cadence": "annual",
+      "covers": "Recipients of common agricultural policy payments in each member state",
+      "formats": "National websites",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "Names are withheld for payments of EUR 1,250 or less, and each year stays public for two years. The page names no single EU-wide database."
+    },
+    {
+      "id": "de-agrarzahlungen",
+      "name": "agrarzahlungen.de",
+      "custodian": "Bundesanstalt für Landwirtschaft und Ernährung",
+      "jurisdiction": "de",
+      "located_in": null,
+      "domain": "policy",
+      "url": "https://www.agrarzahlungen.de/",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Germany's list of farm payment recipients, searchable by name and place and downloadable whole.",
+      "group": "europe",
+      "holds": [
+        "payments"
+      ],
+      "grain": "farm",
+      "updates": "Annual",
+      "cadence": "annual",
+      "covers": "Recipients of common agricultural policy payments in Germany, from 2023",
+      "formats": "Web search, one file for all recipients",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "The former address, agrar-fischerei-zahlungen.de, redirects here."
+    },
+    {
+      "id": "no-landbruksdirektoratet",
+      "name": "Landbruksdirektoratet open data",
+      "custodian": "Norwegian Agriculture Agency",
+      "jurisdiction": "no",
+      "located_in": null,
+      "domain": "policy",
+      "url": "https://www.landbruksdirektoratet.no/nb/statistikk-og-utviklingstrekk",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "Subsidies paid to each farm enterprise, price subsidies and deliveries of produce from farms to the food industry.",
+      "group": "europe",
+      "holds": [
+        "payments",
+        "production"
+      ],
+      "grain": "farm",
+      "updates": "Not stated",
+      "cadence": "annual",
+      "covers": "Farm enterprises in Norway",
+      "formats": "Datasets on data.norge.no",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "uk-cap-payments",
+      "name": "CAP Payments search",
+      "custodian": "Defra",
+      "jurisdiction": "gb",
+      "located_in": null,
+      "domain": "policy",
+      "url": "https://cap-payments.defra.gov.uk/",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Amounts received by each beneficiary, split into rural development, direct aid and market schemes.",
+      "group": "uk",
+      "holds": [
+        "payments"
+      ],
+      "grain": "farm",
+      "updates": "Annual",
+      "cadence": "annual",
+      "covers": "Recipients of farm payments across the UK; the 2024 financial year on the day",
+      "formats": "Web search, download",
+      "licence": "Crown copyright",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "uk-e-ra",
+      "name": "e-RA, the electronic Rothamsted Archive",
+      "custodian": "Rothamsted Research",
+      "jurisdiction": "gb",
+      "located_in": null,
+      "domain": "policy",
+      "url": "https://www.era.rothamsted.ac.uk/",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "Data from the oldest continuing agricultural experiments in the world, with weather records and documentation.",
+      "group": "uk",
+      "holds": [
+        "trials",
+        "research data",
+        "weather",
+        "yield"
+      ],
+      "grain": "site",
+      "updates": "As datasets are released",
+      "cadence": "irregular",
+      "covers": "Long-term field experiments at Rothamsted, measured since 1843",
+      "formats": "Summary and complete datasets",
+      "licence": "Conditions of use on the site",
+      "terms": "free",
+      "status": null,
+      "note": "Open-access datasets need no password. The fuller plot data asks for registration."
+    },
+    {
+      "id": "us-fsa-payment-files",
+      "name": "FSA payment files",
+      "custodian": "USDA Farm Service Agency",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "policy",
+      "url": "https://www.fsa.usda.gov/tools/informational/freedom-information-act-foia/electronic-reading-room/frequently-requested/payment-files",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Names, addresses and amounts for people and businesses paid under US farm programmes, in files by state.",
+      "group": "us",
+      "holds": [
+        "payments"
+      ],
+      "grain": "farm",
+      "updates": "Annual",
+      "cadence": "annual",
+      "covers": "Payments to farm programme participants, 2004 to 2025",
+      "formats": "Excel",
+      "licence": "US government work, public domain",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "us-rma-summary-of-business",
+      "name": "RMA Summary of Business",
+      "custodian": "USDA Risk Management Agency",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "policy",
+      "url": "https://www.rma.usda.gov/tools-reports/summary-of-business",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Federal crop insurance experience by state, county and crop, with livestock, dairy and cause-of-loss files.",
+      "group": "us",
+      "holds": [
+        "insurance"
+      ],
+      "grain": "aggregate",
+      "updates": "Not stated",
+      "cadence": "irregular",
+      "covers": "Federal crop insurance by state, county and crop, 1989 to the present",
+      "formats": "Report tool, data files",
+      "licence": "US government work, public domain",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "us-ag-data-commons",
+      "name": "Ag Data Commons",
+      "custodian": "USDA National Agricultural Library",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "policy",
+      "url": "https://www.nal.usda.gov/services/agdatacommons",
+      "access": [
+        "Download",
+        "Search"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "USDA's catalogue and repository for data from the research it funds.",
+      "group": "us",
+      "holds": [
+        "research data"
+      ],
+      "grain": "catalogue",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Datasets from USDA-funded research",
+      "formats": "Files, API",
+      "licence": "Set per dataset",
+      "terms": "free",
+      "status": null,
+      "note": "This address is the library's page about the service; the repository itself would not open to a reader."
+    },
+    {
+      "id": "us-organic-integrity",
+      "name": "Organic INTEGRITY Database",
+      "custodian": "USDA Agricultural Marketing Service",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "policy",
+      "url": "https://organic.ams.usda.gov/integrity/",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "The register of farms and businesses certified organic under USDA rules.",
+      "group": "us",
+      "holds": [
+        "certification"
+      ],
+      "grain": "entry",
+      "updates": "Not stated",
+      "cadence": "monthly-or-faster",
+      "covers": "Operations certified under the USDA organic standard, worldwide",
+      "formats": "Web search, exports",
+      "licence": "US government work, public domain",
+      "terms": "open",
+      "status": null,
+      "note": "The application returned an error to the reader on the day. The page is a script-only application, so this description draws on general knowledge."
+    },
+    {
+      "id": "resakss",
+      "name": "ReSAKSS",
+      "custodian": "AKADEMIYA2063",
+      "jurisdiction": "multi",
+      "located_in": null,
+      "domain": "policy",
+      "url": "https://www.resakss.org/",
+      "access": [
+        "Search",
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Indicators that track Africa's shared agricultural development commitments, with material from the biennial reviews.",
+      "group": "africa",
+      "holds": [
+        "support estimates",
+        "production",
+        "food security"
+      ],
+      "grain": "aggregate",
+      "updates": "With each review cycle",
+      "cadence": "irregular",
+      "covers": "African Union member states",
+      "formats": "Maps, PDF",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "cgiar-asti",
+      "name": "ASTI",
+      "custodian": "CGIAR and IFPRI",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "policy",
+      "url": "https://www.asti.cgiar.org/data",
+      "access": [
+        "Download",
+        "Search"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "What countries spend on public agricultural research and how many researchers they employ.",
+      "group": "cross",
+      "holds": [
+        "research data",
+        "support estimates"
+      ],
+      "grain": "aggregate",
+      "updates": "Not stated",
+      "cadence": "irregular",
+      "covers": "National agricultural research systems, by country and region",
+      "formats": "Charts, maps, data sheets",
+      "licence": "Copyright ASTI 2023",
+      "terms": "free",
+      "status": null,
+      "note": "The newest copyright date on the page was 2023."
+    },
+    {
+      "id": "cgiar-gardian",
+      "name": "GARDIAN",
+      "custodian": "CGIAR",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "policy",
+      "url": "https://gardian.cgiar.org/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "A search engine over the research data and publications of the CGIAR centres.",
+      "group": "cross",
+      "holds": [
+        "research data",
+        "publications"
+      ],
+      "grain": "catalogue",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Datasets and publications from CGIAR centres",
+      "formats": "Web search",
+      "licence": "Set per record",
+      "terms": "free",
+      "status": null,
+      "note": "The page is a script-only application, so this description draws on general knowledge."
+    },
+    {
+      "id": "cimmyt-research-data",
+      "name": "CIMMYT Research Data",
+      "custodian": "CIMMYT",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "policy",
+      "url": "https://data.cimmyt.org/",
+      "access": [
+        "Download",
+        "Search"
+      ],
+      "standards": [
+        "Dataverse"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "CIMMYT's research data repository: maize and wheat breeding data, trial datasets and software.",
+      "group": "cross",
+      "holds": [
+        "research data",
+        "trials",
+        "genetic resources"
+      ],
+      "grain": "catalogue",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Maize and wheat research worldwide; 718 datasets and software items",
+      "formats": "Dataverse repository",
+      "licence": "Set per dataset",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "globalgap-certificates",
+      "name": "GLOBALG.A.P. certificate search",
+      "custodian": "GLOBALG.A.P.",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "policy",
+      "url": "https://database.globalgap.org/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": null,
+      "description": "A lookup that checks one producer's farm assurance certificate at a time.",
+      "group": "cross",
+      "holds": [
+        "certification"
+      ],
+      "grain": "entry",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Producers certified to GLOBALG.A.P. standards",
+      "formats": "Web lookup",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "The address redirects to a portal on another host, which was not read. The address would not open to a reader on the day; the description is from general knowledge."
+    },
+    {
+      "id": "ag-data-transparent",
+      "name": "Ag Data Transparent",
+      "custodian": "Ag Data Transparent",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "policy",
+      "url": "https://www.agdatatransparent.com/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "A register of farm technology companies whose data contracts have been checked against eleven questions on ownership, use, portability and security.",
+      "group": "cross",
+      "holds": [
+        "certification",
+        "machine data"
+      ],
+      "grain": "entry",
+      "updates": "As companies are certified",
+      "cadence": "irregular",
+      "covers": "Farm technology providers, mostly in North America",
+      "formats": "Company evaluations on the web",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "The home page listed 27 certified companies on the day."
+    },
+    {
+      "id": "global-nature-watch",
+      "name": "Global Nature Watch",
+      "custodian": "World Resources Institute",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "policy",
+      "url": "https://globalnaturewatch.org/",
+      "access": [
+        "Search",
+        "Download",
+        "API"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "Forest and nature monitoring from satellites: tree cover loss and alerts, used to check whether farm commodities come from cleared land.",
+      "group": "cross",
+      "holds": [
+        "deforestation",
+        "land cover"
+      ],
+      "grain": "mapped",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Global",
+      "formats": "Map, applications",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "Global Forest Watch now carries this name, and its address redirects here. The page read on the day said little, so part of this description is from general knowledge."
+    },
+    {
+      "id": "farmsubsidy",
+      "name": "FarmSubsidy.org",
+      "custodian": "FragDenStaat",
+      "jurisdiction": "eu",
+      "located_in": null,
+      "domain": "policy",
+      "url": "https://farmsubsidy.org/",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": true,
+      "checked": "2026-11-30",
+      "description": "EU farm payment data gathered from each country's publication site into one searchable place.",
+      "group": "cross",
+      "holds": [
+        "payments"
+      ],
+      "grain": "farm",
+      "updates": "Regular",
+      "cadence": "annual",
+      "covers": "Recipients of EU farm payments in the 27 member states and the UK",
+      "formats": "Web search, raw data",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "The full dataset needs a login, and the site says legal limits restrict detailed payment data."
+    }
+  ]
+}

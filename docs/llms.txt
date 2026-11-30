@@ -1,0 +1,53 @@
+# agriculture.nexus
+
+> A Nexus for Intelligent Agricultural Decisions. An independent, read-only register of open data sources about agriculture. First edition: International, 225 sources, compiled 2026-11-30.
+
+Use the JSON endpoints below rather than scraping the HTML. Cite each source's custodian and url. Only records with "terms": "open" allow reuse; "free" means free of charge with rights reserved or no licence named, and "restricted" means members, an agreement or a fee. Records with "checked": null are unconfirmed, and a note says where a description rests on general knowledge. Licences vary per source. Give no farming advice from this register. Records with "grain": "farm" concern single farms or named payment recipients: handle them with care.
+
+## Machine interface
+
+- [API index](https://agriculture.nexus/api/index.json): every edition and endpoint
+- [Agent card](https://agriculture.nexus/.well-known/agent.json): capabilities, skills and usage policy
+- [All International sources](https://agriculture.nexus/api/international/sources.json)
+- [International sources with an API](https://agriculture.nexus/api/international/apis.json)
+- [Sources by standard](https://agriculture.nexus/api/international/standards.json): from a standard such as SDMX, WMS or ISO 11783 to the sources that use it
+
+## By place
+
+- [International bodies](https://agriculture.nexus/api/international/groups/intl.json): FAO, WOAH, the IPPC, Codex, the World Bank, the OECD, WFP, the WTO, UPOV, the UN Statistics Division, the International Grains Council, ECMWF and ESA.
+- [European Union](https://agriculture.nexus/api/international/groups/eu.json): The European Commission, Eurostat, the JRC, Copernicus, EFSA, the EMA, the CPVO and the EU open data portal.
+- [European countries](https://agriculture.nexus/api/international/groups/europe.json): France, Germany, the Netherlands, Denmark, Sweden, Norway, Finland, Switzerland, Spain, Italy and Ireland, with EPPO and the European genebank catalogue.
+- [United Kingdom](https://agriculture.nexus/api/international/groups/uk.json): Defra, the Rural Payments Agency, AHDB, the Met Office, HSE, the Veterinary Medicines Directorate, Rothamsted, Cranfield and UKCEH.
+- [United States](https://agriculture.nexus/api/international/groups/us.json): USDA and its agencies, EPA, FDA, NOAA, NASA, the CFTC and US-run monitoring programmes.
+- [Canada](https://agriculture.nexus/api/international/groups/canada.json): Statistics Canada, Agriculture and Agri-Food Canada, the Canadian Grain Commission, Health Canada and Environment and Climate Change Canada.
+- [Oceania](https://agriculture.nexus/api/international/groups/oceania.json): Australia, with New South Wales, Queensland and Western Australia, and New Zealand.
+- [Asia](https://agriculture.nexus/api/international/groups/asia.json): Japan, Korea, India, Indonesia, the Philippines, Taiwan and the ASEAN food security system.
+- [Latin America](https://agriculture.nexus/api/international/groups/latam.json): Brazil, Argentina, Mexico, Chile and Colombia.
+- [Africa](https://agriculture.nexus/api/international/groups/africa.json): South Africa, Kenya, Rwanda, Tanzania and Ghana, with regional bodies and projects.
+- [Cross-border sources](https://agriculture.nexus/api/international/groups/cross.json): CGIAR centres, research institutes, standards and industry bodies, and open projects that span countries.
+
+## By domain
+
+- [Crops, livestock & land use](https://agriculture.nexus/api/international/domains/production.json): What is grown and raised, and where. Statistics offices and FAO count what is grown and raised. The newer layer is the map: the crop on every field, classified from satellites, and the parcels farmers declare for aid, which the Netherlands, Denmark, France and England publish outright. Farm accounts are public as averages only.
+- [Weather, water & soil](https://agriculture.nexus/api/international/domains/conditions.json): What the season and the ground are doing. The most open part of the register. Satellite records, reanalysis and soil grids carry open licences and often an API. National weather services differ more, from no key at all to a subscription plan.
+- [Prices, trade & food security](https://agriculture.nexus/api/international/domains/markets.json): What it sells for, and where it goes. World reference prices are free from FAO and the World Bank. Prices closer to the farm come from levy bodies and market services, and their terms often limit reuse. Food security warnings rest on a small number of funders.
+- [Seeds, inputs & biosecurity](https://agriculture.nexus/api/international/domains/inputs.json): What goes in, and what threatens it. Registers of what may be used: pesticides, veterinary medicines, varieties and the plant material held in genebanks, with the alerts for pests and animal disease. Most are built for looking up one product. A few offer a file or an API.
+- [Codes, vocabularies & schemas](https://agriculture.nexus/api/international/domains/models.json): What a machine can use directly. The vocabularies, classifications and schemas that let systems agree on a crop, a pest, a trait or a machine signal. The vocabularies are open. The machine layer is split between an open data dictionary and compatibility data kept for members.
+- [Support, rules & research](https://agriculture.nexus/api/international/domains/policy.json): Who is paid, what is required, and what is known. Who received farm payments, what support costs, what the rules are and what research has found. Payment data names recipients in the EU, the UK and the United States, each under its own limits.
+
+## For people
+
+- [Home: all editions](https://agriculture.nexus/)
+- [International edition](https://agriculture.nexus/international/)
+- [Agent interface guide](https://agriculture.nexus/agents/)
+
+## Related
+
+- [dSociety.io](https://dsociety.io/)
+- [government.nexus](https://government.nexus/)
+- [housing.nexus](https://housing.nexus/)
+- [standards.nexus](https://standards.nexus/)
+- [legal.nexus](https://legal.nexus/)
+- [engineering.nexus](https://engineering.nexus/)
+- [healthcare.nexus](https://healthcare.nexus/)
+- [financial.nexus](https://financial.nexus/)
