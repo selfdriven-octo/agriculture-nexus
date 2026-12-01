@@ -1,0 +1,467 @@
+{
+  "name": "agriculture.nexus",
+  "edition": "Australia",
+  "version": "1.0.0",
+  "checked": "2026-12-01",
+  "group": {
+    "id": "research",
+    "name": "Research organisations",
+    "includes": "CSIRO, TERN, the Atlas of Living Australia, universities and national research infrastructure."
+  },
+  "count": 15,
+  "sources": [
+    {
+      "id": "au-epaddocks",
+      "name": "ePaddocks",
+      "custodian": "CSIRO",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "production",
+      "url": "https://agdatashop.csiro.au/epaddocks-v2",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": true,
+      "checked": "2026-12-01",
+      "description": "Paddock boundaries found by machine learning in satellite images.",
+      "group": "research",
+      "holds": [
+        "parcels"
+      ],
+      "grain": "site",
+      "updates": "Occasional updates",
+      "cadence": "irregular",
+      "covers": "Farming areas of mainland Australia, except the Northern Territory",
+      "formats": "Shapefile",
+      "licence": "Sold; terms not stated on the page",
+      "terms": "restricted",
+      "status": "not-open",
+      "note": "A state costs $1,500 and the national set $4,500 before tax. A purchase gives twelve months of downloads."
+    },
+    {
+      "id": "au-yield-gap-australia",
+      "name": "Yield Gap Australia",
+      "custodian": "CSIRO",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "production",
+      "url": "https://yieldgapaustralia.com.au/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "Maps of the gap between the yields farms achieve and what water allows, for the main grain crops.",
+      "group": "research",
+      "holds": [
+        "yield",
+        "production"
+      ],
+      "grain": "aggregate",
+      "updates": "Not stated",
+      "cadence": "irregular",
+      "covers": "Australian grain regions",
+      "formats": "Map application",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "The page is a script-only application, so this description draws on general knowledge."
+    },
+    {
+      "id": "au-climate-change-in-australia",
+      "name": "Climate Change in Australia",
+      "custodian": "CSIRO",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "conditions",
+      "url": "https://www.climatechangeinaustralia.gov.au/",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "Climate projections for Australia with tools and downloadable datasets.",
+      "group": "research",
+      "holds": [
+        "climate"
+      ],
+      "grain": "mapped",
+      "updates": "By projection set",
+      "cadence": "irregular",
+      "covers": "Australia",
+      "formats": "Projection tools, datasets",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "New regional simulations were added in May 2025."
+    },
+    {
+      "id": "au-tern",
+      "name": "TERN",
+      "custodian": "Terrestrial Ecosystem Research Network",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "conditions",
+      "url": "https://www.tern.org.au/",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "National research infrastructure for ecosystem, soil and remote sensing data, funded through NCRIS.",
+      "group": "research",
+      "holds": [
+        "soil",
+        "satellite imagery",
+        "land cover"
+      ],
+      "grain": "catalogue",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Australian ecosystems",
+      "formats": "Data Discovery Portal",
+      "licence": "Terms of use on the site",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "au-asris",
+      "name": "ASRIS",
+      "custodian": "CSIRO",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "conditions",
+      "url": "https://www.asris.csiro.au/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "The former national soil information system, with soil and land data and a soil profile database.",
+      "group": "research",
+      "holds": [
+        "soil"
+      ],
+      "grain": "mapped",
+      "updates": "Ended",
+      "cadence": "irregular",
+      "covers": "Australia, at seven scales",
+      "formats": "Web services",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": "ended",
+      "note": "The full site was decommissioned in May 2024. The data is reached through web services and ANSIS."
+    },
+    {
+      "id": "au-climate-app",
+      "name": "Australian CliMate",
+      "custodian": "Australian CliMate",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "conditions",
+      "url": "https://climateapp.net.au/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": true,
+      "checked": "2026-12-01",
+      "description": "Analyses of seasons for a location: rainfall and heat probabilities, soil water and nitrate, yield potential, drought and trends.",
+      "group": "research",
+      "holds": [
+        "weather",
+        "climate",
+        "drought",
+        "yield"
+      ],
+      "grain": "site",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Australia, by location",
+      "formats": "Web application",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "Web only. The site says no new iOS users are accepted from January 2026."
+    },
+    {
+      "id": "au-slga",
+      "name": "Soil and Landscape Grid of Australia",
+      "custodian": "TERN and CSIRO",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "conditions",
+      "url": "https://esoil.io/TERNLandscapes/Public/Pages/SLGA/index.html",
+      "access": [
+        "API",
+        "Download"
+      ],
+      "standards": [
+        "WMS",
+        "WCS"
+      ],
+      "key_required": true,
+      "checked": "2026-11-30",
+      "description": "National maps of soil and landscape attributes by depth.",
+      "group": "research",
+      "holds": [
+        "soil"
+      ],
+      "grain": "mapped",
+      "updates": "By version",
+      "cadence": "irregular",
+      "covers": "Australia at about 90 m",
+      "formats": "Cloud-optimised GeoTIFF, web services",
+      "licence": "CC BY",
+      "terms": "open",
+      "status": null,
+      "note": "The API needs a TERN key, and users sign in."
+    },
+    {
+      "id": "au-ansis",
+      "name": "Australian National Soil Information System",
+      "custodian": "CSIRO",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "conditions",
+      "url": "https://ansis.net/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "One doorway to soil site and laboratory data held by governments, research bodies and industry, in a common form.",
+      "group": "research",
+      "holds": [
+        "soil"
+      ],
+      "grain": "site",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Australia",
+      "formats": "Portal, site reports, visualiser",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "Led by CSIRO with state and territory agencies and funded by the Australian Government."
+    },
+    {
+      "id": "au-ala",
+      "name": "Atlas of Living Australia",
+      "custodian": "CSIRO",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "inputs",
+      "url": "https://www.ala.org.au/",
+      "access": [
+        "Search",
+        "Download",
+        "API"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Records of where species have been found in Australia, pests and weeds among them.",
+      "group": "research",
+      "holds": [
+        "pests"
+      ],
+      "grain": "event",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "101.5 million occurrence records from 9,757 datasets",
+      "formats": "Web search, downloads, R and Python packages",
+      "licence": "CC BY 3.0 Australia",
+      "terms": "open",
+      "status": null,
+      "note": "Hosted by CSIRO, supported by NCRIS, and the Australian node of GBIF."
+    },
+    {
+      "id": "au-weeds-australia",
+      "name": "Weeds Australia",
+      "custodian": "Centre for Invasive Species Solutions",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "inputs",
+      "url": "https://weeds.org.au/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Profiles for identifying, planning for and managing weeds across Australia.",
+      "group": "research",
+      "holds": [
+        "pests"
+      ],
+      "grain": "entry",
+      "updates": "Not stated",
+      "cadence": "irregular",
+      "covers": "398 weed profiles",
+      "formats": "Web pages",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "Funded by the Australian Government."
+    },
+    {
+      "id": "au-feralscan",
+      "name": "FeralScan",
+      "custodian": "Centre for Invasive Species Solutions",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "inputs",
+      "url": "https://www.feralscan.org.au/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "Sightings, damage and control records for pest animals, reported by landholders and community groups.",
+      "group": "research",
+      "holds": [
+        "pests"
+      ],
+      "grain": "event",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Australia",
+      "formats": "Web and mobile app",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "The page is a script-only application, so this description draws on general knowledge."
+    },
+    {
+      "id": "au-apsim",
+      "name": "APSIM",
+      "custodian": "APSIM Initiative",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "models",
+      "url": "https://www.apsim.info/",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": true,
+      "checked": "2026-12-01",
+      "description": "A platform for simulating crops, pastures, soils and management, owned by CSIRO, the State of Queensland, three universities and two New Zealand institutes.",
+      "group": "research",
+      "holds": [
+        "model"
+      ],
+      "grain": "reference",
+      "updates": "Not stated",
+      "cadence": "irregular",
+      "covers": "Farming systems simulation",
+      "formats": "Software",
+      "licence": "Registration required",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "au-csiro-data-access-portal",
+      "name": "CSIRO Data Access Portal",
+      "custodian": "CSIRO",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "policy",
+      "url": "https://data.csiro.au/",
+      "access": [
+        "Search",
+        "Download",
+        "API"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "CSIRO's repository of research data collections, agriculture and soils among them.",
+      "group": "research",
+      "holds": [
+        "research data"
+      ],
+      "grain": "catalogue",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "CSIRO research data and software",
+      "formats": "Web portal",
+      "licence": "Set per collection",
+      "terms": "free",
+      "status": null,
+      "note": "The page is a script-only application, so this description draws on general knowledge."
+    },
+    {
+      "id": "au-agrefed",
+      "name": "AgReFed",
+      "custodian": "Agricultural Research Federation",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "policy",
+      "url": "https://www.agrefed.org.au/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "A federation that works to make agricultural research data findable and reusable, with a platform for research collaboration.",
+      "group": "research",
+      "holds": [
+        "research data"
+      ],
+      "grain": "catalogue",
+      "updates": "Not stated",
+      "cadence": "irregular",
+      "covers": "Australian agricultural research data",
+      "formats": "Web platform",
+      "licence": "All rights reserved",
+      "terms": "free",
+      "status": null,
+      "note": "Funded by the Australian Research Data Commons."
+    },
+    {
+      "id": "au-online-farm-trials",
+      "name": "Online Farm Trials",
+      "custodian": "Federation University Australia",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "policy",
+      "url": "https://www.farmtrials.com.au/",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Trial data and reports from on-farm cropping research, gathered from grower groups and researchers into one search.",
+      "group": "research",
+      "holds": [
+        "trials",
+        "research data"
+      ],
+      "grain": "site",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "On-farm cropping research trials in Australia",
+      "formats": "Web search",
+      "licence": "Open and free; no licence named",
+      "terms": "free",
+      "status": null,
+      "note": "Run by the university's Centre for eResearch and Digital Innovation with GRDC."
+    }
+  ]
+}

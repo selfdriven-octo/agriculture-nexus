@@ -1,0 +1,420 @@
+{
+  "name": "agriculture.nexus",
+  "edition": "Australia",
+  "version": "1.0.0",
+  "checked": "2026-12-01",
+  "domain": {
+    "id": "markets",
+    "title": "Prices, trade & food security",
+    "question": "What it sells for, and where it goes"
+  },
+  "count": 13,
+  "sources": [
+    {
+      "id": "au-abares-agricultural-commodities",
+      "name": "Agricultural outlook and commodity statistics",
+      "custodian": "ABARES",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "markets",
+      "url": "https://www.agriculture.gov.au/abares/research-topics/agricultural-outlook",
+      "access": [
+        "Download",
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "The quarterly outlook for Australian agriculture, with the Agricultural Commodity Statistics tables behind it.",
+      "group": "cth",
+      "holds": [
+        "forecasts",
+        "prices",
+        "trade",
+        "production"
+      ],
+      "grain": "aggregate",
+      "updates": "Quarterly, in March, June, September and December",
+      "cadence": "quarterly",
+      "covers": "Australian farm commodities",
+      "formats": "Report, downloadable tables",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "au-abares-farmland-price-indicator",
+      "name": "Farmland Price Indicator",
+      "custodian": "ABARES",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "markets",
+      "url": "https://www.agriculture.gov.au/abares/data/farmland-price-indicator",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Estimates of broadacre farmland prices and the total value of farmland, in nominal terms.",
+      "group": "cth",
+      "holds": [
+        "prices"
+      ],
+      "grain": "aggregate",
+      "updates": "Annual; the June 2025 update covers sales in 2024",
+      "cadence": "annual",
+      "covers": "Australian broadacre farmland",
+      "formats": "Power BI dashboard, Excel",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "Built on land transactions bought from CoreLogic, so the sales themselves are not published."
+    },
+    {
+      "id": "au-abares-water-market-data",
+      "name": "Murray-Darling Basin water market data",
+      "custodian": "ABARES",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "markets",
+      "url": "https://www.agriculture.gov.au/abares/research-topics/water",
+      "access": [
+        "Download",
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "A water market outlook, a dataset of water market trades and prices, and an economic survey of irrigators.",
+      "group": "cth",
+      "holds": [
+        "water markets",
+        "irrigation",
+        "prices"
+      ],
+      "grain": "aggregate",
+      "updates": "The page was last updated on 12 December 2024",
+      "cadence": "irregular",
+      "covers": "Southern Murray-Darling Basin",
+      "formats": "PDF, XLSX, ZIP",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "The dataset is dated 2021 and the outlook April 2023. The page says the Australian Water Markets Report is now produced by the Bureau of Meteorology."
+    },
+    {
+      "id": "au-bom-water-information-dashboard",
+      "name": "Water Information Dashboard",
+      "custodian": "Bureau of Meteorology",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "markets",
+      "url": "http://www.bom.gov.au/water/dashboards/",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "The Bureau's national water dashboard, which carries water market trades and prices.",
+      "group": "cth",
+      "holds": [
+        "water markets",
+        "water"
+      ],
+      "grain": "aggregate",
+      "updates": "Not stated",
+      "cadence": "monthly-or-faster",
+      "covers": "Australia",
+      "formats": "Dashboard, full extract download",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "The page is a script-only application, so this description draws on general knowledge."
+    },
+    {
+      "id": "au-abares-data",
+      "name": "ABARES data",
+      "custodian": "ABARES",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "markets",
+      "url": "https://www.agriculture.gov.au/abares/data",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "The Australian government's agricultural economics data: commodity forecasts and trade, weekly prices, productivity, water, fisheries and forests.",
+      "group": "cth",
+      "holds": [
+        "prices",
+        "forecasts",
+        "trade",
+        "production",
+        "water"
+      ],
+      "grain": "aggregate",
+      "updates": "Weekly commodity prices on Thursdays; other sets by release",
+      "cadence": "monthly-or-faster",
+      "covers": "Australia",
+      "formats": "Data files, dashboards",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "au-vic-water-register",
+      "name": "Victorian Water Register",
+      "custodian": "Victorian Government",
+      "jurisdiction": "au-vic",
+      "located_in": "au",
+      "domain": "markets",
+      "url": "https://www.waterregister.vic.gov.au/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "The public register of Victorian water entitlements, with recent allocation trade prices by trading zone.",
+      "group": "vic",
+      "holds": [
+        "water markets",
+        "prices"
+      ],
+      "grain": "aggregate",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Water entitlements and trades in Victoria",
+      "formats": "Web pages",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "au-milk-value-portal",
+      "name": "Milk Value Portal",
+      "custodian": "Australian Dairy Products Federation",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "markets",
+      "url": "https://milkvalue.com.au/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "A central place for farmgate milk prices offered by processors, by region.",
+      "group": "industry",
+      "holds": [
+        "prices"
+      ],
+      "grain": "aggregate",
+      "updates": "Not stated",
+      "cadence": "irregular",
+      "covers": "Farmgate milk prices by region",
+      "formats": "Web tool",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "au-dairy-australia-reports",
+      "name": "Dairy Australia industry reports",
+      "custodian": "Dairy Australia",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "markets",
+      "url": "https://www.dairyaustralia.com.au/",
+      "access": [
+        "Documents",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "Production and sales statistics, the situation and outlook, hay and grain reports and the Dairy Farm Monitor Project.",
+      "group": "industry",
+      "holds": [
+        "production",
+        "prices",
+        "trade",
+        "farm accounts"
+      ],
+      "grain": "aggregate",
+      "updates": "By report",
+      "cadence": "monthly-or-faster",
+      "covers": "Australian dairy",
+      "formats": "Reports and tables",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "The industry statistics page itself would not open on the day. The page read on the day said little, so part of this description is from general knowledge."
+    },
+    {
+      "id": "au-awi-market-intelligence",
+      "name": "AWI market intelligence",
+      "custodian": "Australian Wool Innovation",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "markets",
+      "url": "https://www.wool.com/market-intelligence/",
+      "access": [
+        "Search",
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "Wool price reports, market reports, production forecasts and sheep numbers by state.",
+      "group": "industry",
+      "holds": [
+        "prices",
+        "production",
+        "forecasts",
+        "livestock"
+      ],
+      "grain": "aggregate",
+      "updates": "Weekly price reports, monthly market reports, production forecasts three times a year",
+      "cadence": "monthly-or-faster",
+      "covers": "Australian wool",
+      "formats": "Reports, charts",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "au-awex",
+      "name": "AWEX market information",
+      "custodian": "Australian Wool Exchange",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "markets",
+      "url": "https://www.awex.com.au/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": true,
+      "checked": "2026-12-01",
+      "description": "Wool market reports from daily to annual, and declarations made by growers when wool is sold.",
+      "group": "industry",
+      "holds": [
+        "prices"
+      ],
+      "grain": "aggregate",
+      "updates": "Daily",
+      "cadence": "monthly-or-faster",
+      "covers": "Australian wool auctions",
+      "formats": "Reports, online service",
+      "licence": "Subscription",
+      "terms": "restricted",
+      "status": "not-open",
+      "note": "Real-time access is a premium service."
+    },
+    {
+      "id": "au-wine-australia-market-insights",
+      "name": "Wine Australia market insights",
+      "custodian": "Wine Australia",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "markets",
+      "url": "https://www.wineaustralia.com/market-insights",
+      "access": [
+        "Search",
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": true,
+      "checked": "2026-12-01",
+      "description": "Export and market dashboards, bulletins and the vintage survey of the grape crush.",
+      "group": "industry",
+      "holds": [
+        "prices",
+        "trade",
+        "production"
+      ],
+      "grain": "aggregate",
+      "updates": "By report",
+      "cadence": "monthly-or-faster",
+      "covers": "Australian wine: exports, markets and the vintage from 2015",
+      "formats": "Dashboards, reports",
+      "licence": "For levy payers and licensed exporters",
+      "terms": "restricted",
+      "status": "not-open",
+      "note": "Access is kept for levy payers and licensed exporters, and some reports are sold singly."
+    },
+    {
+      "id": "au-rural-bank-farmland-values",
+      "name": "Australian Farmland Values",
+      "custodian": "Rural Bank",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "markets",
+      "url": "https://www.ruralbank.com.au/knowledge-and-insights/publications/farmland-values/",
+      "access": [
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": true,
+      "checked": "2026-12-01",
+      "description": "A yearly analysis of every farmland transaction: price trends nationally, by state and locally.",
+      "group": "industry",
+      "holds": [
+        "prices"
+      ],
+      "grain": "aggregate",
+      "updates": "Annual; the 2024 edition on the page read",
+      "cadence": "annual",
+      "covers": "Farmland sales nationally, by state and by locality",
+      "formats": "Report",
+      "licence": "For the bank's Insights subscribers",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "au-mla-statistics",
+      "name": "MLA prices and markets",
+      "custodian": "Meat & Livestock Australia",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "markets",
+      "url": "https://www.mla.com.au/prices-markets/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "Saleyard and over-the-hooks prices, slaughter and export figures for Australian red meat.",
+      "group": "industry",
+      "holds": [
+        "prices",
+        "livestock",
+        "trade"
+      ],
+      "grain": "aggregate",
+      "updates": "Daily and weekly",
+      "cadence": "monthly-or-faster",
+      "covers": "Australian cattle, sheep and goat markets",
+      "formats": "Reports, statistics tool",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "The statistics page itself would not open on the day. The page read on the day said little, so part of this description is from general knowledge."
+    }
+  ]
+}

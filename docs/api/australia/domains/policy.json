@@ -1,0 +1,346 @@
+{
+  "name": "agriculture.nexus",
+  "edition": "Australia",
+  "version": "1.0.0",
+  "checked": "2026-12-01",
+  "domain": {
+    "id": "policy",
+    "title": "Support, rules & research",
+    "question": "Who is paid, what is required, and what is known"
+  },
+  "count": 11,
+  "sources": [
+    {
+      "id": "au-fmd-statistics",
+      "name": "Farm Management Deposits statistics",
+      "custodian": "Australian Department of Agriculture, Fisheries and Forestry",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "policy",
+      "url": "https://www.agriculture.gov.au/agriculture-land/farm-food-drought/drought/assistance/fmd/statistics",
+      "access": [
+        "Download",
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "How much farmers hold in tax-linked farm management deposits, by state and industry.",
+      "group": "cth",
+      "holds": [
+        "farm accounts"
+      ],
+      "grain": "aggregate",
+      "updates": "Monthly, by the 15th, as stated",
+      "cadence": "monthly-or-faster",
+      "covers": "Deposit holdings by state, territory and industry",
+      "formats": "PDF, DOCX, XLSX",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "The latest summary on the page read was for March 2025. Small industry figures are combined for privacy."
+    },
+    {
+      "id": "au-levy-rates",
+      "name": "Levy and charge rates",
+      "custodian": "Australian Department of Agriculture, Fisheries and Forestry",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "policy",
+      "url": "https://www.agriculture.gov.au/agriculture-land/farm-food-drought/levies/rates",
+      "access": [
+        "Search",
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "The rate of every levy and export charge on Australian farm produce, broken into research, marketing and biosecurity parts.",
+      "group": "cth",
+      "holds": [
+        "levies"
+      ],
+      "grain": "reference",
+      "updates": "The page was updated on 28 January 2026",
+      "cadence": "irregular",
+      "covers": "73 levied commodities and products",
+      "formats": "Rates tables",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "au-live-export-reports",
+      "name": "Livestock export reports to Parliament",
+      "custodian": "Australian Department of Agriculture, Fisheries and Forestry",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "policy",
+      "url": "https://www.agriculture.gov.au/biosecurity-trade/export/controlled-goods/live-animals/live-animal-export-statistics/reports-to-parliament",
+      "access": [
+        "Download",
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Each sea voyage carrying livestock from Australia, with the number loaded and the number that died.",
+      "group": "cth",
+      "holds": [
+        "livestock",
+        "trade"
+      ],
+      "grain": "event",
+      "updates": "Every six months; the latest covers July to December 2025",
+      "cadence": "twice-yearly",
+      "covers": "Cattle, sheep and buffalo exported by sea",
+      "formats": "Summary table, PDF, Excel",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "au-accu-register",
+      "name": "ACCU project and contract register",
+      "custodian": "Clean Energy Regulator",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "policy",
+      "url": "https://cer.gov.au/markets/reports-and-data/accu-project-and-contract-register",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Every carbon project registered under the scheme, soil carbon and vegetation projects on farms among them, with contracts and units sold to the regulator.",
+      "group": "cth",
+      "holds": [
+        "carbon projects"
+      ],
+      "grain": "entry",
+      "updates": "Updated 24 November 2026",
+      "cadence": "monthly-or-faster",
+      "covers": "Projects under the Australian Carbon Credit Unit Scheme",
+      "formats": "Web register, downloads",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "Data on permanent exit contracts was added from August 2026."
+    },
+    {
+      "id": "au-greenhouse-accounts",
+      "name": "Australia's National Greenhouse Accounts",
+      "custodian": "Australian Department of Climate Change, Energy, the Environment and Water",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "policy",
+      "url": "https://greenhouseaccounts.climatechange.gov.au/",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "Australia's greenhouse gas emissions by sector and source, agriculture included.",
+      "group": "cth",
+      "holds": [
+        "emissions"
+      ],
+      "grain": "aggregate",
+      "updates": "Annual",
+      "cadence": "annual",
+      "covers": "Australia from 1990, with projections",
+      "formats": "Web application",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "The page is a script-only application, so this description draws on general knowledge."
+    },
+    {
+      "id": "au-foreign-ownership-register",
+      "name": "Register of Foreign Ownership of Australian Assets reports",
+      "custodian": "Australian Treasury and the ATO",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "policy",
+      "url": "https://foreigninvestment.gov.au/news-and-reports/reports-and-publications",
+      "access": [
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Yearly reports on how much agricultural land and water entitlement is held by foreign interests, by country and by state.",
+      "group": "cth",
+      "holds": [
+        "land ownership"
+      ],
+      "grain": "aggregate",
+      "updates": "Annual; the report as at 30 June 2024 is dated 24 November 2025",
+      "cadence": "annual",
+      "covers": "Foreign interests in Australian land and water",
+      "formats": "Reports",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "Only totals are published; the register itself is not public. The page read on the day said little, so part of this description is from general knowledge."
+    },
+    {
+      "id": "au-data-gov-au",
+      "name": "data.gov.au",
+      "custodian": "Australian Government",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "policy",
+      "url": "https://data.gov.au/",
+      "access": [
+        "Search",
+        "API"
+      ],
+      "standards": [
+        "CKAN"
+      ],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "The national open data catalogue, where many of the agriculture department's and the regulators' files are lodged.",
+      "group": "cth",
+      "holds": [
+        "research data"
+      ],
+      "grain": "catalogue",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Datasets from Commonwealth, state and local agencies",
+      "formats": "Catalogue",
+      "licence": "Set per dataset",
+      "terms": "free",
+      "status": null,
+      "note": "The home page announced a new search. The page read on the day said little, so part of this description is from general knowledge."
+    },
+    {
+      "id": "au-growag",
+      "name": "growAG",
+      "custodian": "AgriFutures Australia",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "policy",
+      "url": "https://agrifutures.com.au/product/growag-final-report/",
+      "access": [
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "A national platform that listed agrifood research projects, organisations and opportunities to commercialise them.",
+      "group": "industry",
+      "holds": [
+        "research data"
+      ],
+      "grain": "catalogue",
+      "updates": "Ended",
+      "cadence": "irregular",
+      "covers": "Australian agrifood research and commercial opportunities, 2021 to 2026",
+      "formats": "Final report",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": "ended",
+      "note": "The programme concluded on 30 November 2026. growag.com now redirects to its final report."
+    },
+    {
+      "id": "au-csiro-data-access-portal",
+      "name": "CSIRO Data Access Portal",
+      "custodian": "CSIRO",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "policy",
+      "url": "https://data.csiro.au/",
+      "access": [
+        "Search",
+        "Download",
+        "API"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "CSIRO's repository of research data collections, agriculture and soils among them.",
+      "group": "research",
+      "holds": [
+        "research data"
+      ],
+      "grain": "catalogue",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "CSIRO research data and software",
+      "formats": "Web portal",
+      "licence": "Set per collection",
+      "terms": "free",
+      "status": null,
+      "note": "The page is a script-only application, so this description draws on general knowledge."
+    },
+    {
+      "id": "au-agrefed",
+      "name": "AgReFed",
+      "custodian": "Agricultural Research Federation",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "policy",
+      "url": "https://www.agrefed.org.au/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "A federation that works to make agricultural research data findable and reusable, with a platform for research collaboration.",
+      "group": "research",
+      "holds": [
+        "research data"
+      ],
+      "grain": "catalogue",
+      "updates": "Not stated",
+      "cadence": "irregular",
+      "covers": "Australian agricultural research data",
+      "formats": "Web platform",
+      "licence": "All rights reserved",
+      "terms": "free",
+      "status": null,
+      "note": "Funded by the Australian Research Data Commons."
+    },
+    {
+      "id": "au-online-farm-trials",
+      "name": "Online Farm Trials",
+      "custodian": "Federation University Australia",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "policy",
+      "url": "https://www.farmtrials.com.au/",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Trial data and reports from on-farm cropping research, gathered from grower groups and researchers into one search.",
+      "group": "research",
+      "holds": [
+        "trials",
+        "research data"
+      ],
+      "grain": "site",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "On-farm cropping research trials in Australia",
+      "formats": "Web search",
+      "licence": "Open and free; no licence named",
+      "terms": "free",
+      "status": null,
+      "note": "Run by the university's Centre for eResearch and Digital Innovation with GRDC."
+    }
+  ]
+}

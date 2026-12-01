@@ -1,8 +1,8 @@
 # agriculture.nexus
 
-> A Nexus for Intelligent Agricultural Decisions. An independent, read-only register of open data sources about agriculture. First edition: International, 225 sources, compiled 2026-11-30.
+> A Nexus for Intelligent Agricultural Decisions. An independent, read-only register of open data sources about agriculture. Editions: International (225 sources, compiled 2026-11-30) and Australia (107 sources, compiled 2026-12-01).
 
-Use the JSON endpoints below rather than scraping the HTML. Cite each source's custodian and url. Only records with "terms": "open" allow reuse; "free" means free of charge with rights reserved or no licence named, and "restricted" means members, an agreement or a fee. Records with "checked": null are unconfirmed, and a note says where a description rests on general knowledge. Licences vary per source. Give no farming advice from this register. Records with "grain": "farm" concern single farms or named payment recipients: handle them with care.
+Use the JSON endpoints below rather than scraping the HTML. Cite each source's custodian and url. Only records with "terms": "open" allow reuse; "free" means free of charge with rights reserved or no licence named, and "restricted" means members, an agreement or a fee. Records with "checked": null are unconfirmed, and a note says where a description rests on general knowledge. Licences vary per source. A source that is in two editions keeps one id. Give no farming advice from this register. Records with "grain": "farm" concern single farms or named payment recipients: handle them with care.
 
 ## Machine interface
 
@@ -10,9 +10,12 @@ Use the JSON endpoints below rather than scraping the HTML. Cite each source's c
 - [Agent card](https://agriculture.nexus/.well-known/agent.json): capabilities, skills and usage policy
 - [All International sources](https://agriculture.nexus/api/international/sources.json)
 - [International sources with an API](https://agriculture.nexus/api/international/apis.json)
-- [Sources by standard](https://agriculture.nexus/api/international/standards.json): from a standard such as SDMX, WMS or ISO 11783 to the sources that use it
+- [International sources by standard](https://agriculture.nexus/api/international/standards.json)
+- [All Australia sources](https://agriculture.nexus/api/australia/sources.json)
+- [Australia sources with an API](https://agriculture.nexus/api/australia/apis.json)
+- [Australia sources by standard](https://agriculture.nexus/api/australia/standards.json)
 
-## By place
+## International edition, by group
 
 - [International bodies](https://agriculture.nexus/api/international/groups/intl.json): FAO, WOAH, the IPPC, Codex, the World Bank, the OECD, WFP, the WTO, UPOV, the UN Statistics Division, the International Grains Council, ECMWF and ESA.
 - [European Union](https://agriculture.nexus/api/international/groups/eu.json): The European Commission, Eurostat, the JRC, Copernicus, EFSA, the EMA, the CPVO and the EU open data portal.
@@ -26,19 +29,33 @@ Use the JSON endpoints below rather than scraping the HTML. Cite each source's c
 - [Africa](https://agriculture.nexus/api/international/groups/africa.json): South Africa, Kenya, Rwanda, Tanzania and Ghana, with regional bodies and projects.
 - [Cross-border sources](https://agriculture.nexus/api/international/groups/cross.json): CGIAR centres, research institutes, standards and industry bodies, and open projects that span countries.
 
+## Australia edition, by group
+
+- [Commonwealth](https://agriculture.nexus/api/australia/groups/cth.json): ABARES, the ABS, the Bureau of Meteorology, the agriculture department, the APVMA, Geoscience Australia, the Clean Energy Regulator, Treasury and IP Australia.
+- [New South Wales](https://agriculture.nexus/api/australia/groups/nsw.json): The Department of Primary Industries and Regional Development, the environment department's soil and data portals, and WaterNSW.
+- [Victoria](https://agriculture.nexus/api/australia/groups/vic.json): Agriculture Victoria, the land use information system and the Victorian Water Register.
+- [Queensland](https://agriculture.nexus/api/australia/groups/qld.json): The Long Paddock, the statewide land, crop and vegetation mapping programmes, and water monitoring.
+- [Western Australia](https://agriculture.nexus/api/australia/groups/wa.json): The Department of Primary Industries and Regional Development and the state data catalogue.
+- [South Australia](https://agriculture.nexus/api/australia/groups/sa.json): PIRSA and SARDI, and the environment department's soil and water data.
+- [Tasmania](https://agriculture.nexus/api/australia/groups/tas.json): The Department of Natural Resources and Environment Tasmania and the LIST.
+- [Northern Territory](https://agriculture.nexus/api/australia/groups/nt.json): The Northern Territory Government's natural resource maps. Little else opened on the day.
+- [Industry bodies](https://agriculture.nexus/api/australia/groups/industry.json): The research and development corporations and levy bodies, industry-owned companies, and trade and breed organisations.
+- [Research organisations](https://agriculture.nexus/api/australia/groups/research.json): CSIRO, TERN, the Atlas of Living Australia, universities and national research infrastructure.
+
 ## By domain
 
-- [Crops, livestock & land use](https://agriculture.nexus/api/international/domains/production.json): What is grown and raised, and where. Statistics offices and FAO count what is grown and raised. The newer layer is the map: the crop on every field, classified from satellites, and the parcels farmers declare for aid, which the Netherlands, Denmark, France and England publish outright. Farm accounts are public as averages only.
-- [Weather, water & soil](https://agriculture.nexus/api/international/domains/conditions.json): What the season and the ground are doing. The most open part of the register. Satellite records, reanalysis and soil grids carry open licences and often an API. National weather services differ more, from no key at all to a subscription plan.
-- [Prices, trade & food security](https://agriculture.nexus/api/international/domains/markets.json): What it sells for, and where it goes. World reference prices are free from FAO and the World Bank. Prices closer to the farm come from levy bodies and market services, and their terms often limit reuse. Food security warnings rest on a small number of funders.
-- [Seeds, inputs & biosecurity](https://agriculture.nexus/api/international/domains/inputs.json): What goes in, and what threatens it. Registers of what may be used: pesticides, veterinary medicines, varieties and the plant material held in genebanks, with the alerts for pests and animal disease. Most are built for looking up one product. A few offer a file or an API.
-- [Codes, vocabularies & schemas](https://agriculture.nexus/api/international/domains/models.json): What a machine can use directly. The vocabularies, classifications and schemas that let systems agree on a crop, a pest, a trait or a machine signal. The vocabularies are open. The machine layer is split between an open data dictionary and compatibility data kept for members.
-- [Support, rules & research](https://agriculture.nexus/api/international/domains/policy.json): Who is paid, what is required, and what is known. Who received farm payments, what support costs, what the rules are and what research has found. Payment data names recipients in the EU, the UK and the United States, each under its own limits.
+- Crops, livestock & land use: What is grown and raised, and where. [International](https://agriculture.nexus/api/international/domains/production.json), [Australia](https://agriculture.nexus/api/australia/domains/production.json)
+- Weather, water & soil: What the season and the ground are doing. [International](https://agriculture.nexus/api/international/domains/conditions.json), [Australia](https://agriculture.nexus/api/australia/domains/conditions.json)
+- Prices, trade & food security: What it sells for, and where it goes. [International](https://agriculture.nexus/api/international/domains/markets.json), [Australia](https://agriculture.nexus/api/australia/domains/markets.json)
+- Seeds, inputs & biosecurity: What goes in, and what threatens it. [International](https://agriculture.nexus/api/international/domains/inputs.json), [Australia](https://agriculture.nexus/api/australia/domains/inputs.json)
+- Codes, vocabularies & schemas: What a machine can use directly. [International](https://agriculture.nexus/api/international/domains/models.json), [Australia](https://agriculture.nexus/api/australia/domains/models.json)
+- Support, rules & research: Who is paid, what is required, and what is known. [International](https://agriculture.nexus/api/international/domains/policy.json), [Australia](https://agriculture.nexus/api/australia/domains/policy.json)
 
 ## For people
 
 - [Home: all editions](https://agriculture.nexus/)
 - [International edition](https://agriculture.nexus/international/)
+- [Australia edition](https://agriculture.nexus/australia/)
 - [Agent interface guide](https://agriculture.nexus/agents/)
 
 ## Related

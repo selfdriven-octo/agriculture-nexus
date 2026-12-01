@@ -1,0 +1,194 @@
+{
+  "name": "agriculture.nexus",
+  "edition": "Australia",
+  "version": "1.0.0",
+  "checked": "2026-12-01",
+  "domain": {
+    "id": "models",
+    "title": "Codes, vocabularies & schemas",
+    "question": "What a machine can use directly"
+  },
+  "count": 6,
+  "sources": [
+    {
+      "id": "au-alum-classification",
+      "name": "Australian Land Use and Management Classification",
+      "custodian": "ABARES",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "models",
+      "url": "https://www.agriculture.gov.au/abares/aclump/land-use/alum-classification",
+      "access": [
+        "Download",
+        "API"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "The national scheme for classifying land use, in six primary classes, which the state mapping programmes follow.",
+      "group": "cth",
+      "holds": [
+        "classification",
+        "land use"
+      ],
+      "grain": "reference",
+      "updates": "Version 8 is dated October 2016",
+      "cadence": "irregular",
+      "covers": "Land use mapping across Australia",
+      "formats": "PDF, XLSX, vocabulary service",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "The vocabulary service can be called as an API."
+    },
+    {
+      "id": "au-grains-australia-classification",
+      "name": "Grains Australia classification",
+      "custodian": "Grains Australia",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "models",
+      "url": "https://grainsaustralia.com.au/classification/",
+      "access": [
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "The classification frameworks that sort Australian grain varieties into the classes they are traded in.",
+      "group": "industry",
+      "holds": [
+        "classification",
+        "varieties"
+      ],
+      "grain": "reference",
+      "updates": "The page was dated 26 February 2026",
+      "cadence": "irregular",
+      "covers": "Wheat, barley, pulses, oats and oilseeds",
+      "formats": "Web pages and documents",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "au-grain-trade-standards",
+      "name": "Grain Trade Australia standards",
+      "custodian": "Grain Trade Australia",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "models",
+      "url": "https://www.graintrade.org.au/",
+      "access": [
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "The trading standards, trade rules and contracts that the Australian grain trade works to.",
+      "group": "industry",
+      "holds": [
+        "classification"
+      ],
+      "grain": "reference",
+      "updates": "Each season",
+      "cadence": "annual",
+      "covers": "Grains, oilseeds and pulses traded in Australia",
+      "formats": "Documents",
+      "licence": "Copyright Grain Trade Australia",
+      "terms": "free",
+      "status": null,
+      "note": "The page read on the day said little, so part of this description is from general knowledge."
+    },
+    {
+      "id": "au-aus-meat",
+      "name": "AUS-MEAT language",
+      "custodian": "AUS-MEAT",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "models",
+      "url": "https://www.ausmeat.com.au/",
+      "access": [
+        "Documents",
+        "Search"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "The common language for describing Australian meat and livestock, set out in the Handbook of Australian Meat, with lists of accredited establishments.",
+      "group": "industry",
+      "holds": [
+        "classification",
+        "certification"
+      ],
+      "grain": "reference",
+      "updates": "Not stated",
+      "cadence": "irregular",
+      "covers": "Australian meat and livestock description",
+      "formats": "Handbook, listings",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "Some content needs a free membership, and the handbook is sold."
+    },
+    {
+      "id": "au-farm-data-code",
+      "name": "Australian Farm Data Code",
+      "custodian": "National Farmers' Federation",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "models",
+      "url": "https://nff.org.au/programs/australian-farm-data-code/",
+      "access": [
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "A voluntary code on how providers should collect, use and share farm data, with certification for those that comply.",
+      "group": "industry",
+      "holds": [
+        "certification",
+        "machine data"
+      ],
+      "grain": "reference",
+      "updates": "Edition 2, May 2023",
+      "cadence": "irregular",
+      "covers": "Providers that hold Australian farm data",
+      "formats": "Document",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "The first edition dates from February 2020."
+    },
+    {
+      "id": "au-apsim",
+      "name": "APSIM",
+      "custodian": "APSIM Initiative",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "models",
+      "url": "https://www.apsim.info/",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": true,
+      "checked": "2026-12-01",
+      "description": "A platform for simulating crops, pastures, soils and management, owned by CSIRO, the State of Queensland, three universities and two New Zealand institutes.",
+      "group": "research",
+      "holds": [
+        "model"
+      ],
+      "grain": "reference",
+      "updates": "Not stated",
+      "cadence": "irregular",
+      "covers": "Farming systems simulation",
+      "formats": "Software",
+      "licence": "Registration required",
+      "terms": "free",
+      "status": null,
+      "note": null
+    }
+  ]
+}

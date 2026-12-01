@@ -1,0 +1,227 @@
+{
+  "name": "agriculture.nexus",
+  "edition": "Australia",
+  "version": "1.0.0",
+  "checked": "2026-12-01",
+  "group": {
+    "id": "nsw",
+    "name": "New South Wales",
+    "includes": "The Department of Primary Industries and Regional Development, the environment department's soil and data portals, and WaterNSW."
+  },
+  "count": 7,
+  "sources": [
+    {
+      "id": "au-nsw-performance-data-insights",
+      "name": "Performance, Data and Insights",
+      "custodian": "NSW Department of Primary Industries and Regional Development",
+      "jurisdiction": "au-nsw",
+      "located_in": "au",
+      "domain": "production",
+      "url": "https://www.dpi.nsw.gov.au/about-us/publications/pdi",
+      "access": [
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "The yearly account of the economic output of NSW cropping, livestock, horticulture, wine grapes, fisheries and forestry.",
+      "group": "nsw",
+      "holds": [
+        "production",
+        "prices",
+        "trade"
+      ],
+      "grain": "aggregate",
+      "updates": "Annual",
+      "cadence": "annual",
+      "covers": "New South Wales primary industries, by financial year",
+      "formats": "Report",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "au-nsw-farm-budgets",
+      "name": "Farm enterprise budgets",
+      "custodian": "NSW Department of Primary Industries and Regional Development",
+      "jurisdiction": "au-nsw",
+      "located_in": "au",
+      "domain": "production",
+      "url": "https://www.dpi.nsw.gov.au/agriculture/budgets",
+      "access": [
+        "Documents",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Gross margin budgets for farm enterprises, for comparing what to grow or run.",
+      "group": "nsw",
+      "holds": [
+        "farm accounts",
+        "prices"
+      ],
+      "grain": "reference",
+      "updates": "A selected range is updated regularly",
+      "cadence": "irregular",
+      "covers": "Crop and livestock enterprises in New South Wales",
+      "formats": "Budget sheets, archive",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "The department says the budgets project future prices and must be applied with care."
+    },
+    {
+      "id": "au-nsw-espade",
+      "name": "eSPADE",
+      "custodian": "NSW Department of Climate Change, Energy, the Environment and Water",
+      "jurisdiction": "au-nsw",
+      "located_in": "au",
+      "domain": "conditions",
+      "url": "https://espade.environment.nsw.gov.au/",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Soil profiles, reports and soil maps from the state's soil and land information system.",
+      "group": "nsw",
+      "holds": [
+        "soil"
+      ],
+      "grain": "site",
+      "updates": "Not stated",
+      "cadence": "irregular",
+      "covers": "New South Wales",
+      "formats": "Map viewer, PDF reports, KML, dataset downloads",
+      "licence": "CC BY 4.0",
+      "terms": "open",
+      "status": null,
+      "note": "The former environment.nsw.gov.au address redirects here."
+    },
+    {
+      "id": "au-nsw-waterinsights",
+      "name": "WaterInsights",
+      "custodian": "WaterNSW",
+      "jurisdiction": "au-nsw",
+      "located_in": "au",
+      "domain": "conditions",
+      "url": "https://waterinsights.waternsw.com.au/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "How water is stored, shared, used and traded in New South Wales, valley by valley.",
+      "group": "nsw",
+      "holds": [
+        "water",
+        "water markets"
+      ],
+      "grain": "site",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "New South Wales",
+      "formats": "Web application",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "The page is a script-only application, so this description draws on general knowledge."
+    },
+    {
+      "id": "au-nsw-seed",
+      "name": "SEED",
+      "custodian": "NSW Government",
+      "jurisdiction": "au-nsw",
+      "located_in": "au",
+      "domain": "conditions",
+      "url": "https://www.seed.nsw.gov.au/",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "The NSW environmental data portal, which carries the state's soil and land mapping.",
+      "group": "nsw",
+      "holds": [
+        "soil",
+        "land use"
+      ],
+      "grain": "catalogue",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "New South Wales",
+      "formats": "Catalogue, map viewer, downloads",
+      "licence": "Set per dataset",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "au-nsw-weedwise",
+      "name": "NSW WeedWise",
+      "custodian": "NSW Department of Primary Industries and Regional Development",
+      "jurisdiction": "au-nsw",
+      "located_in": "au",
+      "domain": "inputs",
+      "url": "https://weeds.dpi.nsw.gov.au/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "A profile for each weed with control methods, registered herbicide options and the legal duties that apply.",
+      "group": "nsw",
+      "holds": [
+        "pests",
+        "pesticides"
+      ],
+      "grain": "entry",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "More than 300 weeds in New South Wales",
+      "formats": "Web pages",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "au-nsw-winter-crop-guide",
+      "name": "Winter crop variety sowing guide",
+      "custodian": "NSW Department of Primary Industries and Regional Development",
+      "jurisdiction": "au-nsw",
+      "located_in": "au",
+      "domain": "inputs",
+      "url": "https://www.dpi.nsw.gov.au/agriculture/broadacre-crops/guides/publications/winter-crop-variety-sowing-guide",
+      "access": [
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Variety performance from the national trials with advice on variety choice, sowing time and management.",
+      "group": "nsw",
+      "holds": [
+        "varieties",
+        "trials"
+      ],
+      "grain": "reference",
+      "updates": "The edition on the page read was published on 20 April 2020",
+      "cadence": "annual",
+      "covers": "Winter crops in New South Wales",
+      "formats": "Electronic book",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": null
+    }
+  ]
+}

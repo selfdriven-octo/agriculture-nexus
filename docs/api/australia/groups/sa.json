@@ -1,0 +1,138 @@
+{
+  "name": "agriculture.nexus",
+  "edition": "Australia",
+  "version": "1.0.0",
+  "checked": "2026-12-01",
+  "group": {
+    "id": "sa",
+    "name": "South Australia",
+    "includes": "PIRSA and SARDI, and the environment department's soil and water data."
+  },
+  "count": 4,
+  "sources": [
+    {
+      "id": "au-sa-crop-pasture-report",
+      "name": "Crop and Pasture Report South Australia",
+      "custodian": "PIRSA",
+      "jurisdiction": "au-sa",
+      "located_in": "au",
+      "domain": "production",
+      "url": "https://pir.sa.gov.au/primary_industry/crops_and_pastures/crop_and_pasture_reports",
+      "access": [
+        "Documents",
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Crop and pasture conditions with estimates of area and production for each district.",
+      "group": "sa",
+      "holds": [
+        "production",
+        "area",
+        "forecasts"
+      ],
+      "grain": "aggregate",
+      "updates": "Through each season",
+      "cadence": "quarterly",
+      "covers": "South Australia, by district",
+      "formats": "PDF reports, dashboard",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "The latest report named on the page read was the 2023-24 summary."
+    },
+    {
+      "id": "au-sa-soils",
+      "name": "Soils of South Australia",
+      "custodian": "South Australian Department for Environment and Water",
+      "jurisdiction": "au-sa",
+      "located_in": "au",
+      "domain": "conditions",
+      "url": "https://www.environment.sa.gov.au/topics/soil-and-land-management/soils-of-sa",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Soil and landscape mapping for South Australia, with a database of key soil attributes and a physical soil archive.",
+      "group": "sa",
+      "holds": [
+        "soil"
+      ],
+      "grain": "mapped",
+      "updates": "Not stated",
+      "cadence": "irregular",
+      "covers": "South Australia",
+      "formats": "Mapping products, attribute database",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "au-sa-water-data",
+      "name": "Water Data SA",
+      "custodian": "South Australian Department for Environment and Water",
+      "jurisdiction": "au-sa",
+      "located_in": "au",
+      "domain": "conditions",
+      "url": "https://water.data.sa.gov.au/",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Levels, flows and rainfall from South Australia's monitoring network, to view, chart and export.",
+      "group": "sa",
+      "holds": [
+        "water",
+        "weather"
+      ],
+      "grain": "site",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Groundwater, surface water and weather stations in South Australia",
+      "formats": "CSV, Excel, charts",
+      "licence": "CC BY 4.0",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "au-pastures-genebank",
+      "name": "Australian Pastures Genebank",
+      "custodian": "SARDI",
+      "jurisdiction": "au-sa",
+      "located_in": "au",
+      "domain": "inputs",
+      "url": "https://apg.pir.sa.gov.au/gringlobal/search.aspx",
+      "access": [
+        "Search"
+      ],
+      "standards": [
+        "MCPD"
+      ],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Australia's collections of pasture and forage plants, with historic accessions, searchable for requesting seed.",
+      "group": "sa",
+      "holds": [
+        "genetic resources"
+      ],
+      "grain": "entry",
+      "updates": "Not stated",
+      "cadence": "irregular",
+      "covers": "Pasture and forage species",
+      "formats": "Web search",
+      "licence": "Free for research, breeding, conservation and education under the standard transfer agreement",
+      "terms": "free",
+      "status": null,
+      "note": null
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "name": "agriculture.nexus",
+  "edition": "Australia",
+  "version": "1.0.0",
+  "checked": "2026-12-01",
+  "group": {
+    "id": "nt",
+    "name": "Northern Territory",
+    "includes": "The Northern Territory Government's natural resource maps. Little else opened on the day."
+  },
+  "count": 1,
+  "sources": [
+    {
+      "id": "au-nt-nr-maps",
+      "name": "NR Maps",
+      "custodian": "Northern Territory Government",
+      "jurisdiction": "au-nt",
+      "located_in": "au",
+      "domain": "conditions",
+      "url": "https://nrmaps.nt.gov.au/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "The Territory's natural resource map viewer, with land, soil, water and vegetation layers.",
+      "group": "nt",
+      "holds": [
+        "soil",
+        "water",
+        "land use",
+        "land cover"
+      ],
+      "grain": "mapped",
+      "updates": "Not stated",
+      "cadence": "irregular",
+      "covers": "Northern Territory",
+      "formats": "Map viewer",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "The mapping tools work on a desktop only. The page read on the day said little, so part of this description is from general knowledge."
+    }
+  ]
+}

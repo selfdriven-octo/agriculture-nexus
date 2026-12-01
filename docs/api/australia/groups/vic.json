@@ -1,0 +1,205 @@
+{
+  "name": "agriculture.nexus",
+  "edition": "Australia",
+  "version": "1.0.0",
+  "checked": "2026-12-01",
+  "group": {
+    "id": "vic",
+    "name": "Victoria",
+    "includes": "Agriculture Victoria, the land use information system and the Victorian Water Register."
+  },
+  "count": 6,
+  "sources": [
+    {
+      "id": "au-vic-vluis",
+      "name": "Victorian Land Use Information System",
+      "custodian": "Victorian Department of Energy, Environment and Climate Action",
+      "jurisdiction": "au-vic",
+      "located_in": "au",
+      "domain": "production",
+      "url": "https://discover.data.vic.gov.au/dataset/victorian-land-use-information-system-vluis-2023-24-release-2",
+      "access": [
+        "Download",
+        "API"
+      ],
+      "standards": [
+        "WMS",
+        "WFS"
+      ],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Land tenure, land use and land cover for each parcel in Victoria.",
+      "group": "vic",
+      "holds": [
+        "land use",
+        "land cover",
+        "parcels"
+      ],
+      "grain": "mapped",
+      "updates": "Editions from 2006-07 to 2023-24",
+      "cadence": "irregular",
+      "covers": "Every land parcel in Victoria",
+      "formats": "Shapefile, geodatabase, TAB, DXF",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "au-vic-livestock-farm-monitor",
+      "name": "Livestock Farm Monitor Project",
+      "custodian": "Agriculture Victoria",
+      "jurisdiction": "au-vic",
+      "located_in": "au",
+      "domain": "production",
+      "url": "https://agriculture.vic.gov.au/about/agriculture-in-victoria/livestock-farm-monitor-project",
+      "access": [
+        "Documents",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Physical and financial results from a yearly survey of Victorian sheep and beef farms.",
+      "group": "vic",
+      "holds": [
+        "farm accounts",
+        "livestock"
+      ],
+      "grain": "aggregate",
+      "updates": "Annual; the latest year is 2024-25",
+      "cadence": "annual",
+      "covers": "Surveyed sheep and cattle farms in Victoria",
+      "formats": "PDF and Word reports, Excel appendices",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "Each farm's own report stays confidential."
+    },
+    {
+      "id": "au-vic-resources-online",
+      "name": "Victorian Resources Online",
+      "custodian": "Agriculture Victoria",
+      "jurisdiction": "au-vic",
+      "located_in": "au",
+      "domain": "conditions",
+      "url": "https://vro.agriculture.vic.gov.au/",
+      "access": [
+        "Search",
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Information and maps on Victoria's soils, landforms and land and water management, with views for dairy, horticulture and grains.",
+      "group": "vic",
+      "holds": [
+        "soil",
+        "land use",
+        "water"
+      ],
+      "grain": "reference",
+      "updates": "Not stated",
+      "cadence": "irregular",
+      "covers": "Victoria, statewide and by catchment region",
+      "formats": "Web pages and maps",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "au-vic-soil-moisture",
+      "name": "Soil moisture monitoring",
+      "custodian": "Agriculture Victoria, on extensionAUS",
+      "jurisdiction": "au-vic",
+      "located_in": "au",
+      "domain": "conditions",
+      "url": "https://extensionaus.com.au/soilmoisturemonitoring/",
+      "access": [
+        "Search",
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Readings and commentary from soil moisture probes, with a seasonal outlook and yield guides.",
+      "group": "vic",
+      "holds": [
+        "water",
+        "soil",
+        "forecasts"
+      ],
+      "grain": "site",
+      "updates": "Not stated",
+      "cadence": "monthly-or-faster",
+      "covers": "Dryland cropping and pasture sites in Victoria",
+      "formats": "Web pages, newsletter, archive data",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "The page read on the day said little, so part of this description is from general knowledge."
+    },
+    {
+      "id": "au-vic-water-register",
+      "name": "Victorian Water Register",
+      "custodian": "Victorian Government",
+      "jurisdiction": "au-vic",
+      "located_in": "au",
+      "domain": "markets",
+      "url": "https://www.waterregister.vic.gov.au/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "The public register of Victorian water entitlements, with recent allocation trade prices by trading zone.",
+      "group": "vic",
+      "holds": [
+        "water markets",
+        "prices"
+      ],
+      "grain": "aggregate",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Water entitlements and trades in Victoria",
+      "formats": "Web pages",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "au-grains-genebank",
+      "name": "Australian Grains Genebank",
+      "custodian": "Agriculture Victoria",
+      "jurisdiction": "au-vic",
+      "located_in": "au",
+      "domain": "inputs",
+      "url": "https://agriculture.vic.gov.au/crops-and-horticulture/the-australian-grains-genebank",
+      "access": [
+        "Search"
+      ],
+      "standards": [
+        "MCPD"
+      ],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "One of the larger collections of grain crop seed in the world, with a catalogue for requesting material.",
+      "group": "vic",
+      "holds": [
+        "genetic resources"
+      ],
+      "grain": "entry",
+      "updates": "Not stated",
+      "cadence": "irregular",
+      "covers": "Cultivated, landrace and wild relatives of grain crops",
+      "formats": "Online seed catalogue",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "Seed is supplied for research, breeding, conservation and teaching under the international plant treaty."
+    }
+  ]
+}

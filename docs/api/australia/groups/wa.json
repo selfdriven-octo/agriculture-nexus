@@ -1,0 +1,144 @@
+{
+  "name": "agriculture.nexus",
+  "edition": "Australia",
+  "version": "1.0.0",
+  "checked": "2026-12-01",
+  "group": {
+    "id": "wa",
+    "name": "Western Australia",
+    "includes": "The Department of Primary Industries and Regional Development and the state data catalogue."
+  },
+  "count": 4,
+  "sources": [
+    {
+      "id": "au-wa-dpird-online-tools",
+      "name": "DPIRD online tools",
+      "custodian": "Western Australia DPIRD",
+      "jurisdiction": "au-wa",
+      "located_in": "au",
+      "domain": "conditions",
+      "url": "https://www.dpird.wa.gov.au/online-tools/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Farm decision tools built on the state's weather stations: rainfall to date, soil water, potential yield and extreme weather, with the crop sowing guide and pest reporting.",
+      "group": "wa",
+      "holds": [
+        "weather",
+        "water",
+        "yield",
+        "varieties",
+        "pests"
+      ],
+      "grain": "site",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Western Australia",
+      "formats": "Web tools",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "au-wa-data-catalogue",
+      "name": "DPIRD on data.wa.gov.au",
+      "custodian": "Western Australia DPIRD",
+      "jurisdiction": "au-wa",
+      "located_in": "au",
+      "domain": "conditions",
+      "url": "https://catalogue.data.wa.gov.au/org/department-of-primary-industries-and-regional-development",
+      "access": [
+        "Download",
+        "API"
+      ],
+      "standards": [
+        "WMS",
+        "CKAN"
+      ],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "The department's spatial datasets, among them soil landscape mapping, land capability and vegetation.",
+      "group": "wa",
+      "holds": [
+        "soil",
+        "land use",
+        "land cover"
+      ],
+      "grain": "catalogue",
+      "updates": "By dataset",
+      "cadence": "irregular",
+      "covers": "120 datasets about Western Australia",
+      "formats": "GeoJSON, shapefile, geodatabase, WMS, CSV",
+      "licence": "CC BY 4.0 for most",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "au-wa-dpird-apis",
+      "name": "DPIRD Weather, Radar and Science APIs",
+      "custodian": "Western Australia DPIRD",
+      "jurisdiction": "au-wa",
+      "located_in": "au",
+      "domain": "conditions",
+      "url": "https://www.dpird.wa.gov.au/online-tools/apis/",
+      "access": [
+        "API"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": true,
+      "checked": "2026-11-30",
+      "description": "Readings from Western Australia's network of farm weather stations, with radar and derived science measures.",
+      "group": "wa",
+      "holds": [
+        "weather"
+      ],
+      "grain": "site",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Western Australia",
+      "formats": "API",
+      "licence": "Free under the department's terms",
+      "terms": "free",
+      "status": null,
+      "note": "A key is issued after registration and approval."
+    },
+    {
+      "id": "au-wa-organism-list",
+      "name": "Western Australian Organism List",
+      "custodian": "Western Australia DPIRD",
+      "jurisdiction": "au-wa",
+      "located_in": "au",
+      "domain": "inputs",
+      "url": "https://www.dpird.wa.gov.au/online-tools/western-australian-organism-list",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "The legal status of every organism under Western Australia's biosecurity law: declared pest, permitted or prohibited.",
+      "group": "wa",
+      "holds": [
+        "pests",
+        "import conditions"
+      ],
+      "grain": "entry",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "56,495 organisms",
+      "formats": "Web search; CSV, Excel and HTML exports",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "On the day the page said the database was under maintenance."
+    }
+  ]
+}

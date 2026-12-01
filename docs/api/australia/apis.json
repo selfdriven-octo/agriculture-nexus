@@ -1,0 +1,441 @@
+{
+  "name": "agriculture.nexus",
+  "edition": "Australia",
+  "version": "1.0.0",
+  "checked": "2026-12-01",
+  "description": "Sources that expose a machine API.",
+  "count": 13,
+  "sources": [
+    {
+      "id": "au-abs-data-api",
+      "name": "ABS Data API",
+      "custodian": "Australian Bureau of Statistics",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "production",
+      "url": "https://www.abs.gov.au/about/data-services/application-programming-interfaces-apis/data-api-user-guide",
+      "access": [
+        "API"
+      ],
+      "standards": [
+        "SDMX",
+        "REST"
+      ],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Machine access to ABS statistics. No key is needed.",
+      "group": "cth",
+      "holds": [
+        "production",
+        "area",
+        "livestock",
+        "trade"
+      ],
+      "grain": "aggregate",
+      "updates": "With each release",
+      "cadence": "monthly-or-faster",
+      "covers": "ABS statistics, the agricultural releases among them",
+      "formats": "XML, JSON, CSV",
+      "licence": "CC BY 4.0",
+      "terms": "open",
+      "status": null,
+      "note": "Still labelled beta: the ABS says it may change and does not guarantee availability. The address path changed in November 2024. The licence is read from the ABS copyright page."
+    },
+    {
+      "id": "au-vic-vluis",
+      "name": "Victorian Land Use Information System",
+      "custodian": "Victorian Department of Energy, Environment and Climate Action",
+      "jurisdiction": "au-vic",
+      "located_in": "au",
+      "domain": "production",
+      "url": "https://discover.data.vic.gov.au/dataset/victorian-land-use-information-system-vluis-2023-24-release-2",
+      "access": [
+        "Download",
+        "API"
+      ],
+      "standards": [
+        "WMS",
+        "WFS"
+      ],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Land tenure, land use and land cover for each parcel in Victoria.",
+      "group": "vic",
+      "holds": [
+        "land use",
+        "land cover",
+        "parcels"
+      ],
+      "grain": "mapped",
+      "updates": "Editions from 2006-07 to 2023-24",
+      "cadence": "irregular",
+      "covers": "Every land parcel in Victoria",
+      "formats": "Shapefile, geodatabase, TAB, DXF",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "au-dea-land-cover",
+      "name": "DEA Land Cover",
+      "custodian": "Geoscience Australia",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "conditions",
+      "url": "https://knowledge.dea.ga.gov.au/data/product/dea-land-cover-landsat/",
+      "access": [
+        "API",
+        "Download"
+      ],
+      "standards": [
+        "WMS"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "A land cover class for every 30 m of Australia in every year since 1988, from Landsat.",
+      "group": "cth",
+      "holds": [
+        "land cover",
+        "satellite imagery"
+      ],
+      "grain": "mapped",
+      "updates": "Annual",
+      "cadence": "annual",
+      "covers": "Australia at 30 m, 1988 to 2025",
+      "formats": "Files on AWS and NCI, web services",
+      "licence": "CC BY 4.0",
+      "terms": "open",
+      "status": null,
+      "note": "Version 2.0.0 changed the tile grid references."
+    },
+    {
+      "id": "au-digital-earth-australia",
+      "name": "Digital Earth Australia",
+      "custodian": "Geoscience Australia",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "conditions",
+      "url": "https://www.ga.gov.au/scientific-topics/dea",
+      "access": [
+        "API",
+        "Download",
+        "Search"
+      ],
+      "standards": [
+        "WMS",
+        "STAC"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Analysis-ready satellite imagery of Australia and the products built on it.",
+      "group": "cth",
+      "holds": [
+        "satellite imagery",
+        "land cover",
+        "water"
+      ],
+      "grain": "mapped",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Australia, over more than 30 years",
+      "formats": "Maps, web services, downloads",
+      "licence": "CC BY 4.0",
+      "terms": "open",
+      "status": null,
+      "note": "The former dea.ga.gov.au address redirects to this page. Its land cover product gives a class for every 30 m of Australia in each year from 1988 to 2025."
+    },
+    {
+      "id": "au-silo",
+      "name": "SILO",
+      "custodian": "Queensland Government",
+      "jurisdiction": "au-qld",
+      "located_in": "au",
+      "domain": "conditions",
+      "url": "https://www.longpaddock.qld.gov.au/silo/",
+      "access": [
+        "API",
+        "Download"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "Daily climate data for any point in Australia, with gaps filled by interpolation, in formats that crop models read.",
+      "group": "qld",
+      "holds": [
+        "weather",
+        "climate"
+      ],
+      "grain": "mapped",
+      "updates": "Daily",
+      "cadence": "monthly-or-faster",
+      "covers": "Australia, 1889 to yesterday; more than 18,700 stations and gridded surfaces",
+      "formats": "Point files, gridded surfaces, API",
+      "licence": "CC BY 4.0",
+      "terms": "open",
+      "status": null,
+      "note": "Run by Queensland Treasury's climate services team. Not meant for detecting climate change."
+    },
+    {
+      "id": "au-wa-data-catalogue",
+      "name": "DPIRD on data.wa.gov.au",
+      "custodian": "Western Australia DPIRD",
+      "jurisdiction": "au-wa",
+      "located_in": "au",
+      "domain": "conditions",
+      "url": "https://catalogue.data.wa.gov.au/org/department-of-primary-industries-and-regional-development",
+      "access": [
+        "Download",
+        "API"
+      ],
+      "standards": [
+        "WMS",
+        "CKAN"
+      ],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "The department's spatial datasets, among them soil landscape mapping, land capability and vegetation.",
+      "group": "wa",
+      "holds": [
+        "soil",
+        "land use",
+        "land cover"
+      ],
+      "grain": "catalogue",
+      "updates": "By dataset",
+      "cadence": "irregular",
+      "covers": "120 datasets about Western Australia",
+      "formats": "GeoJSON, shapefile, geodatabase, WMS, CSV",
+      "licence": "CC BY 4.0 for most",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "au-wa-dpird-apis",
+      "name": "DPIRD Weather, Radar and Science APIs",
+      "custodian": "Western Australia DPIRD",
+      "jurisdiction": "au-wa",
+      "located_in": "au",
+      "domain": "conditions",
+      "url": "https://www.dpird.wa.gov.au/online-tools/apis/",
+      "access": [
+        "API"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": true,
+      "checked": "2026-11-30",
+      "description": "Readings from Western Australia's network of farm weather stations, with radar and derived science measures.",
+      "group": "wa",
+      "holds": [
+        "weather"
+      ],
+      "grain": "site",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Western Australia",
+      "formats": "API",
+      "licence": "Free under the department's terms",
+      "terms": "free",
+      "status": null,
+      "note": "A key is issued after registration and approval."
+    },
+    {
+      "id": "au-tas-list-data",
+      "name": "LIST data",
+      "custodian": "Tasmanian Government",
+      "jurisdiction": "au-tas",
+      "located_in": "au",
+      "domain": "conditions",
+      "url": "https://www.thelist.tas.gov.au/app/content/data",
+      "access": [
+        "Search",
+        "Download",
+        "API"
+      ],
+      "standards": [
+        "WMS"
+      ],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Tasmania's land information system, with geology and soils and land parcel layers.",
+      "group": "tas",
+      "holds": [
+        "soil",
+        "parcels",
+        "land use"
+      ],
+      "grain": "catalogue",
+      "updates": "By dataset",
+      "cadence": "irregular",
+      "covers": "Tasmania",
+      "formats": "LISTmap, open data, web services",
+      "licence": "Tasmanian Government copyright notice",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "au-slga",
+      "name": "Soil and Landscape Grid of Australia",
+      "custodian": "TERN and CSIRO",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "conditions",
+      "url": "https://esoil.io/TERNLandscapes/Public/Pages/SLGA/index.html",
+      "access": [
+        "API",
+        "Download"
+      ],
+      "standards": [
+        "WMS",
+        "WCS"
+      ],
+      "key_required": true,
+      "checked": "2026-11-30",
+      "description": "National maps of soil and landscape attributes by depth.",
+      "group": "research",
+      "holds": [
+        "soil"
+      ],
+      "grain": "mapped",
+      "updates": "By version",
+      "cadence": "irregular",
+      "covers": "Australia at about 90 m",
+      "formats": "Cloud-optimised GeoTIFF, web services",
+      "licence": "CC BY",
+      "terms": "open",
+      "status": null,
+      "note": "The API needs a TERN key, and users sign in."
+    },
+    {
+      "id": "au-ala",
+      "name": "Atlas of Living Australia",
+      "custodian": "CSIRO",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "inputs",
+      "url": "https://www.ala.org.au/",
+      "access": [
+        "Search",
+        "Download",
+        "API"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Records of where species have been found in Australia, pests and weeds among them.",
+      "group": "research",
+      "holds": [
+        "pests"
+      ],
+      "grain": "event",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "101.5 million occurrence records from 9,757 datasets",
+      "formats": "Web search, downloads, R and Python packages",
+      "licence": "CC BY 3.0 Australia",
+      "terms": "open",
+      "status": null,
+      "note": "Hosted by CSIRO, supported by NCRIS, and the Australian node of GBIF."
+    },
+    {
+      "id": "au-alum-classification",
+      "name": "Australian Land Use and Management Classification",
+      "custodian": "ABARES",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "models",
+      "url": "https://www.agriculture.gov.au/abares/aclump/land-use/alum-classification",
+      "access": [
+        "Download",
+        "API"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "The national scheme for classifying land use, in six primary classes, which the state mapping programmes follow.",
+      "group": "cth",
+      "holds": [
+        "classification",
+        "land use"
+      ],
+      "grain": "reference",
+      "updates": "Version 8 is dated October 2016",
+      "cadence": "irregular",
+      "covers": "Land use mapping across Australia",
+      "formats": "PDF, XLSX, vocabulary service",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "The vocabulary service can be called as an API."
+    },
+    {
+      "id": "au-data-gov-au",
+      "name": "data.gov.au",
+      "custodian": "Australian Government",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "policy",
+      "url": "https://data.gov.au/",
+      "access": [
+        "Search",
+        "API"
+      ],
+      "standards": [
+        "CKAN"
+      ],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "The national open data catalogue, where many of the agriculture department's and the regulators' files are lodged.",
+      "group": "cth",
+      "holds": [
+        "research data"
+      ],
+      "grain": "catalogue",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Datasets from Commonwealth, state and local agencies",
+      "formats": "Catalogue",
+      "licence": "Set per dataset",
+      "terms": "free",
+      "status": null,
+      "note": "The home page announced a new search. The page read on the day said little, so part of this description is from general knowledge."
+    },
+    {
+      "id": "au-csiro-data-access-portal",
+      "name": "CSIRO Data Access Portal",
+      "custodian": "CSIRO",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "policy",
+      "url": "https://data.csiro.au/",
+      "access": [
+        "Search",
+        "Download",
+        "API"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "CSIRO's repository of research data collections, agriculture and soils among them.",
+      "group": "research",
+      "holds": [
+        "research data"
+      ],
+      "grain": "catalogue",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "CSIRO research data and software",
+      "formats": "Web portal",
+      "licence": "Set per collection",
+      "terms": "free",
+      "status": null,
+      "note": "The page is a script-only application, so this description draws on general knowledge."
+    }
+  ]
+}

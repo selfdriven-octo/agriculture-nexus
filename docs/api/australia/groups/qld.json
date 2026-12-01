@@ -1,0 +1,291 @@
+{
+  "name": "agriculture.nexus",
+  "edition": "Australia",
+  "version": "1.0.0",
+  "checked": "2026-12-01",
+  "group": {
+    "id": "qld",
+    "name": "Queensland",
+    "includes": "The Long Paddock, the statewide land, crop and vegetation mapping programmes, and water monitoring."
+  },
+  "count": 9,
+  "sources": [
+    {
+      "id": "au-qld-qlump",
+      "name": "Queensland Land Use Mapping Program",
+      "custodian": "Queensland Government",
+      "jurisdiction": "au-qld",
+      "located_in": "au",
+      "domain": "production",
+      "url": "https://www.qld.gov.au/environment/land/management/mapping/statewide-monitoring/qlump",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Land use mapped to the national classification, for every catchment from 1999.",
+      "group": "qld",
+      "holds": [
+        "land use"
+      ],
+      "grain": "mapped",
+      "updates": "By catchment",
+      "cadence": "irregular",
+      "covers": "Queensland",
+      "formats": "Spatial datasets",
+      "licence": "CC BY 4.0",
+      "terms": "open",
+      "status": null,
+      "note": "The page read listed mapping years to 2009 only."
+    },
+    {
+      "id": "au-qld-crop-maps",
+      "name": "Queensland crop mapping",
+      "custodian": "Queensland Government",
+      "jurisdiction": "au-qld",
+      "located_in": "au",
+      "domain": "production",
+      "url": "https://www.qld.gov.au/environment/land/management/mapping/statewide-monitoring/crops",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "A map of where summer and winter crops were grown in each year, classified from Landsat, Sentinel-2 and MODIS.",
+      "group": "qld",
+      "holds": [
+        "crop maps"
+      ],
+      "grain": "mapped",
+      "updates": "Each summer and winter season, from 1988",
+      "cadence": "twice-yearly",
+      "covers": "Queensland cropping areas",
+      "formats": "Spatial datasets through QSpatial, TERN and FORAGE",
+      "licence": "CC BY 4.0",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "au-qld-aussiegrass",
+      "name": "AussieGRASS",
+      "custodian": "Queensland Government",
+      "jurisdiction": "au-qld",
+      "located_in": "au",
+      "domain": "conditions",
+      "url": "https://www.longpaddock.qld.gov.au/aussiegrass/",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Modelled pasture growth, pasture biomass and rainfall for the whole of Australia.",
+      "group": "qld",
+      "holds": [
+        "weather",
+        "drought",
+        "land cover"
+      ],
+      "grain": "mapped",
+      "updates": "Not stated",
+      "cadence": "monthly-or-faster",
+      "covers": "Australia and each state",
+      "formats": "Maps as PNG, PDF and GeoTIFF, time series graphs",
+      "licence": "CC BY 4.0",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "au-qld-drought-declarations",
+      "name": "Queensland drought declarations",
+      "custodian": "Queensland Government",
+      "jurisdiction": "au-qld",
+      "located_in": "au",
+      "domain": "conditions",
+      "url": "https://www.longpaddock.qld.gov.au/drought/drought-declarations/",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Which parts of Queensland are drought declared, with a map of how long each has been so.",
+      "group": "qld",
+      "holds": [
+        "drought"
+      ],
+      "grain": "mapped",
+      "updates": "As declarations change",
+      "cadence": "monthly-or-faster",
+      "covers": "Queensland, by shire",
+      "formats": "Maps, shire lists, archive",
+      "licence": "CC BY 4.0",
+      "terms": "open",
+      "status": null,
+      "note": "The page says the former drought relief scheme has ceased and been replaced by the Queensland Drought Assistance Program."
+    },
+    {
+      "id": "au-qld-slats",
+      "name": "Statewide Landcover and Trees Study",
+      "custodian": "Queensland Government",
+      "jurisdiction": "au-qld",
+      "located_in": "au",
+      "domain": "conditions",
+      "url": "https://www.qld.gov.au/environment/land/management/mapping/statewide-monitoring/slats",
+      "access": [
+        "Download",
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Woody vegetation extent in Queensland and how it changes through clearing and regrowth.",
+      "group": "qld",
+      "holds": [
+        "land cover",
+        "deforestation"
+      ],
+      "grain": "mapped",
+      "updates": "Annual; the latest report covers 2023-24",
+      "cadence": "annual",
+      "covers": "Queensland",
+      "formats": "Reports, spatial data, summaries",
+      "licence": "CC BY 4.0",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "au-qld-soil-data",
+      "name": "Queensland soil data",
+      "custodian": "Queensland Government",
+      "jurisdiction": "au-qld",
+      "located_in": "au",
+      "domain": "conditions",
+      "url": "https://www.qld.gov.au/environment/land/management/soil/soil-data",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Soil and land resource mapping from surveys across Queensland, with guidance on reading it.",
+      "group": "qld",
+      "holds": [
+        "soil"
+      ],
+      "grain": "mapped",
+      "updates": "Not stated",
+      "cadence": "irregular",
+      "covers": "More than 150 survey projects since the mid-1950s",
+      "formats": "Maps and reports",
+      "licence": "CC BY 4.0",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "au-qld-water-monitoring",
+      "name": "Water Monitoring Information Portal",
+      "custodian": "Queensland Government",
+      "jurisdiction": "au-qld",
+      "located_in": "au",
+      "domain": "conditions",
+      "url": "https://water-monitoring.information.qld.gov.au/",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Current and past readings from Queensland's stream gauges, monitored bores and rain gauges.",
+      "group": "qld",
+      "holds": [
+        "water",
+        "weather"
+      ],
+      "grain": "site",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Stream, groundwater and rainfall stations in Queensland",
+      "formats": "Web portal",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "au-silo",
+      "name": "SILO",
+      "custodian": "Queensland Government",
+      "jurisdiction": "au-qld",
+      "located_in": "au",
+      "domain": "conditions",
+      "url": "https://www.longpaddock.qld.gov.au/silo/",
+      "access": [
+        "API",
+        "Download"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "Daily climate data for any point in Australia, with gaps filled by interpolation, in formats that crop models read.",
+      "group": "qld",
+      "holds": [
+        "weather",
+        "climate"
+      ],
+      "grain": "mapped",
+      "updates": "Daily",
+      "cadence": "monthly-or-faster",
+      "covers": "Australia, 1889 to yesterday; more than 18,700 stations and gridded surfaces",
+      "formats": "Point files, gridded surfaces, API",
+      "licence": "CC BY 4.0",
+      "terms": "open",
+      "status": null,
+      "note": "Run by Queensland Treasury's climate services team. Not meant for detecting climate change."
+    },
+    {
+      "id": "au-forage",
+      "name": "FORAGE",
+      "custodian": "Queensland Government",
+      "jurisdiction": "au-qld",
+      "located_in": "au",
+      "domain": "conditions",
+      "url": "https://www.longpaddock.qld.gov.au/forage/",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "Reports for any Queensland property on rainfall, pasture growth, ground cover and drought, drawn from climate and satellite data.",
+      "group": "qld",
+      "holds": [
+        "weather",
+        "drought",
+        "land cover"
+      ],
+      "grain": "site",
+      "updates": "The page was updated on 10 July 2026",
+      "cadence": "monthly-or-faster",
+      "covers": "Queensland, by lot and plan",
+      "formats": "Reports, map",
+      "licence": "CC BY 4.0",
+      "terms": "open",
+      "status": null,
+      "note": "The page read on the day said little, so part of this description is from general knowledge."
+    }
+  ]
+}

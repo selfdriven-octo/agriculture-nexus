@@ -1,0 +1,685 @@
+{
+  "name": "agriculture.nexus",
+  "edition": "Australia",
+  "version": "1.0.0",
+  "checked": "2026-12-01",
+  "group": {
+    "id": "industry",
+    "name": "Industry bodies",
+    "includes": "The research and development corporations and levy bodies, industry-owned companies, and trade and breed organisations."
+  },
+  "count": 22,
+  "sources": [
+    {
+      "id": "au-hort-statistics-handbook",
+      "name": "Australian Horticulture Statistics Handbook",
+      "custodian": "Hort Innovation",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "production",
+      "url": "https://www.horticulture.com.au/growers/help-your-business-grow/research-reports-publications-fact-sheets-and-more/australian-horticulture-statistics-handbook/",
+      "access": [
+        "Search",
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Production, value, trade and consumption for fruit, nuts, vegetables, nursery, turf and cut flowers.",
+      "group": "industry",
+      "holds": [
+        "production",
+        "trade",
+        "prices"
+      ],
+      "grain": "aggregate",
+      "updates": "Annual; the edition on the page read covers the year to 30 June 2023",
+      "cadence": "annual",
+      "covers": "More than 75 horticultural products",
+      "formats": "Online dashboard, PDF",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "au-giwa-crop-report",
+      "name": "GIWA crop reports",
+      "custodian": "Grain Industry Association of Western Australia",
+      "jurisdiction": "au-wa",
+      "located_in": "au",
+      "domain": "production",
+      "url": "https://www.giwa.org.au/wa-crop-reports",
+      "access": [
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Estimates of grain area and production for the coming Western Australian harvest.",
+      "group": "industry",
+      "holds": [
+        "forecasts",
+        "area",
+        "production"
+      ],
+      "grain": "aggregate",
+      "updates": "Monthly, except January and March",
+      "cadence": "monthly-or-faster",
+      "covers": "Western Australian grain",
+      "formats": "Reports",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "Compiled with DPIRD, CBH Group and consultants. The latest report listed on the page read was February 2025."
+    },
+    {
+      "id": "au-cotton-statistics",
+      "name": "Cotton Australia statistics",
+      "custodian": "Cotton Australia",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "production",
+      "url": "https://cottonaustralia.com.au/statistics",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Bales produced and hectares planted by season, with yield, quality and sustainability measures.",
+      "group": "industry",
+      "holds": [
+        "production",
+        "area",
+        "yield"
+      ],
+      "grain": "aggregate",
+      "updates": "By season",
+      "cadence": "annual",
+      "covers": "Australian cotton",
+      "formats": "Interactive dashboard",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "au-nlis",
+      "name": "National Livestock Identification System database",
+      "custodian": "Integrity Systems Company",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "production",
+      "url": "https://www.integritysystems.com.au/identification--traceability/national-livestock-identification-system/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": true,
+      "checked": "2026-11-30",
+      "description": "The record of where cattle, sheep and goats are kept and of each movement between properties.",
+      "group": "industry",
+      "holds": [
+        "livestock"
+      ],
+      "grain": "farm",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Cattle, sheep and goats in Australia",
+      "formats": "A database for account holders",
+      "licence": "Approved NLIS account",
+      "terms": "restricted",
+      "status": "not-open",
+      "note": "No public data or API is mentioned. The ABS now draws on these movement records for its livestock statistics."
+    },
+    {
+      "id": "au-milk-value-portal",
+      "name": "Milk Value Portal",
+      "custodian": "Australian Dairy Products Federation",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "markets",
+      "url": "https://milkvalue.com.au/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "A central place for farmgate milk prices offered by processors, by region.",
+      "group": "industry",
+      "holds": [
+        "prices"
+      ],
+      "grain": "aggregate",
+      "updates": "Not stated",
+      "cadence": "irregular",
+      "covers": "Farmgate milk prices by region",
+      "formats": "Web tool",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "au-dairy-australia-reports",
+      "name": "Dairy Australia industry reports",
+      "custodian": "Dairy Australia",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "markets",
+      "url": "https://www.dairyaustralia.com.au/",
+      "access": [
+        "Documents",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "Production and sales statistics, the situation and outlook, hay and grain reports and the Dairy Farm Monitor Project.",
+      "group": "industry",
+      "holds": [
+        "production",
+        "prices",
+        "trade",
+        "farm accounts"
+      ],
+      "grain": "aggregate",
+      "updates": "By report",
+      "cadence": "monthly-or-faster",
+      "covers": "Australian dairy",
+      "formats": "Reports and tables",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "The industry statistics page itself would not open on the day. The page read on the day said little, so part of this description is from general knowledge."
+    },
+    {
+      "id": "au-awi-market-intelligence",
+      "name": "AWI market intelligence",
+      "custodian": "Australian Wool Innovation",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "markets",
+      "url": "https://www.wool.com/market-intelligence/",
+      "access": [
+        "Search",
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "Wool price reports, market reports, production forecasts and sheep numbers by state.",
+      "group": "industry",
+      "holds": [
+        "prices",
+        "production",
+        "forecasts",
+        "livestock"
+      ],
+      "grain": "aggregate",
+      "updates": "Weekly price reports, monthly market reports, production forecasts three times a year",
+      "cadence": "monthly-or-faster",
+      "covers": "Australian wool",
+      "formats": "Reports, charts",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "au-awex",
+      "name": "AWEX market information",
+      "custodian": "Australian Wool Exchange",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "markets",
+      "url": "https://www.awex.com.au/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": true,
+      "checked": "2026-12-01",
+      "description": "Wool market reports from daily to annual, and declarations made by growers when wool is sold.",
+      "group": "industry",
+      "holds": [
+        "prices"
+      ],
+      "grain": "aggregate",
+      "updates": "Daily",
+      "cadence": "monthly-or-faster",
+      "covers": "Australian wool auctions",
+      "formats": "Reports, online service",
+      "licence": "Subscription",
+      "terms": "restricted",
+      "status": "not-open",
+      "note": "Real-time access is a premium service."
+    },
+    {
+      "id": "au-wine-australia-market-insights",
+      "name": "Wine Australia market insights",
+      "custodian": "Wine Australia",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "markets",
+      "url": "https://www.wineaustralia.com/market-insights",
+      "access": [
+        "Search",
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": true,
+      "checked": "2026-12-01",
+      "description": "Export and market dashboards, bulletins and the vintage survey of the grape crush.",
+      "group": "industry",
+      "holds": [
+        "prices",
+        "trade",
+        "production"
+      ],
+      "grain": "aggregate",
+      "updates": "By report",
+      "cadence": "monthly-or-faster",
+      "covers": "Australian wine: exports, markets and the vintage from 2015",
+      "formats": "Dashboards, reports",
+      "licence": "For levy payers and licensed exporters",
+      "terms": "restricted",
+      "status": "not-open",
+      "note": "Access is kept for levy payers and licensed exporters, and some reports are sold singly."
+    },
+    {
+      "id": "au-rural-bank-farmland-values",
+      "name": "Australian Farmland Values",
+      "custodian": "Rural Bank",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "markets",
+      "url": "https://www.ruralbank.com.au/knowledge-and-insights/publications/farmland-values/",
+      "access": [
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": true,
+      "checked": "2026-12-01",
+      "description": "A yearly analysis of every farmland transaction: price trends nationally, by state and locally.",
+      "group": "industry",
+      "holds": [
+        "prices"
+      ],
+      "grain": "aggregate",
+      "updates": "Annual; the 2024 edition on the page read",
+      "cadence": "annual",
+      "covers": "Farmland sales nationally, by state and by locality",
+      "formats": "Report",
+      "licence": "For the bank's Insights subscribers",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "au-mla-statistics",
+      "name": "MLA prices and markets",
+      "custodian": "Meat & Livestock Australia",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "markets",
+      "url": "https://www.mla.com.au/prices-markets/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "Saleyard and over-the-hooks prices, slaughter and export figures for Australian red meat.",
+      "group": "industry",
+      "holds": [
+        "prices",
+        "livestock",
+        "trade"
+      ],
+      "grain": "aggregate",
+      "updates": "Daily and weekly",
+      "cadence": "monthly-or-faster",
+      "covers": "Australian cattle, sheep and goat markets",
+      "formats": "Reports, statistics tool",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "The statistics page itself would not open on the day. The page read on the day said little, so part of this description is from general knowledge."
+    },
+    {
+      "id": "au-datagene",
+      "name": "DataGene",
+      "custodian": "DataGene",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "inputs",
+      "url": "https://datagene.com.au/",
+      "access": [
+        "Search",
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "Australian Breeding Values for dairy cattle and the Good Bulls Guide.",
+      "group": "industry",
+      "holds": [
+        "breeds",
+        "livestock"
+      ],
+      "grain": "entry",
+      "updates": "The August 2026 release on the day",
+      "cadence": "twice-yearly",
+      "covers": "Australian dairy cattle",
+      "formats": "Good Bulls Guide, web tools",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "Herd reports and tools sit in DataVat, a portal that needs a login."
+    },
+    {
+      "id": "au-sheep-genetics",
+      "name": "Sheep Genetics",
+      "custodian": "Meat & Livestock Australia",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "inputs",
+      "url": "https://www.sheepgenetics.org.au/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "Australian Sheep Breeding Values, with a search for animals by their figures.",
+      "group": "industry",
+      "holds": [
+        "breeds",
+        "livestock"
+      ],
+      "grain": "entry",
+      "updates": "Regular analyses",
+      "cadence": "monthly-or-faster",
+      "covers": "Australian sheep and goats",
+      "formats": "Animal search",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "Breeders pay fees to take part."
+    },
+    {
+      "id": "au-breedplan",
+      "name": "BREEDPLAN",
+      "custodian": "Agricultural Business Research Institute",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "inputs",
+      "url": "https://breedplan.une.edu.au/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "The genetic evaluation system for beef cattle, which produces Estimated Breeding Values for each animal.",
+      "group": "industry",
+      "holds": [
+        "breeds",
+        "livestock"
+      ],
+      "grain": "entry",
+      "updates": "Not stated",
+      "cadence": "monthly-or-faster",
+      "covers": "Beef cattle breeds",
+      "formats": "Web search",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "au-sugar-research-varieties",
+      "name": "Sugar Research Australia varieties",
+      "custodian": "Sugar Research Australia",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "inputs",
+      "url": "https://sugarresearch.com.au/",
+      "access": [
+        "Documents",
+        "Search"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "Variety guides and tools for choosing sugarcane varieties by region.",
+      "group": "industry",
+      "holds": [
+        "varieties"
+      ],
+      "grain": "reference",
+      "updates": "Not stated",
+      "cadence": "annual",
+      "covers": "Australian sugarcane",
+      "formats": "Variety guides, tools",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "The page read on the day said little, so part of this description is from general knowledge."
+    },
+    {
+      "id": "au-plant-health-australia",
+      "name": "Plant Health Australia resources",
+      "custodian": "Plant Health Australia",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "inputs",
+      "url": "https://www.planthealthaustralia.com.au/",
+      "access": [
+        "Search",
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "Fact sheets, diagnostic images and surveillance material on plant pests, from the body that coordinates plant biosecurity between governments and industries.",
+      "group": "industry",
+      "holds": [
+        "pests"
+      ],
+      "grain": "catalogue",
+      "updates": "Not stated",
+      "cadence": "irregular",
+      "covers": "Plant pests of Australian crops",
+      "formats": "Fact sheets, images",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "Its national pest databases are shared between member governments and industries. The page read on the day said little, so part of this description is from general knowledge."
+    },
+    {
+      "id": "au-nvt",
+      "name": "National Variety Trials",
+      "custodian": "GRDC",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "inputs",
+      "url": "https://nvt.grdc.com.au/",
+      "access": [
+        "Search",
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Independent trial results for grain varieties across Australia: yield, quality and disease ratings.",
+      "group": "industry",
+      "holds": [
+        "varieties",
+        "trials",
+        "yield"
+      ],
+      "grain": "site",
+      "updates": "Annual",
+      "cadence": "annual",
+      "covers": "More than 650 trials a year at over 300 sites, 10 crop species",
+      "formats": "Harvest reports, yield and disease tools",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "au-grains-australia-classification",
+      "name": "Grains Australia classification",
+      "custodian": "Grains Australia",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "models",
+      "url": "https://grainsaustralia.com.au/classification/",
+      "access": [
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "The classification frameworks that sort Australian grain varieties into the classes they are traded in.",
+      "group": "industry",
+      "holds": [
+        "classification",
+        "varieties"
+      ],
+      "grain": "reference",
+      "updates": "The page was dated 26 February 2026",
+      "cadence": "irregular",
+      "covers": "Wheat, barley, pulses, oats and oilseeds",
+      "formats": "Web pages and documents",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "au-grain-trade-standards",
+      "name": "Grain Trade Australia standards",
+      "custodian": "Grain Trade Australia",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "models",
+      "url": "https://www.graintrade.org.au/",
+      "access": [
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "The trading standards, trade rules and contracts that the Australian grain trade works to.",
+      "group": "industry",
+      "holds": [
+        "classification"
+      ],
+      "grain": "reference",
+      "updates": "Each season",
+      "cadence": "annual",
+      "covers": "Grains, oilseeds and pulses traded in Australia",
+      "formats": "Documents",
+      "licence": "Copyright Grain Trade Australia",
+      "terms": "free",
+      "status": null,
+      "note": "The page read on the day said little, so part of this description is from general knowledge."
+    },
+    {
+      "id": "au-aus-meat",
+      "name": "AUS-MEAT language",
+      "custodian": "AUS-MEAT",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "models",
+      "url": "https://www.ausmeat.com.au/",
+      "access": [
+        "Documents",
+        "Search"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "The common language for describing Australian meat and livestock, set out in the Handbook of Australian Meat, with lists of accredited establishments.",
+      "group": "industry",
+      "holds": [
+        "classification",
+        "certification"
+      ],
+      "grain": "reference",
+      "updates": "Not stated",
+      "cadence": "irregular",
+      "covers": "Australian meat and livestock description",
+      "formats": "Handbook, listings",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "Some content needs a free membership, and the handbook is sold."
+    },
+    {
+      "id": "au-farm-data-code",
+      "name": "Australian Farm Data Code",
+      "custodian": "National Farmers' Federation",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "models",
+      "url": "https://nff.org.au/programs/australian-farm-data-code/",
+      "access": [
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "A voluntary code on how providers should collect, use and share farm data, with certification for those that comply.",
+      "group": "industry",
+      "holds": [
+        "certification",
+        "machine data"
+      ],
+      "grain": "reference",
+      "updates": "Edition 2, May 2023",
+      "cadence": "irregular",
+      "covers": "Providers that hold Australian farm data",
+      "formats": "Document",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "The first edition dates from February 2020."
+    },
+    {
+      "id": "au-growag",
+      "name": "growAG",
+      "custodian": "AgriFutures Australia",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "policy",
+      "url": "https://agrifutures.com.au/product/growag-final-report/",
+      "access": [
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "A national platform that listed agrifood research projects, organisations and opportunities to commercialise them.",
+      "group": "industry",
+      "holds": [
+        "research data"
+      ],
+      "grain": "catalogue",
+      "updates": "Ended",
+      "cadence": "irregular",
+      "covers": "Australian agrifood research and commercial opportunities, 2021 to 2026",
+      "formats": "Final report",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": "ended",
+      "note": "The programme concluded on 30 November 2026. growag.com now redirects to its final report."
+    }
+  ]
+}

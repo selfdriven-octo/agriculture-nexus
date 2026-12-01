@@ -1,0 +1,705 @@
+{
+  "name": "agriculture.nexus",
+  "edition": "Australia",
+  "version": "1.0.0",
+  "checked": "2026-12-01",
+  "domain": {
+    "id": "inputs",
+    "title": "Seeds, inputs & biosecurity",
+    "question": "What goes in, and what threatens it"
+  },
+  "count": 23,
+  "sources": [
+    {
+      "id": "au-micor",
+      "name": "Manual of Importing Country Requirements",
+      "custodian": "Australian Department of Agriculture, Fisheries and Forestry",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "inputs",
+      "url": "https://micor.agriculture.gov.au/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "What each destination country requires of Australian farm exports, commodity by commodity.",
+      "group": "cth",
+      "holds": [
+        "import conditions"
+      ],
+      "grain": "reference",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Meat, dairy, plants, fish, live animals, eggs, organics and other goods",
+      "formats": "Web search",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "The page read on the day said little, so part of this description is from general knowledge."
+    },
+    {
+      "id": "au-national-residue-survey",
+      "name": "National Residue Survey",
+      "custodian": "Australian Department of Agriculture, Fisheries and Forestry",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "inputs",
+      "url": "https://www.agriculture.gov.au/agriculture-land/farm-food-drought/food/nrs",
+      "access": [
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Results of testing Australian farm products for pesticide, veterinary medicine and contaminant residues, used to keep export markets open.",
+      "group": "cth",
+      "holds": [
+        "residues"
+      ],
+      "grain": "event",
+      "updates": "Annual; the page was updated on 17 December 2024",
+      "cadence": "annual",
+      "covers": "Residues in Australian animal and plant products",
+      "formats": "Reports and result tables",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "The page read on the day said little, so part of this description is from general knowledge."
+    },
+    {
+      "id": "au-outbreak",
+      "name": "outbreak.gov.au",
+      "custodian": "Australian Government",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "inputs",
+      "url": "https://www.outbreak.gov.au/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Current responses to exotic animal and plant pests and diseases, with prevention advice and contacts.",
+      "group": "cth",
+      "holds": [
+        "pests",
+        "animal disease",
+        "alerts"
+      ],
+      "grain": "event",
+      "updates": "As responses change",
+      "cadence": "monthly-or-faster",
+      "covers": "Exotic pest and disease outbreaks in Australia",
+      "formats": "Web pages, state map",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "On the day it listed red imported fire ant, tomato brown rugose fruit virus and red witchweed."
+    },
+    {
+      "id": "au-apvma-permits",
+      "name": "APVMA permits search",
+      "custodian": "APVMA",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "inputs",
+      "url": "https://portal.apvma.gov.au/permits",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Permits that allow a chemical product to be used in ways its label does not cover.",
+      "group": "cth",
+      "holds": [
+        "pesticides",
+        "veterinary medicines"
+      ],
+      "grain": "entry",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Minor use and emergency use permits in Australia",
+      "formats": "Web search",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "au-padil",
+      "name": "PaDIL, the Pests and Diseases Image Library",
+      "custodian": "Australian Department of Agriculture, Fisheries and Forestry",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "inputs",
+      "url": "https://www.padil.gov.au/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Diagnostic photographs and information for identifying plant pests and diseases.",
+      "group": "cth",
+      "holds": [
+        "pests"
+      ],
+      "grain": "catalogue",
+      "updates": "Not stated",
+      "cadence": "irregular",
+      "covers": "Pests and diseases of plants",
+      "formats": "Images and species pages",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "The department has maintained it since 2017. The page read on the day said little, so part of this description is from general knowledge."
+    },
+    {
+      "id": "au-plant-breeders-rights",
+      "name": "Plant breeder's rights",
+      "custodian": "IP Australia",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "inputs",
+      "url": "https://www.ipaustralia.gov.au/plant-breeders-rights",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "The register of plant breeder's rights: which varieties are protected, by whom and until when.",
+      "group": "cth",
+      "holds": [
+        "varieties"
+      ],
+      "grain": "entry",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Plant varieties protected or applied for in Australia",
+      "formats": "Web search",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "The search tool at pbr.ipaustralia.gov.au would not open to a reader on the day. The page read on the day said little, so part of this description is from general knowledge."
+    },
+    {
+      "id": "au-apvma-pubcris",
+      "name": "PubCRIS",
+      "custodian": "APVMA",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "inputs",
+      "url": "https://portal.apvma.gov.au/pubcris",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "The public register of agricultural and veterinary chemical products in Australia: name, registrant, active constituents and category, with stopped, cancelled and expired registrations.",
+      "group": "cth",
+      "holds": [
+        "pesticides",
+        "veterinary medicines"
+      ],
+      "grain": "entry",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Agricultural and veterinary chemical products registered in Australia",
+      "formats": "Web search",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "A copy of the register on data.gov.au would not open on the day."
+    },
+    {
+      "id": "au-bicon",
+      "name": "BICON",
+      "custodian": "Australian Department of Agriculture, Fisheries and Forestry",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "inputs",
+      "url": "https://bicon.agriculture.gov.au/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Australia's biosecurity import conditions: what may be brought in and on what terms, by commodity, scientific name or tariff code.",
+      "group": "cth",
+      "holds": [
+        "import conditions"
+      ],
+      "grain": "entry",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "More than 20,000 plants, animals, minerals and biological products",
+      "formats": "Web search",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "au-nsw-weedwise",
+      "name": "NSW WeedWise",
+      "custodian": "NSW Department of Primary Industries and Regional Development",
+      "jurisdiction": "au-nsw",
+      "located_in": "au",
+      "domain": "inputs",
+      "url": "https://weeds.dpi.nsw.gov.au/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "A profile for each weed with control methods, registered herbicide options and the legal duties that apply.",
+      "group": "nsw",
+      "holds": [
+        "pests",
+        "pesticides"
+      ],
+      "grain": "entry",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "More than 300 weeds in New South Wales",
+      "formats": "Web pages",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "au-nsw-winter-crop-guide",
+      "name": "Winter crop variety sowing guide",
+      "custodian": "NSW Department of Primary Industries and Regional Development",
+      "jurisdiction": "au-nsw",
+      "located_in": "au",
+      "domain": "inputs",
+      "url": "https://www.dpi.nsw.gov.au/agriculture/broadacre-crops/guides/publications/winter-crop-variety-sowing-guide",
+      "access": [
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Variety performance from the national trials with advice on variety choice, sowing time and management.",
+      "group": "nsw",
+      "holds": [
+        "varieties",
+        "trials"
+      ],
+      "grain": "reference",
+      "updates": "The edition on the page read was published on 20 April 2020",
+      "cadence": "annual",
+      "covers": "Winter crops in New South Wales",
+      "formats": "Electronic book",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "au-grains-genebank",
+      "name": "Australian Grains Genebank",
+      "custodian": "Agriculture Victoria",
+      "jurisdiction": "au-vic",
+      "located_in": "au",
+      "domain": "inputs",
+      "url": "https://agriculture.vic.gov.au/crops-and-horticulture/the-australian-grains-genebank",
+      "access": [
+        "Search"
+      ],
+      "standards": [
+        "MCPD"
+      ],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "One of the larger collections of grain crop seed in the world, with a catalogue for requesting material.",
+      "group": "vic",
+      "holds": [
+        "genetic resources"
+      ],
+      "grain": "entry",
+      "updates": "Not stated",
+      "cadence": "irregular",
+      "covers": "Cultivated, landrace and wild relatives of grain crops",
+      "formats": "Online seed catalogue",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "Seed is supplied for research, breeding, conservation and teaching under the international plant treaty."
+    },
+    {
+      "id": "au-wa-organism-list",
+      "name": "Western Australian Organism List",
+      "custodian": "Western Australia DPIRD",
+      "jurisdiction": "au-wa",
+      "located_in": "au",
+      "domain": "inputs",
+      "url": "https://www.dpird.wa.gov.au/online-tools/western-australian-organism-list",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "The legal status of every organism under Western Australia's biosecurity law: declared pest, permitted or prohibited.",
+      "group": "wa",
+      "holds": [
+        "pests",
+        "import conditions"
+      ],
+      "grain": "entry",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "56,495 organisms",
+      "formats": "Web search; CSV, Excel and HTML exports",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "On the day the page said the database was under maintenance."
+    },
+    {
+      "id": "au-pastures-genebank",
+      "name": "Australian Pastures Genebank",
+      "custodian": "SARDI",
+      "jurisdiction": "au-sa",
+      "located_in": "au",
+      "domain": "inputs",
+      "url": "https://apg.pir.sa.gov.au/gringlobal/search.aspx",
+      "access": [
+        "Search"
+      ],
+      "standards": [
+        "MCPD"
+      ],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Australia's collections of pasture and forage plants, with historic accessions, searchable for requesting seed.",
+      "group": "sa",
+      "holds": [
+        "genetic resources"
+      ],
+      "grain": "entry",
+      "updates": "Not stated",
+      "cadence": "irregular",
+      "covers": "Pasture and forage species",
+      "formats": "Web search",
+      "licence": "Free for research, breeding, conservation and education under the standard transfer agreement",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "au-tas-plant-biosecurity-manual",
+      "name": "Plant Biosecurity Manual Tasmania",
+      "custodian": "Biosecurity Tasmania",
+      "jurisdiction": "au-tas",
+      "located_in": "au",
+      "domain": "inputs",
+      "url": "https://nre.tas.gov.au/biosecurity-tasmania/plant-biosecurity/plant-biosecurity-manual",
+      "access": [
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "The conditions for bringing plants and plant products into Tasmania, with a host list and a summary table.",
+      "group": "tas",
+      "holds": [
+        "import conditions",
+        "pests"
+      ],
+      "grain": "reference",
+      "updates": "Annual; the 2026 edition on the day",
+      "cadence": "annual",
+      "covers": "Plants and plant products brought into Tasmania",
+      "formats": "PDF",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "au-datagene",
+      "name": "DataGene",
+      "custodian": "DataGene",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "inputs",
+      "url": "https://datagene.com.au/",
+      "access": [
+        "Search",
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "Australian Breeding Values for dairy cattle and the Good Bulls Guide.",
+      "group": "industry",
+      "holds": [
+        "breeds",
+        "livestock"
+      ],
+      "grain": "entry",
+      "updates": "The August 2026 release on the day",
+      "cadence": "twice-yearly",
+      "covers": "Australian dairy cattle",
+      "formats": "Good Bulls Guide, web tools",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "Herd reports and tools sit in DataVat, a portal that needs a login."
+    },
+    {
+      "id": "au-sheep-genetics",
+      "name": "Sheep Genetics",
+      "custodian": "Meat & Livestock Australia",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "inputs",
+      "url": "https://www.sheepgenetics.org.au/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "Australian Sheep Breeding Values, with a search for animals by their figures.",
+      "group": "industry",
+      "holds": [
+        "breeds",
+        "livestock"
+      ],
+      "grain": "entry",
+      "updates": "Regular analyses",
+      "cadence": "monthly-or-faster",
+      "covers": "Australian sheep and goats",
+      "formats": "Animal search",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "Breeders pay fees to take part."
+    },
+    {
+      "id": "au-breedplan",
+      "name": "BREEDPLAN",
+      "custodian": "Agricultural Business Research Institute",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "inputs",
+      "url": "https://breedplan.une.edu.au/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "The genetic evaluation system for beef cattle, which produces Estimated Breeding Values for each animal.",
+      "group": "industry",
+      "holds": [
+        "breeds",
+        "livestock"
+      ],
+      "grain": "entry",
+      "updates": "Not stated",
+      "cadence": "monthly-or-faster",
+      "covers": "Beef cattle breeds",
+      "formats": "Web search",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "au-sugar-research-varieties",
+      "name": "Sugar Research Australia varieties",
+      "custodian": "Sugar Research Australia",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "inputs",
+      "url": "https://sugarresearch.com.au/",
+      "access": [
+        "Documents",
+        "Search"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "Variety guides and tools for choosing sugarcane varieties by region.",
+      "group": "industry",
+      "holds": [
+        "varieties"
+      ],
+      "grain": "reference",
+      "updates": "Not stated",
+      "cadence": "annual",
+      "covers": "Australian sugarcane",
+      "formats": "Variety guides, tools",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "The page read on the day said little, so part of this description is from general knowledge."
+    },
+    {
+      "id": "au-plant-health-australia",
+      "name": "Plant Health Australia resources",
+      "custodian": "Plant Health Australia",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "inputs",
+      "url": "https://www.planthealthaustralia.com.au/",
+      "access": [
+        "Search",
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "Fact sheets, diagnostic images and surveillance material on plant pests, from the body that coordinates plant biosecurity between governments and industries.",
+      "group": "industry",
+      "holds": [
+        "pests"
+      ],
+      "grain": "catalogue",
+      "updates": "Not stated",
+      "cadence": "irregular",
+      "covers": "Plant pests of Australian crops",
+      "formats": "Fact sheets, images",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "Its national pest databases are shared between member governments and industries. The page read on the day said little, so part of this description is from general knowledge."
+    },
+    {
+      "id": "au-nvt",
+      "name": "National Variety Trials",
+      "custodian": "GRDC",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "inputs",
+      "url": "https://nvt.grdc.com.au/",
+      "access": [
+        "Search",
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Independent trial results for grain varieties across Australia: yield, quality and disease ratings.",
+      "group": "industry",
+      "holds": [
+        "varieties",
+        "trials",
+        "yield"
+      ],
+      "grain": "site",
+      "updates": "Annual",
+      "cadence": "annual",
+      "covers": "More than 650 trials a year at over 300 sites, 10 crop species",
+      "formats": "Harvest reports, yield and disease tools",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "au-ala",
+      "name": "Atlas of Living Australia",
+      "custodian": "CSIRO",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "inputs",
+      "url": "https://www.ala.org.au/",
+      "access": [
+        "Search",
+        "Download",
+        "API"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Records of where species have been found in Australia, pests and weeds among them.",
+      "group": "research",
+      "holds": [
+        "pests"
+      ],
+      "grain": "event",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "101.5 million occurrence records from 9,757 datasets",
+      "formats": "Web search, downloads, R and Python packages",
+      "licence": "CC BY 3.0 Australia",
+      "terms": "open",
+      "status": null,
+      "note": "Hosted by CSIRO, supported by NCRIS, and the Australian node of GBIF."
+    },
+    {
+      "id": "au-weeds-australia",
+      "name": "Weeds Australia",
+      "custodian": "Centre for Invasive Species Solutions",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "inputs",
+      "url": "https://weeds.org.au/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Profiles for identifying, planning for and managing weeds across Australia.",
+      "group": "research",
+      "holds": [
+        "pests"
+      ],
+      "grain": "entry",
+      "updates": "Not stated",
+      "cadence": "irregular",
+      "covers": "398 weed profiles",
+      "formats": "Web pages",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "Funded by the Australian Government."
+    },
+    {
+      "id": "au-feralscan",
+      "name": "FeralScan",
+      "custodian": "Centre for Invasive Species Solutions",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "inputs",
+      "url": "https://www.feralscan.org.au/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "Sightings, damage and control records for pest animals, reported by landholders and community groups.",
+      "group": "research",
+      "holds": [
+        "pests"
+      ],
+      "grain": "event",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Australia",
+      "formats": "Web and mobile app",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "The page is a script-only application, so this description draws on general knowledge."
+    }
+  ]
+}

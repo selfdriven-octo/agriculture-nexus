@@ -1,14 +1,15 @@
 {
   "name": "agriculture.nexus",
   "tagline": "A Nexus for Intelligent Agricultural Decisions",
-  "version": "1.0.0",
-  "checked": "2026-11-30",
+  "version": "1.1.0",
+  "checked": "2026-12-01",
   "description": "Read-only JSON index of open data sources about agriculture. Static files; no key, no rate limit beyond GitHub Pages. It gives no farming advice.",
   "editions": [
     {
       "id": "international",
       "name": "International",
       "count": 225,
+      "checked": "2026-11-30",
       "page": "https://agriculture.nexus/international/",
       "sources": "https://agriculture.nexus/api/international/sources.json",
       "apis": "https://agriculture.nexus/api/international/apis.json",
@@ -102,6 +103,100 @@
           "url": "https://agriculture.nexus/api/international/domains/policy.json"
         }
       ]
+    },
+    {
+      "id": "australia",
+      "name": "Australia",
+      "count": 107,
+      "checked": "2026-12-01",
+      "page": "https://agriculture.nexus/australia/",
+      "sources": "https://agriculture.nexus/api/australia/sources.json",
+      "apis": "https://agriculture.nexus/api/australia/apis.json",
+      "standards": "https://agriculture.nexus/api/australia/standards.json",
+      "groups": [
+        {
+          "id": "cth",
+          "name": "Commonwealth",
+          "url": "https://agriculture.nexus/api/australia/groups/cth.json"
+        },
+        {
+          "id": "nsw",
+          "name": "New South Wales",
+          "url": "https://agriculture.nexus/api/australia/groups/nsw.json"
+        },
+        {
+          "id": "vic",
+          "name": "Victoria",
+          "url": "https://agriculture.nexus/api/australia/groups/vic.json"
+        },
+        {
+          "id": "qld",
+          "name": "Queensland",
+          "url": "https://agriculture.nexus/api/australia/groups/qld.json"
+        },
+        {
+          "id": "wa",
+          "name": "Western Australia",
+          "url": "https://agriculture.nexus/api/australia/groups/wa.json"
+        },
+        {
+          "id": "sa",
+          "name": "South Australia",
+          "url": "https://agriculture.nexus/api/australia/groups/sa.json"
+        },
+        {
+          "id": "tas",
+          "name": "Tasmania",
+          "url": "https://agriculture.nexus/api/australia/groups/tas.json"
+        },
+        {
+          "id": "nt",
+          "name": "Northern Territory",
+          "url": "https://agriculture.nexus/api/australia/groups/nt.json"
+        },
+        {
+          "id": "industry",
+          "name": "Industry bodies",
+          "url": "https://agriculture.nexus/api/australia/groups/industry.json"
+        },
+        {
+          "id": "research",
+          "name": "Research organisations",
+          "url": "https://agriculture.nexus/api/australia/groups/research.json"
+        }
+      ],
+      "domains": [
+        {
+          "id": "production",
+          "name": "Crops, livestock & land use",
+          "url": "https://agriculture.nexus/api/australia/domains/production.json"
+        },
+        {
+          "id": "conditions",
+          "name": "Weather, water & soil",
+          "url": "https://agriculture.nexus/api/australia/domains/conditions.json"
+        },
+        {
+          "id": "markets",
+          "name": "Prices, trade & food security",
+          "url": "https://agriculture.nexus/api/australia/domains/markets.json"
+        },
+        {
+          "id": "inputs",
+          "name": "Seeds, inputs & biosecurity",
+          "url": "https://agriculture.nexus/api/australia/domains/inputs.json"
+        },
+        {
+          "id": "models",
+          "name": "Codes, vocabularies & schemas",
+          "url": "https://agriculture.nexus/api/australia/domains/models.json"
+        },
+        {
+          "id": "policy",
+          "name": "Support, rules & research",
+          "url": "https://agriculture.nexus/api/australia/domains/policy.json"
+        }
+      ]
     }
   ],
   "record_fields": {
@@ -117,7 +212,7 @@
     "key_required": "true if a key, login or registration is needed, false if not, null where the publisher does not say",
     "checked": "ISO date the address was opened, null if it would not open",
     "description": "one or two sentence summary",
-    "group": "intl|eu|europe|uk|us|canada|oceania|asia|latam|africa|cross",
+    "group": "the edition's group id: a group of places in International; the Commonwealth, a state, industry or research in Australia",
     "holds": "kinds of material from a fixed list, e.g. prices, parcels, soil, pesticides",
     "grain": "aggregate|reference|mapped|site|entry|event|farm|catalogue: the unit of a record",
     "updates": "how often the publisher updates it, in words",

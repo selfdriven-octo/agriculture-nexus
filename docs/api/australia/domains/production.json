@@ -1,0 +1,605 @@
+{
+  "name": "agriculture.nexus",
+  "edition": "Australia",
+  "version": "1.0.0",
+  "checked": "2026-12-01",
+  "domain": {
+    "id": "production",
+    "title": "Crops, livestock & land use",
+    "question": "What is grown and raised, and where"
+  },
+  "count": 19,
+  "sources": [
+    {
+      "id": "au-abares-crop-report",
+      "name": "Australian Crop Report",
+      "custodian": "ABARES",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "production",
+      "url": "https://www.agriculture.gov.au/abares/research-topics/agricultural-outlook/australian-crop-report",
+      "access": [
+        "Documents",
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "ABARES forecasts of area, yield and production for winter and summer crops, state by state.",
+      "group": "cth",
+      "holds": [
+        "forecasts",
+        "area",
+        "yield",
+        "production"
+      ],
+      "grain": "aggregate",
+      "updates": "Quarterly, in March, June, September and December",
+      "cadence": "quarterly",
+      "covers": "Winter and summer crops by state",
+      "formats": "Web publication, archive of past editions",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "au-abares-productivity",
+      "name": "Agricultural productivity estimates",
+      "custodian": "ABARES",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "production",
+      "url": "https://www.agriculture.gov.au/abares/research-topics/productivity",
+      "access": [
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Yearly estimates of productivity growth on broadacre farms, drawn from the ABARES farm surveys, with statistics on research investment.",
+      "group": "cth",
+      "holds": [
+        "farm accounts",
+        "research data"
+      ],
+      "grain": "aggregate",
+      "updates": "Annual",
+      "cadence": "annual",
+      "covers": "Australian broadacre farms",
+      "formats": "Reports and tables",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "The page read on the day said little, so part of this description is from general knowledge."
+    },
+    {
+      "id": "au-abs-data-api",
+      "name": "ABS Data API",
+      "custodian": "Australian Bureau of Statistics",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "production",
+      "url": "https://www.abs.gov.au/about/data-services/application-programming-interfaces-apis/data-api-user-guide",
+      "access": [
+        "API"
+      ],
+      "standards": [
+        "SDMX",
+        "REST"
+      ],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Machine access to ABS statistics. No key is needed.",
+      "group": "cth",
+      "holds": [
+        "production",
+        "area",
+        "livestock",
+        "trade"
+      ],
+      "grain": "aggregate",
+      "updates": "With each release",
+      "cadence": "monthly-or-faster",
+      "covers": "ABS statistics, the agricultural releases among them",
+      "formats": "XML, JSON, CSV",
+      "licence": "CC BY 4.0",
+      "terms": "open",
+      "status": null,
+      "note": "Still labelled beta: the ABS says it may change and does not guarantee availability. The address path changed in November 2024. The licence is read from the ABS copyright page."
+    },
+    {
+      "id": "au-abares-farm-data-portal",
+      "name": "ABARES Farm Data Portal",
+      "custodian": "ABARES",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "production",
+      "url": "https://www.agriculture.gov.au/abares/data/farm-data-portal",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Estimates from ABARES farm surveys: income, costs, debt and physical performance.",
+      "group": "cth",
+      "holds": [
+        "farm accounts"
+      ],
+      "grain": "aggregate",
+      "updates": "Annual; 2024-25 was added in June 2026",
+      "cadence": "annual",
+      "covers": "Australian farms, by state, region, size and performance",
+      "formats": "Power BI dashboard, CSV",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "Marked as a public beta."
+    },
+    {
+      "id": "au-abares-land-use",
+      "name": "Land use of Australia",
+      "custodian": "ABARES",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "production",
+      "url": "https://www.agriculture.gov.au/abares/aclump/land-use/data-download",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "National and catchment-scale maps of how land is used, classified to a common Australian scheme.",
+      "group": "cth",
+      "holds": [
+        "land use"
+      ],
+      "grain": "mapped",
+      "updates": "National series 2010-11 to 2020-21; catchment scale updated December 2023",
+      "cadence": "irregular",
+      "covers": "Australia; catchment scale at 50 m",
+      "formats": "Raster, shapefile, geodatabase",
+      "licence": "CC BY 4.0 for the catchment scale update",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "au-abs-agriculture",
+      "name": "ABS agriculture statistics",
+      "custodian": "Australian Bureau of Statistics",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "production",
+      "url": "https://www.abs.gov.au/statistics/industry/agriculture",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [
+        "SDMX"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Official statistics on broadacre crops, horticulture, livestock and livestock products.",
+      "group": "cth",
+      "holds": [
+        "production",
+        "area",
+        "livestock"
+      ],
+      "grain": "aggregate",
+      "updates": "Annual, with quarterly livestock products",
+      "cadence": "annual",
+      "covers": "Australia",
+      "formats": "Releases, Data Explorer",
+      "licence": "CC BY 4.0",
+      "terms": "open",
+      "status": null,
+      "note": "The ABS last collected from farmers in 2022. Its census and surveys gave way to satellite crop mapping, levy payer records and livestock movement data, and its paper of October 2024 lists what is still missing, cotton, sheep and pig numbers and land and water use among them."
+    },
+    {
+      "id": "au-nsw-performance-data-insights",
+      "name": "Performance, Data and Insights",
+      "custodian": "NSW Department of Primary Industries and Regional Development",
+      "jurisdiction": "au-nsw",
+      "located_in": "au",
+      "domain": "production",
+      "url": "https://www.dpi.nsw.gov.au/about-us/publications/pdi",
+      "access": [
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "The yearly account of the economic output of NSW cropping, livestock, horticulture, wine grapes, fisheries and forestry.",
+      "group": "nsw",
+      "holds": [
+        "production",
+        "prices",
+        "trade"
+      ],
+      "grain": "aggregate",
+      "updates": "Annual",
+      "cadence": "annual",
+      "covers": "New South Wales primary industries, by financial year",
+      "formats": "Report",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "au-nsw-farm-budgets",
+      "name": "Farm enterprise budgets",
+      "custodian": "NSW Department of Primary Industries and Regional Development",
+      "jurisdiction": "au-nsw",
+      "located_in": "au",
+      "domain": "production",
+      "url": "https://www.dpi.nsw.gov.au/agriculture/budgets",
+      "access": [
+        "Documents",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Gross margin budgets for farm enterprises, for comparing what to grow or run.",
+      "group": "nsw",
+      "holds": [
+        "farm accounts",
+        "prices"
+      ],
+      "grain": "reference",
+      "updates": "A selected range is updated regularly",
+      "cadence": "irregular",
+      "covers": "Crop and livestock enterprises in New South Wales",
+      "formats": "Budget sheets, archive",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "The department says the budgets project future prices and must be applied with care."
+    },
+    {
+      "id": "au-vic-vluis",
+      "name": "Victorian Land Use Information System",
+      "custodian": "Victorian Department of Energy, Environment and Climate Action",
+      "jurisdiction": "au-vic",
+      "located_in": "au",
+      "domain": "production",
+      "url": "https://discover.data.vic.gov.au/dataset/victorian-land-use-information-system-vluis-2023-24-release-2",
+      "access": [
+        "Download",
+        "API"
+      ],
+      "standards": [
+        "WMS",
+        "WFS"
+      ],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Land tenure, land use and land cover for each parcel in Victoria.",
+      "group": "vic",
+      "holds": [
+        "land use",
+        "land cover",
+        "parcels"
+      ],
+      "grain": "mapped",
+      "updates": "Editions from 2006-07 to 2023-24",
+      "cadence": "irregular",
+      "covers": "Every land parcel in Victoria",
+      "formats": "Shapefile, geodatabase, TAB, DXF",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "au-vic-livestock-farm-monitor",
+      "name": "Livestock Farm Monitor Project",
+      "custodian": "Agriculture Victoria",
+      "jurisdiction": "au-vic",
+      "located_in": "au",
+      "domain": "production",
+      "url": "https://agriculture.vic.gov.au/about/agriculture-in-victoria/livestock-farm-monitor-project",
+      "access": [
+        "Documents",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Physical and financial results from a yearly survey of Victorian sheep and beef farms.",
+      "group": "vic",
+      "holds": [
+        "farm accounts",
+        "livestock"
+      ],
+      "grain": "aggregate",
+      "updates": "Annual; the latest year is 2024-25",
+      "cadence": "annual",
+      "covers": "Surveyed sheep and cattle farms in Victoria",
+      "formats": "PDF and Word reports, Excel appendices",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "Each farm's own report stays confidential."
+    },
+    {
+      "id": "au-qld-qlump",
+      "name": "Queensland Land Use Mapping Program",
+      "custodian": "Queensland Government",
+      "jurisdiction": "au-qld",
+      "located_in": "au",
+      "domain": "production",
+      "url": "https://www.qld.gov.au/environment/land/management/mapping/statewide-monitoring/qlump",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Land use mapped to the national classification, for every catchment from 1999.",
+      "group": "qld",
+      "holds": [
+        "land use"
+      ],
+      "grain": "mapped",
+      "updates": "By catchment",
+      "cadence": "irregular",
+      "covers": "Queensland",
+      "formats": "Spatial datasets",
+      "licence": "CC BY 4.0",
+      "terms": "open",
+      "status": null,
+      "note": "The page read listed mapping years to 2009 only."
+    },
+    {
+      "id": "au-qld-crop-maps",
+      "name": "Queensland crop mapping",
+      "custodian": "Queensland Government",
+      "jurisdiction": "au-qld",
+      "located_in": "au",
+      "domain": "production",
+      "url": "https://www.qld.gov.au/environment/land/management/mapping/statewide-monitoring/crops",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "A map of where summer and winter crops were grown in each year, classified from Landsat, Sentinel-2 and MODIS.",
+      "group": "qld",
+      "holds": [
+        "crop maps"
+      ],
+      "grain": "mapped",
+      "updates": "Each summer and winter season, from 1988",
+      "cadence": "twice-yearly",
+      "covers": "Queensland cropping areas",
+      "formats": "Spatial datasets through QSpatial, TERN and FORAGE",
+      "licence": "CC BY 4.0",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "au-sa-crop-pasture-report",
+      "name": "Crop and Pasture Report South Australia",
+      "custodian": "PIRSA",
+      "jurisdiction": "au-sa",
+      "located_in": "au",
+      "domain": "production",
+      "url": "https://pir.sa.gov.au/primary_industry/crops_and_pastures/crop_and_pasture_reports",
+      "access": [
+        "Documents",
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Crop and pasture conditions with estimates of area and production for each district.",
+      "group": "sa",
+      "holds": [
+        "production",
+        "area",
+        "forecasts"
+      ],
+      "grain": "aggregate",
+      "updates": "Through each season",
+      "cadence": "quarterly",
+      "covers": "South Australia, by district",
+      "formats": "PDF reports, dashboard",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "The latest report named on the page read was the 2023-24 summary."
+    },
+    {
+      "id": "au-hort-statistics-handbook",
+      "name": "Australian Horticulture Statistics Handbook",
+      "custodian": "Hort Innovation",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "production",
+      "url": "https://www.horticulture.com.au/growers/help-your-business-grow/research-reports-publications-fact-sheets-and-more/australian-horticulture-statistics-handbook/",
+      "access": [
+        "Search",
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Production, value, trade and consumption for fruit, nuts, vegetables, nursery, turf and cut flowers.",
+      "group": "industry",
+      "holds": [
+        "production",
+        "trade",
+        "prices"
+      ],
+      "grain": "aggregate",
+      "updates": "Annual; the edition on the page read covers the year to 30 June 2023",
+      "cadence": "annual",
+      "covers": "More than 75 horticultural products",
+      "formats": "Online dashboard, PDF",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "au-giwa-crop-report",
+      "name": "GIWA crop reports",
+      "custodian": "Grain Industry Association of Western Australia",
+      "jurisdiction": "au-wa",
+      "located_in": "au",
+      "domain": "production",
+      "url": "https://www.giwa.org.au/wa-crop-reports",
+      "access": [
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Estimates of grain area and production for the coming Western Australian harvest.",
+      "group": "industry",
+      "holds": [
+        "forecasts",
+        "area",
+        "production"
+      ],
+      "grain": "aggregate",
+      "updates": "Monthly, except January and March",
+      "cadence": "monthly-or-faster",
+      "covers": "Western Australian grain",
+      "formats": "Reports",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "Compiled with DPIRD, CBH Group and consultants. The latest report listed on the page read was February 2025."
+    },
+    {
+      "id": "au-cotton-statistics",
+      "name": "Cotton Australia statistics",
+      "custodian": "Cotton Australia",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "production",
+      "url": "https://cottonaustralia.com.au/statistics",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Bales produced and hectares planted by season, with yield, quality and sustainability measures.",
+      "group": "industry",
+      "holds": [
+        "production",
+        "area",
+        "yield"
+      ],
+      "grain": "aggregate",
+      "updates": "By season",
+      "cadence": "annual",
+      "covers": "Australian cotton",
+      "formats": "Interactive dashboard",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "au-nlis",
+      "name": "National Livestock Identification System database",
+      "custodian": "Integrity Systems Company",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "production",
+      "url": "https://www.integritysystems.com.au/identification--traceability/national-livestock-identification-system/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": true,
+      "checked": "2026-11-30",
+      "description": "The record of where cattle, sheep and goats are kept and of each movement between properties.",
+      "group": "industry",
+      "holds": [
+        "livestock"
+      ],
+      "grain": "farm",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Cattle, sheep and goats in Australia",
+      "formats": "A database for account holders",
+      "licence": "Approved NLIS account",
+      "terms": "restricted",
+      "status": "not-open",
+      "note": "No public data or API is mentioned. The ABS now draws on these movement records for its livestock statistics."
+    },
+    {
+      "id": "au-epaddocks",
+      "name": "ePaddocks",
+      "custodian": "CSIRO",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "production",
+      "url": "https://agdatashop.csiro.au/epaddocks-v2",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": true,
+      "checked": "2026-12-01",
+      "description": "Paddock boundaries found by machine learning in satellite images.",
+      "group": "research",
+      "holds": [
+        "parcels"
+      ],
+      "grain": "site",
+      "updates": "Occasional updates",
+      "cadence": "irregular",
+      "covers": "Farming areas of mainland Australia, except the Northern Territory",
+      "formats": "Shapefile",
+      "licence": "Sold; terms not stated on the page",
+      "terms": "restricted",
+      "status": "not-open",
+      "note": "A state costs $1,500 and the national set $4,500 before tax. A purchase gives twelve months of downloads."
+    },
+    {
+      "id": "au-yield-gap-australia",
+      "name": "Yield Gap Australia",
+      "custodian": "CSIRO",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "production",
+      "url": "https://yieldgapaustralia.com.au/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "Maps of the gap between the yields farms achieve and what water allows, for the main grain crops.",
+      "group": "research",
+      "holds": [
+        "yield",
+        "production"
+      ],
+      "grain": "aggregate",
+      "updates": "Not stated",
+      "cadence": "irregular",
+      "covers": "Australian grain regions",
+      "formats": "Map application",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "The page is a script-only application, so this description draws on general knowledge."
+    }
+  ]
+}

@@ -1,0 +1,140 @@
+{
+  "name": "agriculture.nexus",
+  "edition": "Australia",
+  "version": "1.0.0",
+  "checked": "2026-12-01",
+  "group": {
+    "id": "tas",
+    "name": "Tasmania",
+    "includes": "The Department of Natural Resources and Environment Tasmania and the LIST."
+  },
+  "count": 4,
+  "sources": [
+    {
+      "id": "au-tas-enterprise-suitability",
+      "name": "Enterprise Suitability Toolkit",
+      "custodian": "Tasmanian Department of Natural Resources and Environment",
+      "jurisdiction": "au-tas",
+      "located_in": "au",
+      "domain": "conditions",
+      "url": "https://nre.tas.gov.au/agriculture/investing-in-irrigation/enterprise-suitability-toolkit",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Maps of where vegetables, cereals, perennial horticulture, pastures and other enterprises suit the soil and climate, with the data behind them.",
+      "group": "tas",
+      "holds": [
+        "soil",
+        "climate",
+        "land use"
+      ],
+      "grain": "mapped",
+      "updates": "Not stated",
+      "cadence": "irregular",
+      "covers": "Tasmania",
+      "formats": "Maps through LISTmap",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "The mapping assumes irrigation water is available."
+    },
+    {
+      "id": "au-tas-list-data",
+      "name": "LIST data",
+      "custodian": "Tasmanian Government",
+      "jurisdiction": "au-tas",
+      "located_in": "au",
+      "domain": "conditions",
+      "url": "https://www.thelist.tas.gov.au/app/content/data",
+      "access": [
+        "Search",
+        "Download",
+        "API"
+      ],
+      "standards": [
+        "WMS"
+      ],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Tasmania's land information system, with geology and soils and land parcel layers.",
+      "group": "tas",
+      "holds": [
+        "soil",
+        "parcels",
+        "land use"
+      ],
+      "grain": "catalogue",
+      "updates": "By dataset",
+      "cadence": "irregular",
+      "covers": "Tasmania",
+      "formats": "LISTmap, open data, web services",
+      "licence": "Tasmanian Government copyright notice",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "au-tas-water-information",
+      "name": "Water Information Tasmania",
+      "custodian": "Tasmanian Department of Natural Resources and Environment",
+      "jurisdiction": "au-tas",
+      "located_in": "au",
+      "domain": "conditions",
+      "url": "https://portal.wrt.tas.gov.au/",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Monitoring data from the department, Hydro Tasmania and Tasmanian Irrigation.",
+      "group": "tas",
+      "holds": [
+        "water"
+      ],
+      "grain": "site",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Surface water and groundwater sites in Tasmania",
+      "formats": "Web portal",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "No sign-in is needed. Real-time readings are unchecked."
+    },
+    {
+      "id": "au-tas-plant-biosecurity-manual",
+      "name": "Plant Biosecurity Manual Tasmania",
+      "custodian": "Biosecurity Tasmania",
+      "jurisdiction": "au-tas",
+      "located_in": "au",
+      "domain": "inputs",
+      "url": "https://nre.tas.gov.au/biosecurity-tasmania/plant-biosecurity/plant-biosecurity-manual",
+      "access": [
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "The conditions for bringing plants and plant products into Tasmania, with a host list and a summary table.",
+      "group": "tas",
+      "holds": [
+        "import conditions",
+        "pests"
+      ],
+      "grain": "reference",
+      "updates": "Annual; the 2026 edition on the day",
+      "cadence": "annual",
+      "covers": "Plants and plant products brought into Tasmania",
+      "formats": "PDF",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": null
+    }
+  ]
+}

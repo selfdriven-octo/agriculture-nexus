@@ -1,0 +1,68 @@
+{
+  "name": "agriculture.nexus",
+  "edition": "Australia",
+  "version": "1.0.0",
+  "checked": "2026-12-01",
+  "description": "Interface and data standards named in the standards field of one or more sources, with the ids of those sources.",
+  "count": 8,
+  "standards": [
+    {
+      "standard": "CKAN",
+      "sources": [
+        "au-wa-data-catalogue",
+        "au-data-gov-au"
+      ]
+    },
+    {
+      "standard": "MCPD",
+      "sources": [
+        "au-grains-genebank",
+        "au-pastures-genebank"
+      ]
+    },
+    {
+      "standard": "REST",
+      "sources": [
+        "au-abs-data-api",
+        "au-silo",
+        "au-wa-dpird-apis"
+      ]
+    },
+    {
+      "standard": "SDMX",
+      "sources": [
+        "au-abs-data-api",
+        "au-abs-agriculture"
+      ]
+    },
+    {
+      "standard": "STAC",
+      "sources": [
+        "au-digital-earth-australia"
+      ]
+    },
+    {
+      "standard": "WCS",
+      "sources": [
+        "au-slga"
+      ]
+    },
+    {
+      "standard": "WFS",
+      "sources": [
+        "au-vic-vluis"
+      ]
+    },
+    {
+      "standard": "WMS",
+      "sources": [
+        "au-vic-vluis",
+        "au-dea-land-cover",
+        "au-digital-earth-australia",
+        "au-wa-data-catalogue",
+        "au-tas-list-data",
+        "au-slga"
+      ]
+    }
+  ]
+}

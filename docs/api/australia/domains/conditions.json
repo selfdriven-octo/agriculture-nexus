@@ -1,0 +1,1116 @@
+{
+  "name": "agriculture.nexus",
+  "edition": "Australia",
+  "version": "1.0.0",
+  "checked": "2026-12-01",
+  "domain": {
+    "id": "conditions",
+    "title": "Weather, water & soil",
+    "question": "What the season and the ground are doing"
+  },
+  "count": 35,
+  "sources": [
+    {
+      "id": "au-bom-water-data-online",
+      "name": "Water Data Online",
+      "custodian": "Bureau of Meteorology",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "conditions",
+      "url": "http://www.bom.gov.au/waterdata/",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Water levels, flows and storages gathered from the agencies that measure them.",
+      "group": "cth",
+      "holds": [
+        "water"
+      ],
+      "grain": "site",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "River, storage and groundwater stations across Australia",
+      "formats": "Web viewer, downloads",
+      "licence": "Creative Commons Attribution, unless otherwise noted",
+      "terms": "open",
+      "status": null,
+      "note": "The page read on the day said little, so part of this description is from general knowledge."
+    },
+    {
+      "id": "au-bom-drought",
+      "name": "Drought and rainfall deficiencies",
+      "custodian": "Bureau of Meteorology",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "conditions",
+      "url": "http://www.bom.gov.au/climate/drought/",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Maps and reports on rainfall deficiencies, with soil moisture, streamflow, water storages and groundwater.",
+      "group": "cth",
+      "holds": [
+        "drought",
+        "weather",
+        "water"
+      ],
+      "grain": "mapped",
+      "updates": "Monthly; the maps covered October 2026 on the day",
+      "cadence": "monthly-or-faster",
+      "covers": "Australia",
+      "formats": "Map viewer, tables, archive maps",
+      "licence": "CC BY 4.0",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "au-bom-data-feeds",
+      "name": "Weather data services",
+      "custodian": "Bureau of Meteorology",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "conditions",
+      "url": "http://www.bom.gov.au/catalogue/data-feeds.shtml",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Forecasts, warnings, observations, radar and satellite products as files, free and without registration.",
+      "group": "cth",
+      "holds": [
+        "weather",
+        "forecasts",
+        "alerts"
+      ],
+      "grain": "site",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Australia",
+      "formats": "XML, AXF, JSON and other files over FTP and the web",
+      "licence": "Not for commercial use; Bureau copyright notice",
+      "terms": "free",
+      "status": null,
+      "note": "The Bureau does not guarantee the free service. Registered user services add support, continuity and secure transfer."
+    },
+    {
+      "id": "au-bom-awo",
+      "name": "Australian Water Outlook",
+      "custodian": "Bureau of Meteorology",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "conditions",
+      "url": "https://awo.bom.gov.au/",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "Modelled soil moisture, runoff, evapotranspiration and deep drainage across Australia: history, forecasts and projections.",
+      "group": "cth",
+      "holds": [
+        "water",
+        "evapotranspiration",
+        "forecasts"
+      ],
+      "grain": "mapped",
+      "updates": "Daily",
+      "cadence": "monthly-or-faster",
+      "covers": "Australia",
+      "formats": "Map application",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "The page is a script-only application, so this description draws on general knowledge."
+    },
+    {
+      "id": "au-my-climate-view",
+      "name": "My Climate View",
+      "custodian": "CSIRO and the Bureau of Meteorology",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "conditions",
+      "url": "https://myclimateview.com.au/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "A tool that shows farmers how the climate at their location has changed and is projected to change, commodity by commodity.",
+      "group": "cth",
+      "holds": [
+        "climate",
+        "forecasts"
+      ],
+      "grain": "mapped",
+      "updates": "Not stated",
+      "cadence": "irregular",
+      "covers": "Australia, by location and commodity",
+      "formats": "Web tool",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "Built under the Climate Services for Agriculture programme. The page read on the day said little, so part of this description is from general knowledge."
+    },
+    {
+      "id": "au-dea-land-cover",
+      "name": "DEA Land Cover",
+      "custodian": "Geoscience Australia",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "conditions",
+      "url": "https://knowledge.dea.ga.gov.au/data/product/dea-land-cover-landsat/",
+      "access": [
+        "API",
+        "Download"
+      ],
+      "standards": [
+        "WMS"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "A land cover class for every 30 m of Australia in every year since 1988, from Landsat.",
+      "group": "cth",
+      "holds": [
+        "land cover",
+        "satellite imagery"
+      ],
+      "grain": "mapped",
+      "updates": "Annual",
+      "cadence": "annual",
+      "covers": "Australia at 30 m, 1988 to 2025",
+      "formats": "Files on AWS and NCI, web services",
+      "licence": "CC BY 4.0",
+      "terms": "open",
+      "status": null,
+      "note": "Version 2.0.0 changed the tile grid references."
+    },
+    {
+      "id": "au-bom-climate-data",
+      "name": "Climate Data Online",
+      "custodian": "Bureau of Meteorology",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "conditions",
+      "url": "http://www.bom.gov.au/climate/data/",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Historical rainfall, temperature and solar records by station, found by name or on a map.",
+      "group": "cth",
+      "holds": [
+        "weather",
+        "climate"
+      ],
+      "grain": "site",
+      "updates": "Daily",
+      "cadence": "monthly-or-faster",
+      "covers": "Weather stations across Australia",
+      "formats": "Tables, files",
+      "licence": "CC BY 4.0 unless otherwise noted",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "au-digital-earth-australia",
+      "name": "Digital Earth Australia",
+      "custodian": "Geoscience Australia",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "conditions",
+      "url": "https://www.ga.gov.au/scientific-topics/dea",
+      "access": [
+        "API",
+        "Download",
+        "Search"
+      ],
+      "standards": [
+        "WMS",
+        "STAC"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Analysis-ready satellite imagery of Australia and the products built on it.",
+      "group": "cth",
+      "holds": [
+        "satellite imagery",
+        "land cover",
+        "water"
+      ],
+      "grain": "mapped",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Australia, over more than 30 years",
+      "formats": "Maps, web services, downloads",
+      "licence": "CC BY 4.0",
+      "terms": "open",
+      "status": null,
+      "note": "The former dea.ga.gov.au address redirects to this page. Its land cover product gives a class for every 30 m of Australia in each year from 1988 to 2025."
+    },
+    {
+      "id": "au-nsw-espade",
+      "name": "eSPADE",
+      "custodian": "NSW Department of Climate Change, Energy, the Environment and Water",
+      "jurisdiction": "au-nsw",
+      "located_in": "au",
+      "domain": "conditions",
+      "url": "https://espade.environment.nsw.gov.au/",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Soil profiles, reports and soil maps from the state's soil and land information system.",
+      "group": "nsw",
+      "holds": [
+        "soil"
+      ],
+      "grain": "site",
+      "updates": "Not stated",
+      "cadence": "irregular",
+      "covers": "New South Wales",
+      "formats": "Map viewer, PDF reports, KML, dataset downloads",
+      "licence": "CC BY 4.0",
+      "terms": "open",
+      "status": null,
+      "note": "The former environment.nsw.gov.au address redirects here."
+    },
+    {
+      "id": "au-nsw-waterinsights",
+      "name": "WaterInsights",
+      "custodian": "WaterNSW",
+      "jurisdiction": "au-nsw",
+      "located_in": "au",
+      "domain": "conditions",
+      "url": "https://waterinsights.waternsw.com.au/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "How water is stored, shared, used and traded in New South Wales, valley by valley.",
+      "group": "nsw",
+      "holds": [
+        "water",
+        "water markets"
+      ],
+      "grain": "site",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "New South Wales",
+      "formats": "Web application",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "The page is a script-only application, so this description draws on general knowledge."
+    },
+    {
+      "id": "au-nsw-seed",
+      "name": "SEED",
+      "custodian": "NSW Government",
+      "jurisdiction": "au-nsw",
+      "located_in": "au",
+      "domain": "conditions",
+      "url": "https://www.seed.nsw.gov.au/",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "The NSW environmental data portal, which carries the state's soil and land mapping.",
+      "group": "nsw",
+      "holds": [
+        "soil",
+        "land use"
+      ],
+      "grain": "catalogue",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "New South Wales",
+      "formats": "Catalogue, map viewer, downloads",
+      "licence": "Set per dataset",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "au-vic-resources-online",
+      "name": "Victorian Resources Online",
+      "custodian": "Agriculture Victoria",
+      "jurisdiction": "au-vic",
+      "located_in": "au",
+      "domain": "conditions",
+      "url": "https://vro.agriculture.vic.gov.au/",
+      "access": [
+        "Search",
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Information and maps on Victoria's soils, landforms and land and water management, with views for dairy, horticulture and grains.",
+      "group": "vic",
+      "holds": [
+        "soil",
+        "land use",
+        "water"
+      ],
+      "grain": "reference",
+      "updates": "Not stated",
+      "cadence": "irregular",
+      "covers": "Victoria, statewide and by catchment region",
+      "formats": "Web pages and maps",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "au-vic-soil-moisture",
+      "name": "Soil moisture monitoring",
+      "custodian": "Agriculture Victoria, on extensionAUS",
+      "jurisdiction": "au-vic",
+      "located_in": "au",
+      "domain": "conditions",
+      "url": "https://extensionaus.com.au/soilmoisturemonitoring/",
+      "access": [
+        "Search",
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Readings and commentary from soil moisture probes, with a seasonal outlook and yield guides.",
+      "group": "vic",
+      "holds": [
+        "water",
+        "soil",
+        "forecasts"
+      ],
+      "grain": "site",
+      "updates": "Not stated",
+      "cadence": "monthly-or-faster",
+      "covers": "Dryland cropping and pasture sites in Victoria",
+      "formats": "Web pages, newsletter, archive data",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "The page read on the day said little, so part of this description is from general knowledge."
+    },
+    {
+      "id": "au-qld-aussiegrass",
+      "name": "AussieGRASS",
+      "custodian": "Queensland Government",
+      "jurisdiction": "au-qld",
+      "located_in": "au",
+      "domain": "conditions",
+      "url": "https://www.longpaddock.qld.gov.au/aussiegrass/",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Modelled pasture growth, pasture biomass and rainfall for the whole of Australia.",
+      "group": "qld",
+      "holds": [
+        "weather",
+        "drought",
+        "land cover"
+      ],
+      "grain": "mapped",
+      "updates": "Not stated",
+      "cadence": "monthly-or-faster",
+      "covers": "Australia and each state",
+      "formats": "Maps as PNG, PDF and GeoTIFF, time series graphs",
+      "licence": "CC BY 4.0",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "au-qld-drought-declarations",
+      "name": "Queensland drought declarations",
+      "custodian": "Queensland Government",
+      "jurisdiction": "au-qld",
+      "located_in": "au",
+      "domain": "conditions",
+      "url": "https://www.longpaddock.qld.gov.au/drought/drought-declarations/",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Which parts of Queensland are drought declared, with a map of how long each has been so.",
+      "group": "qld",
+      "holds": [
+        "drought"
+      ],
+      "grain": "mapped",
+      "updates": "As declarations change",
+      "cadence": "monthly-or-faster",
+      "covers": "Queensland, by shire",
+      "formats": "Maps, shire lists, archive",
+      "licence": "CC BY 4.0",
+      "terms": "open",
+      "status": null,
+      "note": "The page says the former drought relief scheme has ceased and been replaced by the Queensland Drought Assistance Program."
+    },
+    {
+      "id": "au-qld-slats",
+      "name": "Statewide Landcover and Trees Study",
+      "custodian": "Queensland Government",
+      "jurisdiction": "au-qld",
+      "located_in": "au",
+      "domain": "conditions",
+      "url": "https://www.qld.gov.au/environment/land/management/mapping/statewide-monitoring/slats",
+      "access": [
+        "Download",
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Woody vegetation extent in Queensland and how it changes through clearing and regrowth.",
+      "group": "qld",
+      "holds": [
+        "land cover",
+        "deforestation"
+      ],
+      "grain": "mapped",
+      "updates": "Annual; the latest report covers 2023-24",
+      "cadence": "annual",
+      "covers": "Queensland",
+      "formats": "Reports, spatial data, summaries",
+      "licence": "CC BY 4.0",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "au-qld-soil-data",
+      "name": "Queensland soil data",
+      "custodian": "Queensland Government",
+      "jurisdiction": "au-qld",
+      "located_in": "au",
+      "domain": "conditions",
+      "url": "https://www.qld.gov.au/environment/land/management/soil/soil-data",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Soil and land resource mapping from surveys across Queensland, with guidance on reading it.",
+      "group": "qld",
+      "holds": [
+        "soil"
+      ],
+      "grain": "mapped",
+      "updates": "Not stated",
+      "cadence": "irregular",
+      "covers": "More than 150 survey projects since the mid-1950s",
+      "formats": "Maps and reports",
+      "licence": "CC BY 4.0",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "au-qld-water-monitoring",
+      "name": "Water Monitoring Information Portal",
+      "custodian": "Queensland Government",
+      "jurisdiction": "au-qld",
+      "located_in": "au",
+      "domain": "conditions",
+      "url": "https://water-monitoring.information.qld.gov.au/",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Current and past readings from Queensland's stream gauges, monitored bores and rain gauges.",
+      "group": "qld",
+      "holds": [
+        "water",
+        "weather"
+      ],
+      "grain": "site",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Stream, groundwater and rainfall stations in Queensland",
+      "formats": "Web portal",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "au-silo",
+      "name": "SILO",
+      "custodian": "Queensland Government",
+      "jurisdiction": "au-qld",
+      "located_in": "au",
+      "domain": "conditions",
+      "url": "https://www.longpaddock.qld.gov.au/silo/",
+      "access": [
+        "API",
+        "Download"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "Daily climate data for any point in Australia, with gaps filled by interpolation, in formats that crop models read.",
+      "group": "qld",
+      "holds": [
+        "weather",
+        "climate"
+      ],
+      "grain": "mapped",
+      "updates": "Daily",
+      "cadence": "monthly-or-faster",
+      "covers": "Australia, 1889 to yesterday; more than 18,700 stations and gridded surfaces",
+      "formats": "Point files, gridded surfaces, API",
+      "licence": "CC BY 4.0",
+      "terms": "open",
+      "status": null,
+      "note": "Run by Queensland Treasury's climate services team. Not meant for detecting climate change."
+    },
+    {
+      "id": "au-forage",
+      "name": "FORAGE",
+      "custodian": "Queensland Government",
+      "jurisdiction": "au-qld",
+      "located_in": "au",
+      "domain": "conditions",
+      "url": "https://www.longpaddock.qld.gov.au/forage/",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "Reports for any Queensland property on rainfall, pasture growth, ground cover and drought, drawn from climate and satellite data.",
+      "group": "qld",
+      "holds": [
+        "weather",
+        "drought",
+        "land cover"
+      ],
+      "grain": "site",
+      "updates": "The page was updated on 10 July 2026",
+      "cadence": "monthly-or-faster",
+      "covers": "Queensland, by lot and plan",
+      "formats": "Reports, map",
+      "licence": "CC BY 4.0",
+      "terms": "open",
+      "status": null,
+      "note": "The page read on the day said little, so part of this description is from general knowledge."
+    },
+    {
+      "id": "au-wa-dpird-online-tools",
+      "name": "DPIRD online tools",
+      "custodian": "Western Australia DPIRD",
+      "jurisdiction": "au-wa",
+      "located_in": "au",
+      "domain": "conditions",
+      "url": "https://www.dpird.wa.gov.au/online-tools/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Farm decision tools built on the state's weather stations: rainfall to date, soil water, potential yield and extreme weather, with the crop sowing guide and pest reporting.",
+      "group": "wa",
+      "holds": [
+        "weather",
+        "water",
+        "yield",
+        "varieties",
+        "pests"
+      ],
+      "grain": "site",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Western Australia",
+      "formats": "Web tools",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "au-wa-data-catalogue",
+      "name": "DPIRD on data.wa.gov.au",
+      "custodian": "Western Australia DPIRD",
+      "jurisdiction": "au-wa",
+      "located_in": "au",
+      "domain": "conditions",
+      "url": "https://catalogue.data.wa.gov.au/org/department-of-primary-industries-and-regional-development",
+      "access": [
+        "Download",
+        "API"
+      ],
+      "standards": [
+        "WMS",
+        "CKAN"
+      ],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "The department's spatial datasets, among them soil landscape mapping, land capability and vegetation.",
+      "group": "wa",
+      "holds": [
+        "soil",
+        "land use",
+        "land cover"
+      ],
+      "grain": "catalogue",
+      "updates": "By dataset",
+      "cadence": "irregular",
+      "covers": "120 datasets about Western Australia",
+      "formats": "GeoJSON, shapefile, geodatabase, WMS, CSV",
+      "licence": "CC BY 4.0 for most",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "au-wa-dpird-apis",
+      "name": "DPIRD Weather, Radar and Science APIs",
+      "custodian": "Western Australia DPIRD",
+      "jurisdiction": "au-wa",
+      "located_in": "au",
+      "domain": "conditions",
+      "url": "https://www.dpird.wa.gov.au/online-tools/apis/",
+      "access": [
+        "API"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": true,
+      "checked": "2026-11-30",
+      "description": "Readings from Western Australia's network of farm weather stations, with radar and derived science measures.",
+      "group": "wa",
+      "holds": [
+        "weather"
+      ],
+      "grain": "site",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Western Australia",
+      "formats": "API",
+      "licence": "Free under the department's terms",
+      "terms": "free",
+      "status": null,
+      "note": "A key is issued after registration and approval."
+    },
+    {
+      "id": "au-sa-soils",
+      "name": "Soils of South Australia",
+      "custodian": "South Australian Department for Environment and Water",
+      "jurisdiction": "au-sa",
+      "located_in": "au",
+      "domain": "conditions",
+      "url": "https://www.environment.sa.gov.au/topics/soil-and-land-management/soils-of-sa",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Soil and landscape mapping for South Australia, with a database of key soil attributes and a physical soil archive.",
+      "group": "sa",
+      "holds": [
+        "soil"
+      ],
+      "grain": "mapped",
+      "updates": "Not stated",
+      "cadence": "irregular",
+      "covers": "South Australia",
+      "formats": "Mapping products, attribute database",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "au-sa-water-data",
+      "name": "Water Data SA",
+      "custodian": "South Australian Department for Environment and Water",
+      "jurisdiction": "au-sa",
+      "located_in": "au",
+      "domain": "conditions",
+      "url": "https://water.data.sa.gov.au/",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Levels, flows and rainfall from South Australia's monitoring network, to view, chart and export.",
+      "group": "sa",
+      "holds": [
+        "water",
+        "weather"
+      ],
+      "grain": "site",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Groundwater, surface water and weather stations in South Australia",
+      "formats": "CSV, Excel, charts",
+      "licence": "CC BY 4.0",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "au-tas-enterprise-suitability",
+      "name": "Enterprise Suitability Toolkit",
+      "custodian": "Tasmanian Department of Natural Resources and Environment",
+      "jurisdiction": "au-tas",
+      "located_in": "au",
+      "domain": "conditions",
+      "url": "https://nre.tas.gov.au/agriculture/investing-in-irrigation/enterprise-suitability-toolkit",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Maps of where vegetables, cereals, perennial horticulture, pastures and other enterprises suit the soil and climate, with the data behind them.",
+      "group": "tas",
+      "holds": [
+        "soil",
+        "climate",
+        "land use"
+      ],
+      "grain": "mapped",
+      "updates": "Not stated",
+      "cadence": "irregular",
+      "covers": "Tasmania",
+      "formats": "Maps through LISTmap",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "The mapping assumes irrigation water is available."
+    },
+    {
+      "id": "au-tas-list-data",
+      "name": "LIST data",
+      "custodian": "Tasmanian Government",
+      "jurisdiction": "au-tas",
+      "located_in": "au",
+      "domain": "conditions",
+      "url": "https://www.thelist.tas.gov.au/app/content/data",
+      "access": [
+        "Search",
+        "Download",
+        "API"
+      ],
+      "standards": [
+        "WMS"
+      ],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Tasmania's land information system, with geology and soils and land parcel layers.",
+      "group": "tas",
+      "holds": [
+        "soil",
+        "parcels",
+        "land use"
+      ],
+      "grain": "catalogue",
+      "updates": "By dataset",
+      "cadence": "irregular",
+      "covers": "Tasmania",
+      "formats": "LISTmap, open data, web services",
+      "licence": "Tasmanian Government copyright notice",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "au-tas-water-information",
+      "name": "Water Information Tasmania",
+      "custodian": "Tasmanian Department of Natural Resources and Environment",
+      "jurisdiction": "au-tas",
+      "located_in": "au",
+      "domain": "conditions",
+      "url": "https://portal.wrt.tas.gov.au/",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Monitoring data from the department, Hydro Tasmania and Tasmanian Irrigation.",
+      "group": "tas",
+      "holds": [
+        "water"
+      ],
+      "grain": "site",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Surface water and groundwater sites in Tasmania",
+      "formats": "Web portal",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "No sign-in is needed. Real-time readings are unchecked."
+    },
+    {
+      "id": "au-nt-nr-maps",
+      "name": "NR Maps",
+      "custodian": "Northern Territory Government",
+      "jurisdiction": "au-nt",
+      "located_in": "au",
+      "domain": "conditions",
+      "url": "https://nrmaps.nt.gov.au/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "The Territory's natural resource map viewer, with land, soil, water and vegetation layers.",
+      "group": "nt",
+      "holds": [
+        "soil",
+        "water",
+        "land use",
+        "land cover"
+      ],
+      "grain": "mapped",
+      "updates": "Not stated",
+      "cadence": "irregular",
+      "covers": "Northern Territory",
+      "formats": "Map viewer",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "The mapping tools work on a desktop only. The page read on the day said little, so part of this description is from general knowledge."
+    },
+    {
+      "id": "au-climate-change-in-australia",
+      "name": "Climate Change in Australia",
+      "custodian": "CSIRO",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "conditions",
+      "url": "https://www.climatechangeinaustralia.gov.au/",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "Climate projections for Australia with tools and downloadable datasets.",
+      "group": "research",
+      "holds": [
+        "climate"
+      ],
+      "grain": "mapped",
+      "updates": "By projection set",
+      "cadence": "irregular",
+      "covers": "Australia",
+      "formats": "Projection tools, datasets",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "New regional simulations were added in May 2025."
+    },
+    {
+      "id": "au-tern",
+      "name": "TERN",
+      "custodian": "Terrestrial Ecosystem Research Network",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "conditions",
+      "url": "https://www.tern.org.au/",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "National research infrastructure for ecosystem, soil and remote sensing data, funded through NCRIS.",
+      "group": "research",
+      "holds": [
+        "soil",
+        "satellite imagery",
+        "land cover"
+      ],
+      "grain": "catalogue",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Australian ecosystems",
+      "formats": "Data Discovery Portal",
+      "licence": "Terms of use on the site",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "au-asris",
+      "name": "ASRIS",
+      "custodian": "CSIRO",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "conditions",
+      "url": "https://www.asris.csiro.au/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "The former national soil information system, with soil and land data and a soil profile database.",
+      "group": "research",
+      "holds": [
+        "soil"
+      ],
+      "grain": "mapped",
+      "updates": "Ended",
+      "cadence": "irregular",
+      "covers": "Australia, at seven scales",
+      "formats": "Web services",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": "ended",
+      "note": "The full site was decommissioned in May 2024. The data is reached through web services and ANSIS."
+    },
+    {
+      "id": "au-climate-app",
+      "name": "Australian CliMate",
+      "custodian": "Australian CliMate",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "conditions",
+      "url": "https://climateapp.net.au/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": true,
+      "checked": "2026-12-01",
+      "description": "Analyses of seasons for a location: rainfall and heat probabilities, soil water and nitrate, yield potential, drought and trends.",
+      "group": "research",
+      "holds": [
+        "weather",
+        "climate",
+        "drought",
+        "yield"
+      ],
+      "grain": "site",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Australia, by location",
+      "formats": "Web application",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "Web only. The site says no new iOS users are accepted from January 2026."
+    },
+    {
+      "id": "au-slga",
+      "name": "Soil and Landscape Grid of Australia",
+      "custodian": "TERN and CSIRO",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "conditions",
+      "url": "https://esoil.io/TERNLandscapes/Public/Pages/SLGA/index.html",
+      "access": [
+        "API",
+        "Download"
+      ],
+      "standards": [
+        "WMS",
+        "WCS"
+      ],
+      "key_required": true,
+      "checked": "2026-11-30",
+      "description": "National maps of soil and landscape attributes by depth.",
+      "group": "research",
+      "holds": [
+        "soil"
+      ],
+      "grain": "mapped",
+      "updates": "By version",
+      "cadence": "irregular",
+      "covers": "Australia at about 90 m",
+      "formats": "Cloud-optimised GeoTIFF, web services",
+      "licence": "CC BY",
+      "terms": "open",
+      "status": null,
+      "note": "The API needs a TERN key, and users sign in."
+    },
+    {
+      "id": "au-ansis",
+      "name": "Australian National Soil Information System",
+      "custodian": "CSIRO",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "conditions",
+      "url": "https://ansis.net/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "One doorway to soil site and laboratory data held by governments, research bodies and industry, in a common form.",
+      "group": "research",
+      "holds": [
+        "soil"
+      ],
+      "grain": "site",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Australia",
+      "formats": "Portal, site reports, visualiser",
+      "licence": "See publisher terms",
+      "terms": "free",
+      "status": null,
+      "note": "Led by CSIRO with state and territory agencies and funded by the Australian Government."
+    }
+  ]
+}
